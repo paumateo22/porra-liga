@@ -7,15 +7,15 @@
             "descripcion": "Mundial 2026"
         }
     ],
-    "puntos_totales": 89,
-    "puntos_partidos": 84,
+    "puntos_totales": 91,
+    "puntos_partidos": 85,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": 5,
-    "aciertos_1x2": 67,
+    "puntos_ganador_perdedor": 6,
+    "aciertos_1x2": 68,
     "aciertos_exactos": 17,
     "partidos_pronosticados": 140,
     "jornadas_jugadas": 14,
-    "jornadas_ganadas": 6,
+    "jornadas_ganadas": 7,
     "jornadas_perdidas": 1,
     "punto_partida": 0,
     "por_jornada": {
@@ -1158,11 +1158,11 @@
             }
         },
         "J14": {
-            "puntos": 1,
-            "aciertos_1x2": 1,
+            "puntos": 3,
+            "aciertos_1x2": 2,
             "aciertos_exactos": 0,
             "bonus": 0,
-            "ganador": false,
+            "ganador": true,
             "perdedor": false,
             "detalle": {
                 "Levante UD_vs_Real Racing Club": {
@@ -1192,10 +1192,10 @@
                 "Elche_vs_Atlético": {
                     "id": 16421126,
                     "pronostico": "1-3",
-                    "real": "0-0",
-                    "acierto_1x2": false,
+                    "real": "0-1",
+                    "acierto_1x2": true,
                     "acierto_exacto": false,
-                    "puntos": 0
+                    "puntos": 1
                 }
             }
         }

@@ -2,15 +2,15 @@
     "participante": "aitor",
     "nombre": "Aitor",
     "insignias": [],
-    "puntos_totales": 72,
-    "puntos_partidos": 73,
+    "puntos_totales": 74,
+    "puntos_partidos": 74,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": -1,
-    "aciertos_1x2": 63,
+    "puntos_ganador_perdedor": 0,
+    "aciertos_1x2": 64,
     "aciertos_exactos": 10,
     "partidos_pronosticados": 138,
     "jornadas_jugadas": 14,
-    "jornadas_ganadas": 5,
+    "jornadas_ganadas": 6,
     "jornadas_perdidas": 6,
     "punto_partida": 0,
     "por_jornada": {
@@ -1145,11 +1145,11 @@
             }
         },
         "J14": {
-            "puntos": 1,
-            "aciertos_1x2": 1,
+            "puntos": 3,
+            "aciertos_1x2": 2,
             "aciertos_exactos": 0,
             "bonus": 0,
-            "ganador": false,
+            "ganador": true,
             "perdedor": false,
             "detalle": {
                 "Betis_vs_Rayo": {
@@ -1171,10 +1171,10 @@
                 "Elche_vs_Atlético": {
                     "id": 16421126,
                     "pronostico": "0-2",
-                    "real": "0-0",
-                    "acierto_1x2": false,
+                    "real": "0-1",
+                    "acierto_1x2": true,
                     "acierto_exacto": false,
-                    "puntos": 0
+                    "puntos": 1
                 }
             }
         }
