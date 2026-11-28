@@ -2,16 +2,16 @@
     "participante": "aitor",
     "nombre": "Aitor",
     "insignias": [],
-    "puntos_totales": 75,
-    "puntos_partidos": 74,
+    "puntos_totales": 72,
+    "puntos_partidos": 73,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": 1,
-    "aciertos_1x2": 64,
+    "puntos_ganador_perdedor": -1,
+    "aciertos_1x2": 63,
     "aciertos_exactos": 10,
     "partidos_pronosticados": 138,
     "jornadas_jugadas": 14,
-    "jornadas_ganadas": 6,
-    "jornadas_perdidas": 5,
+    "jornadas_ganadas": 5,
+    "jornadas_perdidas": 6,
     "punto_partida": 0,
     "por_jornada": {
         "J01": {
@@ -645,12 +645,12 @@
             }
         },
         "J08": {
-            "puntos": 5,
-            "aciertos_1x2": 4,
+            "puntos": 3,
+            "aciertos_1x2": 3,
             "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": false,
-            "perdedor": false,
+            "perdedor": true,
             "detalle": {
                 "Málaga CF_vs_Espanyol": {
                     "id": 16421062,
@@ -659,14 +659,6 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
-                },
-                "Real Madrid_vs_Villarreal": {
-                    "id": 16421066,
-                    "pronostico": "2-1",
-                    "real": "1-0",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
                 },
                 "Elche_vs_Celta": {
                     "id": 16421058,
@@ -1153,11 +1145,11 @@
             }
         },
         "J14": {
-            "puntos": 2,
+            "puntos": 1,
             "aciertos_1x2": 1,
             "aciertos_exactos": 0,
             "bonus": 0,
-            "ganador": true,
+            "ganador": false,
             "perdedor": false,
             "detalle": {
                 "Betis_vs_Rayo": {
@@ -1175,6 +1167,14 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
+                },
+                "Elche_vs_Atlético": {
+                    "id": 16421126,
+                    "pronostico": "0-2",
+                    "real": "0-0",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
                 }
             }
         }
