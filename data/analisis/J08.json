@@ -15,24 +15,8 @@
         ],
         "perdedores": [
             {
-                "slug": "adrián",
-                "nombre": "Adrián"
-            },
-            {
-                "slug": "aitor",
-                "nombre": "Aitor"
-            },
-            {
-                "slug": "carlos",
-                "nombre": "Carlos"
-            },
-            {
                 "slug": "manu",
                 "nombre": "Manu"
-            },
-            {
-                "slug": "álvaro",
-                "nombre": "Álvaro"
             }
         ],
         "ganador_seguro": false,
@@ -46,14 +30,6 @@
             "id_escudo_local": 2830,
             "id_escudo_visitante": 2814,
             "fecha": "2026-10-09T21:00:00"
-        },
-        {
-            "id": 16421058,
-            "local": "Elche",
-            "visitante": "Celta",
-            "id_escudo_local": 2846,
-            "id_escudo_visitante": 2821,
-            "fecha": "2026-10-11T14:00:00"
         },
         {
             "id": 16421067,
@@ -100,11 +76,6 @@
         "16421062": {
             "goles_local": 1,
             "goles_visitante": 1,
-            "estado": "finished"
-        },
-        "16421058": {
-            "goles_local": 0,
-            "goles_visitante": 0,
             "estado": "finished"
         },
         "16421067": {
@@ -158,12 +129,6 @@
                     "acierto_exacto": true,
                     "puntos": 2
                 },
-                "16421058": {
-                    "pronostico": "2-1",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
                 "16421067": {
                     "pronostico": "2-1",
                     "acierto_1x2": true,
@@ -214,12 +179,6 @@
                     "acierto_exacto": false,
                     "puntos": 0
                 },
-                "16421058": {
-                    "pronostico": "0-2",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
                 "16421067": {
                     "pronostico": "2-0",
                     "acierto_1x2": true,
@@ -255,17 +214,11 @@
             "bonus": 0,
             "elegible": true,
             "ganador": false,
-            "perdedor": true,
-            "puntos": 3,
+            "perdedor": false,
+            "puntos": 4,
             "pronosticados": 10,
             "predicciones": {
                 "16421062": {
-                    "pronostico": "0-1",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
-                "16421058": {
                     "pronostico": "0-1",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
@@ -306,8 +259,8 @@
             "bonus": 0,
             "elegible": true,
             "ganador": false,
-            "perdedor": true,
-            "puntos": 3,
+            "perdedor": false,
+            "puntos": 4,
             "pronosticados": 10,
             "predicciones": {
                 "16421062": {
@@ -315,12 +268,6 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
-                },
-                "16421058": {
-                    "pronostico": "2-1",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
                 },
                 "16421067": {
                     "pronostico": "2-1",
@@ -357,18 +304,12 @@
             "bonus": 0,
             "elegible": true,
             "ganador": false,
-            "perdedor": true,
-            "puntos": 2,
+            "perdedor": false,
+            "puntos": 3,
             "pronosticados": 10,
             "predicciones": {
                 "16421062": {
                     "pronostico": "1-0",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
-                "16421058": {
-                    "pronostico": "1-2",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
@@ -400,16 +341,55 @@
             }
         },
         {
-            "slug": "manu",
-            "nombre": "Manu",
+            "slug": "álvaro",
+            "nombre": "Álvaro",
             "insignias": [],
             "aciertos_1x2": 3,
             "aciertos_exactos": 0,
             "bonus": 0,
             "elegible": true,
             "ganador": false,
+            "perdedor": false,
+            "puntos": 3,
+            "pronosticados": 9,
+            "predicciones": {
+                "16421067": {
+                    "pronostico": "1-1",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "16421054": {
+                    "pronostico": "1-0",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
+                },
+                "16421064": {
+                    "pronostico": "1-1",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
+                },
+                "16421063": {
+                    "pronostico": "1-1",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
+                }
+            }
+        },
+        {
+            "slug": "manu",
+            "nombre": "Manu",
+            "insignias": [],
+            "aciertos_1x2": 2,
+            "aciertos_exactos": 0,
+            "bonus": 0,
+            "elegible": true,
+            "ganador": false,
             "perdedor": true,
-            "puntos": 2,
+            "puntos": 1,
             "pronosticados": 10,
             "predicciones": {
                 "16421062": {
@@ -417,12 +397,6 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
-                },
-                "16421058": {
-                    "pronostico": "1-1",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
                 },
                 "16421067": {
                     "pronostico": "2-1",
@@ -447,51 +421,6 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
-                }
-            }
-        },
-        {
-            "slug": "álvaro",
-            "nombre": "Álvaro",
-            "insignias": [],
-            "aciertos_1x2": 3,
-            "aciertos_exactos": 0,
-            "bonus": 0,
-            "elegible": true,
-            "ganador": false,
-            "perdedor": true,
-            "puntos": 2,
-            "pronosticados": 9,
-            "predicciones": {
-                "16421058": {
-                    "pronostico": "2-0",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
-                "16421067": {
-                    "pronostico": "1-1",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
-                "16421054": {
-                    "pronostico": "1-0",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
-                },
-                "16421064": {
-                    "pronostico": "1-1",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
-                },
-                "16421063": {
-                    "pronostico": "1-1",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
                 }
             }
         }

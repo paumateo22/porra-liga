@@ -2,16 +2,16 @@
     "participante": "aitor",
     "nombre": "Aitor",
     "insignias": [],
-    "puntos_totales": 74,
+    "puntos_totales": 75,
     "puntos_partidos": 74,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": 0,
+    "puntos_ganador_perdedor": 1,
     "aciertos_1x2": 64,
     "aciertos_exactos": 10,
     "partidos_pronosticados": 138,
     "jornadas_jugadas": 14,
     "jornadas_ganadas": 6,
-    "jornadas_perdidas": 6,
+    "jornadas_perdidas": 5,
     "punto_partida": 0,
     "por_jornada": {
         "J01": {
@@ -645,25 +645,17 @@
             }
         },
         "J08": {
-            "puntos": 3,
+            "puntos": 4,
             "aciertos_1x2": 3,
             "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": false,
-            "perdedor": true,
+            "perdedor": false,
             "detalle": {
                 "Málaga CF_vs_Espanyol": {
                     "id": 16421062,
                     "pronostico": "0-1",
                     "real": "1-1",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
-                "Elche_vs_Celta": {
-                    "id": 16421058,
-                    "pronostico": "0-1",
-                    "real": "0-0",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
@@ -1175,6 +1167,14 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
+                },
+                "Real Madrid_vs_Alavés": {
+                    "id": 16421129,
+                    "pronostico": "4-1",
+                    "real": "0-0",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
                 }
             }
         }

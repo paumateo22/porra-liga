@@ -2,16 +2,16 @@
     "participante": "álvaro",
     "nombre": "Álvaro",
     "insignias": [],
-    "puntos_totales": 68,
+    "puntos_totales": 69,
     "puntos_partidos": 69,
     "bonus_rendimiento": 2,
-    "puntos_ganador_perdedor": -3,
+    "puntos_ganador_perdedor": -2,
     "aciertos_1x2": 52,
     "aciertos_exactos": 17,
     "partidos_pronosticados": 125,
     "jornadas_jugadas": 13,
     "jornadas_ganadas": 2,
-    "jornadas_perdidas": 5,
+    "jornadas_perdidas": 4,
     "punto_partida": 0,
     "por_jornada": {
         "J01": {
@@ -645,21 +645,13 @@
             }
         },
         "J08": {
-            "puntos": 2,
+            "puntos": 3,
             "aciertos_1x2": 3,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
-            "perdedor": true,
+            "perdedor": false,
             "detalle": {
-                "Elche_vs_Celta": {
-                    "id": 16421058,
-                    "pronostico": "2-0",
-                    "real": "0-0",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
                 "Real Sociedad_vs_Deportivo de A Coruña": {
                     "id": 16421067,
                     "pronostico": "1-1",
@@ -1058,6 +1050,14 @@
                     "id": 16421126,
                     "pronostico": "2-1",
                     "real": "2-3",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "Real Madrid_vs_Alavés": {
+                    "id": 16421129,
+                    "pronostico": "1-0",
+                    "real": "0-0",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
