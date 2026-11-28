@@ -7,12 +7,12 @@
             "descripcion": "Liga 2023/24"
         }
     ],
-    "puntos_totales": 77,
-    "puntos_partidos": 74,
+    "puntos_totales": 78,
+    "puntos_partidos": 75,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 3,
     "aciertos_1x2": 62,
-    "aciertos_exactos": 12,
+    "aciertos_exactos": 13,
     "partidos_pronosticados": 140,
     "jornadas_jugadas": 14,
     "jornadas_ganadas": 5,
@@ -1158,9 +1158,9 @@
             }
         },
         "J14": {
-            "puntos": 1,
+            "puntos": 2,
             "aciertos_1x2": 1,
-            "aciertos_exactos": 0,
+            "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": false,
             "perdedor": false,
@@ -1192,10 +1192,10 @@
                 "Elche_vs_Atlético": {
                     "id": 16421126,
                     "pronostico": "0-2",
-                    "real": "0-1",
+                    "real": "0-2",
                     "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
+                    "acierto_exacto": true,
+                    "puntos": 2
                 }
             }
         }
