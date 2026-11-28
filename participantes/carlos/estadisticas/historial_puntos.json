@@ -2,12 +2,12 @@
     "participante": "carlos",
     "nombre": "Carlos",
     "insignias": [],
-    "puntos_totales": 66,
-    "puntos_partidos": 65,
+    "puntos_totales": 65,
+    "puntos_partidos": 64,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 1,
     "aciertos_1x2": 56,
-    "aciertos_exactos": 9,
+    "aciertos_exactos": 8,
     "partidos_pronosticados": 129,
     "jornadas_jugadas": 13,
     "jornadas_ganadas": 4,
@@ -1063,9 +1063,9 @@
             }
         },
         "J14": {
-            "puntos": 3,
+            "puntos": 2,
             "aciertos_1x2": 1,
-            "aciertos_exactos": 1,
+            "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": true,
             "perdedor": false,
@@ -1089,10 +1089,10 @@
                 "Málaga CF_vs_Athletic": {
                     "id": 16421128,
                     "pronostico": "0-1",
-                    "real": "0-1",
+                    "real": "1-2",
                     "acierto_1x2": true,
-                    "acierto_exacto": true,
-                    "puntos": 2
+                    "acierto_exacto": false,
+                    "puntos": 1
                 }
             }
         }
