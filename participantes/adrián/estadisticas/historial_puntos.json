@@ -2,16 +2,16 @@
     "participante": "adrián",
     "nombre": "Adrián",
     "insignias": [],
-    "puntos_totales": 73,
-    "puntos_partidos": 71,
+    "puntos_totales": 70,
+    "puntos_partidos": 70,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": 2,
-    "aciertos_1x2": 62,
+    "puntos_ganador_perdedor": 0,
+    "aciertos_1x2": 61,
     "aciertos_exactos": 9,
     "partidos_pronosticados": 138,
     "jornadas_jugadas": 14,
-    "jornadas_ganadas": 5,
-    "jornadas_perdidas": 3,
+    "jornadas_ganadas": 4,
+    "jornadas_perdidas": 4,
     "punto_partida": 0,
     "por_jornada": {
         "J01": {
@@ -1145,12 +1145,12 @@
             }
         },
         "J14": {
-            "puntos": 2,
-            "aciertos_1x2": 1,
+            "puntos": -1,
+            "aciertos_1x2": 0,
             "aciertos_exactos": 0,
             "bonus": 0,
-            "ganador": true,
-            "perdedor": false,
+            "ganador": false,
+            "perdedor": true,
             "detalle": {
                 "Levante UD_vs_Real Racing Club": {
                     "id": 16421127,
@@ -1171,10 +1171,10 @@
                 "Málaga CF_vs_Athletic": {
                     "id": 16421128,
                     "pronostico": "1-1",
-                    "real": "0-0",
-                    "acierto_1x2": true,
+                    "real": "0-1",
+                    "acierto_1x2": false,
                     "acierto_exacto": false,
-                    "puntos": 1
+                    "puntos": 0
                 }
             }
         }

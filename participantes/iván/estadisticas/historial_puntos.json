@@ -7,16 +7,16 @@
             "descripcion": "Mundial 2026"
         }
     ],
-    "puntos_totales": 88,
-    "puntos_partidos": 84,
+    "puntos_totales": 91,
+    "puntos_partidos": 85,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": 4,
-    "aciertos_1x2": 67,
+    "puntos_ganador_perdedor": 6,
+    "aciertos_1x2": 68,
     "aciertos_exactos": 17,
     "partidos_pronosticados": 140,
     "jornadas_jugadas": 14,
-    "jornadas_ganadas": 6,
-    "jornadas_perdidas": 2,
+    "jornadas_ganadas": 7,
+    "jornadas_perdidas": 1,
     "punto_partida": 0,
     "por_jornada": {
         "J01": {
@@ -1166,12 +1166,12 @@
             }
         },
         "J14": {
-            "puntos": -1,
-            "aciertos_1x2": 0,
+            "puntos": 2,
+            "aciertos_1x2": 1,
             "aciertos_exactos": 0,
             "bonus": 0,
-            "ganador": false,
-            "perdedor": true,
+            "ganador": true,
+            "perdedor": false,
             "detalle": {
                 "Levante UD_vs_Real Racing Club": {
                     "id": 16421127,
@@ -1192,10 +1192,10 @@
                 "Málaga CF_vs_Athletic": {
                     "id": 16421128,
                     "pronostico": "0-2",
-                    "real": "0-0",
-                    "acierto_1x2": false,
+                    "real": "0-1",
+                    "acierto_1x2": true,
                     "acierto_exacto": false,
-                    "puntos": 0
+                    "puntos": 1
                 }
             }
         }
