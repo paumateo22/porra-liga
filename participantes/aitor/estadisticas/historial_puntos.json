@@ -2,11 +2,11 @@
     "participante": "aitor",
     "nombre": "Aitor",
     "insignias": [],
-    "puntos_totales": 75,
-    "puntos_partidos": 75,
+    "puntos_totales": 74,
+    "puntos_partidos": 74,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 0,
-    "aciertos_1x2": 65,
+    "aciertos_1x2": 64,
     "aciertos_exactos": 10,
     "partidos_pronosticados": 138,
     "jornadas_jugadas": 14,
@@ -645,8 +645,8 @@
             }
         },
         "J08": {
-            "puntos": 7,
-            "aciertos_1x2": 6,
+            "puntos": 6,
+            "aciertos_1x2": 5,
             "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": false,
@@ -659,14 +659,6 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
-                },
-                "Alavés_vs_Atlético": {
-                    "id": 16421056,
-                    "pronostico": "1-3",
-                    "real": "1-2",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
                 },
                 "FC Barcelona_vs_Getafe": {
                     "id": 16421060,
@@ -1175,7 +1167,16 @@
             "bonus": 0,
             "ganador": false,
             "perdedor": false,
-            "detalle": {}
+            "detalle": {
+                "Betis_vs_Rayo": {
+                    "id": 16421120,
+                    "pronostico": "2-0",
+                    "real": "0-0",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                }
+            }
         }
     }
 }
