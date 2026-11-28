@@ -8,14 +8,14 @@
         }
     ],
     "puntos_totales": 79,
-    "puntos_partidos": 76,
+    "puntos_partidos": 75,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": 3,
+    "puntos_ganador_perdedor": 4,
     "aciertos_1x2": 63,
-    "aciertos_exactos": 13,
+    "aciertos_exactos": 12,
     "partidos_pronosticados": 140,
     "jornadas_jugadas": 14,
-    "jornadas_ganadas": 5,
+    "jornadas_ganadas": 6,
     "jornadas_perdidas": 2,
     "punto_partida": 0,
     "por_jornada": {
@@ -650,9 +650,9 @@
             }
         },
         "J08": {
-            "puntos": 8,
-            "aciertos_1x2": 6,
-            "aciertos_exactos": 1,
+            "puntos": 6,
+            "aciertos_1x2": 5,
+            "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": true,
             "perdedor": false,
@@ -664,14 +664,6 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
-                },
-                "FC Barcelona_vs_Getafe": {
-                    "id": 16421060,
-                    "pronostico": "3-0",
-                    "real": "3-0",
-                    "acierto_1x2": true,
-                    "acierto_exacto": true,
-                    "puntos": 2
                 },
                 "Real Madrid_vs_Villarreal": {
                     "id": 16421066,
@@ -1174,11 +1166,11 @@
             }
         },
         "J14": {
-            "puntos": 0,
-            "aciertos_1x2": 0,
+            "puntos": 2,
+            "aciertos_1x2": 1,
             "aciertos_exactos": 0,
             "bonus": 0,
-            "ganador": false,
+            "ganador": true,
             "perdedor": false,
             "detalle": {
                 "Levante UD_vs_Real Racing Club": {
@@ -1196,6 +1188,14 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
+                },
+                "Málaga CF_vs_Athletic": {
+                    "id": 16421128,
+                    "pronostico": "1-1",
+                    "real": "0-0",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
                 }
             }
         }

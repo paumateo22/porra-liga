@@ -7,16 +7,16 @@
             "descripcion": "Mundial 2026"
         }
     ],
-    "puntos_totales": 91,
-    "puntos_partidos": 86,
+    "puntos_totales": 88,
+    "puntos_partidos": 84,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": 5,
-    "aciertos_1x2": 68,
-    "aciertos_exactos": 18,
+    "puntos_ganador_perdedor": 4,
+    "aciertos_1x2": 67,
+    "aciertos_exactos": 17,
     "partidos_pronosticados": 140,
     "jornadas_jugadas": 14,
     "jornadas_ganadas": 6,
-    "jornadas_perdidas": 1,
+    "jornadas_perdidas": 2,
     "punto_partida": 0,
     "por_jornada": {
         "J01": {
@@ -650,9 +650,9 @@
             }
         },
         "J08": {
-            "puntos": 9,
-            "aciertos_1x2": 6,
-            "aciertos_exactos": 2,
+            "puntos": 7,
+            "aciertos_1x2": 5,
+            "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": true,
             "perdedor": false,
@@ -661,14 +661,6 @@
                     "id": 16421062,
                     "pronostico": "1-1",
                     "real": "1-1",
-                    "acierto_1x2": true,
-                    "acierto_exacto": true,
-                    "puntos": 2
-                },
-                "FC Barcelona_vs_Getafe": {
-                    "id": 16421060,
-                    "pronostico": "3-0",
-                    "real": "3-0",
                     "acierto_1x2": true,
                     "acierto_exacto": true,
                     "puntos": 2
@@ -1174,12 +1166,12 @@
             }
         },
         "J14": {
-            "puntos": 0,
+            "puntos": -1,
             "aciertos_1x2": 0,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
-            "perdedor": false,
+            "perdedor": true,
             "detalle": {
                 "Levante UD_vs_Real Racing Club": {
                     "id": 16421127,
@@ -1193,6 +1185,14 @@
                     "id": 16421120,
                     "pronostico": "3-1",
                     "real": "0-1",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "Málaga CF_vs_Athletic": {
+                    "id": 16421128,
+                    "pronostico": "0-2",
+                    "real": "0-0",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0

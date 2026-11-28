@@ -2,16 +2,16 @@
     "participante": "aitor",
     "nombre": "Aitor",
     "insignias": [],
-    "puntos_totales": 74,
-    "puntos_partidos": 74,
+    "puntos_totales": 72,
+    "puntos_partidos": 73,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": 0,
-    "aciertos_1x2": 64,
+    "puntos_ganador_perdedor": -1,
+    "aciertos_1x2": 63,
     "aciertos_exactos": 10,
     "partidos_pronosticados": 138,
     "jornadas_jugadas": 14,
     "jornadas_ganadas": 5,
-    "jornadas_perdidas": 5,
+    "jornadas_perdidas": 6,
     "punto_partida": 0,
     "por_jornada": {
         "J01": {
@@ -645,8 +645,8 @@
             }
         },
         "J08": {
-            "puntos": 6,
-            "aciertos_1x2": 5,
+            "puntos": 5,
+            "aciertos_1x2": 4,
             "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": false,
@@ -659,14 +659,6 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
-                },
-                "FC Barcelona_vs_Getafe": {
-                    "id": 16421060,
-                    "pronostico": "2-0",
-                    "real": "3-0",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
                 },
                 "Real Madrid_vs_Villarreal": {
                     "id": 16421066,
@@ -1161,17 +1153,25 @@
             }
         },
         "J14": {
-            "puntos": 0,
+            "puntos": -1,
             "aciertos_1x2": 0,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
-            "perdedor": false,
+            "perdedor": true,
             "detalle": {
                 "Betis_vs_Rayo": {
                     "id": 16421120,
                     "pronostico": "2-0",
                     "real": "0-1",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "Málaga CF_vs_Athletic": {
+                    "id": 16421128,
+                    "pronostico": "0-2",
+                    "real": "0-0",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
