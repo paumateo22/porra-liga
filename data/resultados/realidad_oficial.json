@@ -2419,17 +2419,6 @@
             "estado": "notstarted"
         },
         {
-            "id": 16462525,
-            "local": "Málaga CF",
-            "visitante": "Alavés",
-            "id_escudo_local": 2830,
-            "id_escudo_visitante": 2885,
-            "fecha": "2027-01-31T20:00:00",
-            "goles_local": null,
-            "goles_visitante": null,
-            "estado": "notstarted"
-        },
-        {
             "id": 16462528,
             "local": "Osasuna",
             "visitante": "Deportivo de A Coruña",
@@ -2503,28 +2492,6 @@
             "visitante": "Celta",
             "id_escudo_local": 2885,
             "id_escudo_visitante": 2821,
-            "fecha": "2027-02-07T20:00:00",
-            "goles_local": null,
-            "goles_visitante": null,
-            "estado": "notstarted"
-        },
-        {
-            "id": 16462543,
-            "local": "Athletic",
-            "visitante": "Osasuna",
-            "id_escudo_local": 2825,
-            "id_escudo_visitante": 2820,
-            "fecha": "2027-02-07T20:00:00",
-            "goles_local": null,
-            "goles_visitante": null,
-            "estado": "notstarted"
-        },
-        {
-            "id": 16462546,
-            "local": "Betis",
-            "visitante": "Sevilla",
-            "id_escudo_local": 2816,
-            "id_escudo_visitante": 2833,
             "fecha": "2027-02-07T20:00:00",
             "goles_local": null,
             "goles_visitante": null,
@@ -2883,6 +2850,17 @@
             "visitante": "Sevilla",
             "id_escudo_local": 2820,
             "id_escudo_visitante": 2833,
+            "fecha": "2027-02-28T20:00:00",
+            "goles_local": null,
+            "goles_visitante": null,
+            "estado": "notstarted"
+        },
+        {
+            "id": 16462654,
+            "local": "Real Madrid",
+            "visitante": "Valencia",
+            "id_escudo_local": 2829,
+            "id_escudo_visitante": 2828,
             "fecha": "2027-02-28T20:00:00",
             "goles_local": null,
             "goles_visitante": null,
