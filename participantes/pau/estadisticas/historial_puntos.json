@@ -7,12 +7,12 @@
             "descripcion": "Liga 2023/24"
         }
     ],
-    "puntos_totales": 83,
-    "puntos_partidos": 79,
+    "puntos_totales": 85,
+    "puntos_partidos": 81,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 4,
-    "aciertos_1x2": 64,
-    "aciertos_exactos": 15,
+    "aciertos_1x2": 65,
+    "aciertos_exactos": 16,
     "partidos_pronosticados": 140,
     "jornadas_jugadas": 14,
     "jornadas_ganadas": 6,
@@ -1158,9 +1158,9 @@
             }
         },
         "J14": {
-            "puntos": 5,
-            "aciertos_1x2": 3,
-            "aciertos_exactos": 1,
+            "puntos": 7,
+            "aciertos_1x2": 4,
+            "aciertos_exactos": 2,
             "bonus": 0,
             "ganador": true,
             "perdedor": false,
@@ -1224,10 +1224,10 @@
                 "Celta_vs_Villarreal": {
                     "id": 16421121,
                     "pronostico": "1-2",
-                    "real": "1-1",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
+                    "real": "1-2",
+                    "acierto_1x2": true,
+                    "acierto_exacto": true,
+                    "puntos": 2
                 }
             }
         }

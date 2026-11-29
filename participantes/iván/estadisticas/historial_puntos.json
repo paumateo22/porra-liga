@@ -7,12 +7,12 @@
             "descripcion": "Mundial 2026"
         }
     ],
-    "puntos_totales": 94,
-    "puntos_partidos": 88,
+    "puntos_totales": 96,
+    "puntos_partidos": 90,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 6,
-    "aciertos_1x2": 69,
-    "aciertos_exactos": 19,
+    "aciertos_1x2": 70,
+    "aciertos_exactos": 20,
     "partidos_pronosticados": 140,
     "jornadas_jugadas": 14,
     "jornadas_ganadas": 7,
@@ -1158,9 +1158,9 @@
             }
         },
         "J14": {
-            "puntos": 4,
-            "aciertos_1x2": 3,
-            "aciertos_exactos": 0,
+            "puntos": 6,
+            "aciertos_1x2": 4,
+            "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": true,
             "perdedor": false,
@@ -1224,10 +1224,10 @@
                 "Celta_vs_Villarreal": {
                     "id": 16421121,
                     "pronostico": "1-2",
-                    "real": "1-1",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
+                    "real": "1-2",
+                    "acierto_1x2": true,
+                    "acierto_exacto": true,
+                    "puntos": 2
                 }
             }
         }
