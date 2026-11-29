@@ -7,11 +7,11 @@
             "descripcion": "Liga 2023/24"
         }
     ],
-    "puntos_totales": 83,
-    "puntos_partidos": 79,
+    "puntos_totales": 84,
+    "puntos_partidos": 80,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 4,
-    "aciertos_1x2": 64,
+    "aciertos_1x2": 65,
     "aciertos_exactos": 15,
     "partidos_pronosticados": 140,
     "jornadas_jugadas": 14,
@@ -1166,8 +1166,8 @@
             }
         },
         "J14": {
-            "puntos": 4,
-            "aciertos_1x2": 2,
+            "puntos": 5,
+            "aciertos_1x2": 3,
             "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": true,
@@ -1224,10 +1224,10 @@
                 "Deportivo de A Coruña_vs_FC Barcelona": {
                     "id": 16421123,
                     "pronostico": "0-2",
-                    "real": "1-1",
-                    "acierto_1x2": false,
+                    "real": "1-2",
+                    "acierto_1x2": true,
                     "acierto_exacto": false,
-                    "puntos": 0
+                    "puntos": 1
                 }
             }
         }
