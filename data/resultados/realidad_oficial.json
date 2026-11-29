@@ -851,17 +851,6 @@
             "estado": "finished"
         },
         {
-            "id": 16421064,
-            "local": "Real Racing Club",
-            "visitante": "Valencia",
-            "id_escudo_local": 2835,
-            "id_escudo_visitante": 2828,
-            "fecha": "2026-10-11T21:00:00",
-            "goles_local": 2,
-            "goles_visitante": 2,
-            "estado": "finished"
-        },
-        {
             "id": 16421063,
             "local": "Levante UD",
             "visitante": "Sevilla",
@@ -1529,9 +1518,9 @@
             "id_escudo_local": 2821,
             "id_escudo_visitante": 2819,
             "fecha": "2026-11-29T18:30:00",
-            "goles_local": null,
-            "goles_visitante": null,
-            "estado": "notstarted"
+            "goles_local": 0,
+            "goles_visitante": 0,
+            "estado": "inprogress"
         },
         {
             "id": 16462479,
