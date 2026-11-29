@@ -2,11 +2,11 @@
     "participante": "adrián",
     "nombre": "Adrián",
     "insignias": [],
-    "puntos_totales": 75,
-    "puntos_partidos": 73,
+    "puntos_totales": 74,
+    "puntos_partidos": 72,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 2,
-    "aciertos_1x2": 64,
+    "aciertos_1x2": 63,
     "aciertos_exactos": 9,
     "partidos_pronosticados": 138,
     "jornadas_jugadas": 14,
@@ -629,8 +629,8 @@
             }
         },
         "J08": {
-            "puntos": 2,
-            "aciertos_1x2": 3,
+            "puntos": 1,
+            "aciertos_1x2": 2,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
@@ -675,14 +675,6 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
-                },
-                "Real Racing Club_vs_Valencia": {
-                    "id": 16421064,
-                    "pronostico": "1-1",
-                    "real": "2-2",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
                 },
                 "Levante UD_vs_Sevilla": {
                     "id": 16421063,
@@ -1207,6 +1199,14 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
+                },
+                "Celta_vs_Villarreal": {
+                    "id": 16421121,
+                    "pronostico": "2-3",
+                    "real": "0-0",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
                 }
             }
         }

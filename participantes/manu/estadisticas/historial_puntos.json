@@ -2,15 +2,15 @@
     "participante": "manu",
     "nombre": "Manu",
     "insignias": [],
-    "puntos_totales": 44,
+    "puntos_totales": 45,
     "puntos_partidos": 38,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": 2,
+    "puntos_ganador_perdedor": 3,
     "aciertos_1x2": 35,
     "aciertos_exactos": 3,
     "partidos_pronosticados": 70,
     "jornadas_jugadas": 7,
-    "jornadas_ganadas": 3,
+    "jornadas_ganadas": 4,
     "jornadas_perdidas": 1,
     "punto_partida": 4,
     "por_jornada": {
@@ -465,11 +465,11 @@
             }
         },
         "J08": {
-            "puntos": 4,
+            "puntos": 5,
             "aciertos_1x2": 4,
             "aciertos_exactos": 0,
             "bonus": 0,
-            "ganador": false,
+            "ganador": true,
             "perdedor": false,
             "detalle": {
                 "Málaga CF_vs_Espanyol": {
@@ -511,14 +511,6 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
-                },
-                "Real Racing Club_vs_Valencia": {
-                    "id": 16421064,
-                    "pronostico": "2-1",
-                    "real": "2-2",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
                 },
                 "Levante UD_vs_Sevilla": {
                     "id": 16421063,

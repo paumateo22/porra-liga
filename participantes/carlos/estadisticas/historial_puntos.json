@@ -2,12 +2,12 @@
     "participante": "carlos",
     "nombre": "Carlos",
     "insignias": [],
-    "puntos_totales": 66,
-    "puntos_partidos": 66,
+    "puntos_totales": 65,
+    "puntos_partidos": 65,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 0,
     "aciertos_1x2": 57,
-    "aciertos_exactos": 9,
+    "aciertos_exactos": 8,
     "partidos_pronosticados": 129,
     "jornadas_jugadas": 13,
     "jornadas_ganadas": 4,
@@ -645,9 +645,9 @@
             }
         },
         "J08": {
-            "puntos": 8,
-            "aciertos_1x2": 5,
-            "aciertos_exactos": 2,
+            "puntos": 6,
+            "aciertos_1x2": 4,
+            "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": true,
             "perdedor": false,
@@ -691,14 +691,6 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
-                },
-                "Real Racing Club_vs_Valencia": {
-                    "id": 16421064,
-                    "pronostico": "2-2",
-                    "real": "2-2",
-                    "acierto_1x2": true,
-                    "acierto_exacto": true,
-                    "puntos": 2
                 },
                 "Levante UD_vs_Sevilla": {
                     "id": 16421063,
@@ -1063,8 +1055,8 @@
             }
         },
         "J14": {
-            "puntos": 0,
-            "aciertos_1x2": 1,
+            "puntos": 1,
+            "aciertos_1x2": 2,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
@@ -1125,6 +1117,14 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
+                },
+                "Celta_vs_Villarreal": {
+                    "id": 16421121,
+                    "pronostico": "1-1",
+                    "real": "0-0",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
                 }
             }
         }

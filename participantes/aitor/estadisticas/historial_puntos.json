@@ -2,11 +2,11 @@
     "participante": "aitor",
     "nombre": "Aitor",
     "insignias": [],
-    "puntos_totales": 76,
-    "puntos_partidos": 75,
+    "puntos_totales": 75,
+    "puntos_partidos": 74,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 1,
-    "aciertos_1x2": 66,
+    "aciertos_1x2": 65,
     "aciertos_exactos": 9,
     "partidos_pronosticados": 138,
     "jornadas_jugadas": 14,
@@ -645,8 +645,8 @@
             }
         },
         "J08": {
-            "puntos": 4,
-            "aciertos_1x2": 4,
+            "puntos": 3,
+            "aciertos_1x2": 3,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
@@ -691,14 +691,6 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
-                },
-                "Real Racing Club_vs_Valencia": {
-                    "id": 16421064,
-                    "pronostico": "1-1",
-                    "real": "2-2",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
                 },
                 "Levante UD_vs_Sevilla": {
                     "id": 16421063,
@@ -1207,6 +1199,14 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
+                },
+                "Celta_vs_Villarreal": {
+                    "id": 16421121,
+                    "pronostico": "2-1",
+                    "real": "0-0",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
                 }
             }
         }

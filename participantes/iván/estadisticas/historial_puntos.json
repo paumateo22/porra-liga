@@ -7,11 +7,11 @@
             "descripcion": "Mundial 2026"
         }
     ],
-    "puntos_totales": 95,
-    "puntos_partidos": 89,
+    "puntos_totales": 94,
+    "puntos_partidos": 88,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 6,
-    "aciertos_1x2": 70,
+    "aciertos_1x2": 69,
     "aciertos_exactos": 19,
     "partidos_pronosticados": 140,
     "jornadas_jugadas": 14,
@@ -650,8 +650,8 @@
             }
         },
         "J08": {
-            "puntos": 9,
-            "aciertos_1x2": 5,
+            "puntos": 8,
+            "aciertos_1x2": 4,
             "aciertos_exactos": 3,
             "bonus": 0,
             "ganador": true,
@@ -696,14 +696,6 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
-                },
-                "Real Racing Club_vs_Valencia": {
-                    "id": 16421064,
-                    "pronostico": "1-1",
-                    "real": "2-2",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
                 },
                 "Levante UD_vs_Sevilla": {
                     "id": 16421063,
@@ -1228,6 +1220,14 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
+                },
+                "Celta_vs_Villarreal": {
+                    "id": 16421121,
+                    "pronostico": "1-2",
+                    "real": "0-0",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
                 }
             }
         }
