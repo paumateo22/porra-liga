@@ -1519,8 +1519,8 @@
             "id_escudo_visitante": 2833,
             "fecha": "2026-11-29T21:00:00",
             "goles_local": 2,
-            "goles_visitante": 3,
-            "estado": "inprogress"
+            "goles_visitante": 4,
+            "estado": "finished"
         },
         {
             "id": 16421122,
