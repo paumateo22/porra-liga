@@ -807,6 +807,50 @@
             "estado": "finished"
         },
         {
+            "id": 16421056,
+            "local": "Alavés",
+            "visitante": "Atlético",
+            "id_escudo_local": 2885,
+            "id_escudo_visitante": 2836,
+            "fecha": "2026-10-10T16:15:00",
+            "goles_local": 1,
+            "goles_visitante": 2,
+            "estado": "finished"
+        },
+        {
+            "id": 16421060,
+            "local": "FC Barcelona",
+            "visitante": "Getafe",
+            "id_escudo_local": 2817,
+            "id_escudo_visitante": 2859,
+            "fecha": "2026-10-10T18:30:00",
+            "goles_local": 3,
+            "goles_visitante": 0,
+            "estado": "finished"
+        },
+        {
+            "id": 16421066,
+            "local": "Real Madrid",
+            "visitante": "Villarreal",
+            "id_escudo_local": 2829,
+            "id_escudo_visitante": 2819,
+            "fecha": "2026-10-10T21:00:00",
+            "goles_local": 1,
+            "goles_visitante": 0,
+            "estado": "finished"
+        },
+        {
+            "id": 16421058,
+            "local": "Elche",
+            "visitante": "Celta",
+            "id_escudo_local": 2846,
+            "id_escudo_visitante": 2821,
+            "fecha": "2026-10-11T14:00:00",
+            "goles_local": 0,
+            "goles_visitante": 0,
+            "estado": "finished"
+        },
+        {
             "id": 16421067,
             "local": "Real Sociedad",
             "visitante": "Deportivo de A Coruña",
@@ -3093,17 +3137,6 @@
     ],
     "J29": [
         {
-            "id": 16462689,
-            "local": "Atlético",
-            "visitante": "Getafe",
-            "id_escudo_local": 2836,
-            "id_escudo_visitante": 2859,
-            "fecha": "2027-03-21T20:00:00",
-            "goles_local": null,
-            "goles_visitante": null,
-            "estado": "notstarted"
-        },
-        {
             "id": 16462690,
             "local": "Celta",
             "visitante": "Real Madrid",
@@ -3115,33 +3148,11 @@
             "estado": "notstarted"
         },
         {
-            "id": 16462691,
-            "local": "Espanyol",
-            "visitante": "Athletic",
-            "id_escudo_local": 2814,
-            "id_escudo_visitante": 2825,
-            "fecha": "2027-03-21T20:00:00",
-            "goles_local": null,
-            "goles_visitante": null,
-            "estado": "notstarted"
-        },
-        {
             "id": 16462692,
             "local": "Levante UD",
             "visitante": "Osasuna",
             "id_escudo_local": 2849,
             "id_escudo_visitante": 2820,
-            "fecha": "2027-03-21T20:00:00",
-            "goles_local": null,
-            "goles_visitante": null,
-            "estado": "notstarted"
-        },
-        {
-            "id": 16462694,
-            "local": "Rayo",
-            "visitante": "FC Barcelona",
-            "id_escudo_local": 2818,
-            "id_escudo_visitante": 2817,
             "fecha": "2027-03-21T20:00:00",
             "goles_local": null,
             "goles_visitante": null,
@@ -3495,6 +3506,17 @@
             "estado": "notstarted"
         },
         {
+            "id": 16462512,
+            "local": "Getafe",
+            "visitante": "Real Madrid",
+            "id_escudo_local": 2859,
+            "id_escudo_visitante": 2829,
+            "fecha": "2027-04-18T21:00:00",
+            "goles_local": null,
+            "goles_visitante": null,
+            "estado": "notstarted"
+        },
+        {
             "id": 16462515,
             "local": "Levante UD",
             "visitante": "Villarreal",
@@ -3776,17 +3798,6 @@
             "estado": "notstarted"
         },
         {
-            "id": 16416360,
-            "local": "Betis",
-            "visitante": "Espanyol",
-            "id_escudo_local": 2816,
-            "id_escudo_visitante": 2814,
-            "fecha": "2027-05-09T21:00:00",
-            "goles_local": null,
-            "goles_visitante": null,
-            "estado": "notstarted"
-        },
-        {
             "id": 16416363,
             "local": "Getafe",
             "visitante": "Elche",
@@ -3836,28 +3847,6 @@
             "visitante": "Sevilla",
             "id_escudo_local": 2835,
             "id_escudo_visitante": 2833,
-            "fecha": "2027-05-09T21:00:00",
-            "goles_local": null,
-            "goles_visitante": null,
-            "estado": "notstarted"
-        },
-        {
-            "id": 16462583,
-            "local": "Valencia",
-            "visitante": "Atlético",
-            "id_escudo_local": 2828,
-            "id_escudo_visitante": 2836,
-            "fecha": "2027-05-09T21:00:00",
-            "goles_local": null,
-            "goles_visitante": null,
-            "estado": "notstarted"
-        },
-        {
-            "id": 16462586,
-            "local": "Villarreal",
-            "visitante": "Celta",
-            "id_escudo_local": 2819,
-            "id_escudo_visitante": 2821,
             "fecha": "2027-05-09T21:00:00",
             "goles_local": null,
             "goles_visitante": null,
@@ -4172,6 +4161,17 @@
             "visitante": "Valencia",
             "id_escudo_local": 2820,
             "id_escudo_visitante": 2828,
+            "fecha": "2027-05-30T21:00:00",
+            "goles_local": null,
+            "goles_visitante": null,
+            "estado": "notstarted"
+        },
+        {
+            "id": 16462670,
+            "local": "Real Madrid",
+            "visitante": "Deportivo de A Coruña",
+            "id_escudo_local": 2829,
+            "id_escudo_visitante": 2832,
             "fecha": "2027-05-30T21:00:00",
             "goles_local": null,
             "goles_visitante": null,
