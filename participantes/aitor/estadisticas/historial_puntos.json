@@ -2,15 +2,15 @@
     "participante": "aitor",
     "nombre": "Aitor",
     "insignias": [],
-    "puntos_totales": 74,
+    "puntos_totales": 75,
     "puntos_partidos": 74,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": 0,
+    "puntos_ganador_perdedor": 1,
     "aciertos_1x2": 65,
     "aciertos_exactos": 9,
     "partidos_pronosticados": 138,
     "jornadas_jugadas": 14,
-    "jornadas_ganadas": 5,
+    "jornadas_ganadas": 6,
     "jornadas_perdidas": 5,
     "punto_partida": 0,
     "por_jornada": {
@@ -1145,11 +1145,11 @@
             }
         },
         "J14": {
-            "puntos": 3,
+            "puntos": 4,
             "aciertos_1x2": 3,
             "aciertos_exactos": 0,
             "bonus": 0,
-            "ganador": false,
+            "ganador": true,
             "perdedor": false,
             "detalle": {
                 "Betis_vs_Rayo": {
@@ -1203,7 +1203,7 @@
                 "Celta_vs_Villarreal": {
                     "id": 16421121,
                     "pronostico": "2-1",
-                    "real": "0-1",
+                    "real": "1-1",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0

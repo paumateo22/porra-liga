@@ -2,12 +2,12 @@
     "participante": "carlos",
     "nombre": "Carlos",
     "insignias": [],
-    "puntos_totales": 64,
-    "puntos_partidos": 64,
+    "puntos_totales": 66,
+    "puntos_partidos": 66,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 0,
-    "aciertos_1x2": 56,
-    "aciertos_exactos": 8,
+    "aciertos_1x2": 57,
+    "aciertos_exactos": 9,
     "partidos_pronosticados": 129,
     "jornadas_jugadas": 13,
     "jornadas_ganadas": 4,
@@ -1055,9 +1055,9 @@
             }
         },
         "J14": {
-            "puntos": 0,
-            "aciertos_1x2": 1,
-            "aciertos_exactos": 0,
+            "puntos": 2,
+            "aciertos_1x2": 2,
+            "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": false,
             "perdedor": true,
@@ -1121,10 +1121,10 @@
                 "Celta_vs_Villarreal": {
                     "id": 16421121,
                     "pronostico": "1-1",
-                    "real": "0-1",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
+                    "real": "1-1",
+                    "acierto_1x2": true,
+                    "acierto_exacto": true,
+                    "puntos": 2
                 }
             }
         }
