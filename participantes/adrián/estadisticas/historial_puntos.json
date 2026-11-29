@@ -2,15 +2,15 @@
     "participante": "adrián",
     "nombre": "Adrián",
     "insignias": [],
-    "puntos_totales": 73,
-    "puntos_partidos": 72,
+    "puntos_totales": 75,
+    "puntos_partidos": 73,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": 1,
-    "aciertos_1x2": 63,
+    "puntos_ganador_perdedor": 2,
+    "aciertos_1x2": 64,
     "aciertos_exactos": 9,
     "partidos_pronosticados": 138,
     "jornadas_jugadas": 14,
-    "jornadas_ganadas": 4,
+    "jornadas_ganadas": 5,
     "jornadas_perdidas": 3,
     "punto_partida": 0,
     "por_jornada": {
@@ -1153,11 +1153,11 @@
             }
         },
         "J14": {
-            "puntos": 1,
-            "aciertos_1x2": 1,
+            "puntos": 3,
+            "aciertos_1x2": 2,
             "aciertos_exactos": 0,
             "bonus": 0,
-            "ganador": false,
+            "ganador": true,
             "perdedor": false,
             "detalle": {
                 "Levante UD_vs_Real Racing Club": {
@@ -1203,10 +1203,10 @@
                 "Valencia_vs_Osasuna": {
                     "id": 16462482,
                     "pronostico": "2-2",
-                    "real": "0-1",
-                    "acierto_1x2": false,
+                    "real": "1-1",
+                    "acierto_1x2": true,
                     "acierto_exacto": false,
-                    "puntos": 0
+                    "puntos": 1
                 }
             }
         }

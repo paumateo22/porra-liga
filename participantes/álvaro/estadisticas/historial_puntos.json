@@ -2,12 +2,12 @@
     "participante": "álvaro",
     "nombre": "Álvaro",
     "insignias": [],
-    "puntos_totales": 74,
-    "puntos_partidos": 73,
+    "puntos_totales": 76,
+    "puntos_partidos": 75,
     "bonus_rendimiento": 2,
     "puntos_ganador_perdedor": -1,
-    "aciertos_1x2": 55,
-    "aciertos_exactos": 18,
+    "aciertos_1x2": 56,
+    "aciertos_exactos": 19,
     "partidos_pronosticados": 125,
     "jornadas_jugadas": 13,
     "jornadas_ganadas": 3,
@@ -1039,9 +1039,9 @@
             }
         },
         "J14": {
-            "puntos": -1,
-            "aciertos_1x2": 0,
-            "aciertos_exactos": 0,
+            "puntos": 1,
+            "aciertos_1x2": 1,
+            "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": false,
             "perdedor": true,
@@ -1089,10 +1089,10 @@
                 "Valencia_vs_Osasuna": {
                     "id": 16462482,
                     "pronostico": "1-1",
-                    "real": "0-1",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
+                    "real": "1-1",
+                    "acierto_1x2": true,
+                    "acierto_exacto": true,
+                    "puntos": 2
                 }
             }
         }
