@@ -2,15 +2,15 @@
     "participante": "álvaro",
     "nombre": "Álvaro",
     "insignias": [],
-    "puntos_totales": 78,
-    "puntos_partidos": 75,
+    "puntos_totales": 76,
+    "puntos_partidos": 74,
     "bonus_rendimiento": 2,
-    "puntos_ganador_perdedor": 1,
-    "aciertos_1x2": 56,
+    "puntos_ganador_perdedor": 0,
+    "aciertos_1x2": 55,
     "aciertos_exactos": 19,
     "partidos_pronosticados": 125,
     "jornadas_jugadas": 13,
-    "jornadas_ganadas": 4,
+    "jornadas_ganadas": 3,
     "jornadas_perdidas": 3,
     "punto_partida": 0,
     "por_jornada": {
@@ -1023,11 +1023,11 @@
             }
         },
         "J14": {
-            "puntos": 5,
-            "aciertos_1x2": 3,
+            "puntos": 3,
+            "aciertos_1x2": 2,
             "aciertos_exactos": 1,
             "bonus": 0,
-            "ganador": true,
+            "ganador": false,
             "perdedor": false,
             "detalle": {
                 "Levante UD_vs_Real Racing Club": {
@@ -1089,10 +1089,10 @@
                 "Celta_vs_Villarreal": {
                     "id": 16421121,
                     "pronostico": "1-1",
-                    "real": "0-0",
-                    "acierto_1x2": true,
+                    "real": "0-1",
+                    "acierto_1x2": false,
                     "acierto_exacto": false,
-                    "puntos": 1
+                    "puntos": 0
                 }
             }
         }
