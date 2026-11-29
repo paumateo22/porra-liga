@@ -2,15 +2,15 @@
     "participante": "álvaro",
     "nombre": "Álvaro",
     "insignias": [],
-    "puntos_totales": 73,
-    "puntos_partidos": 73,
+    "puntos_totales": 75,
+    "puntos_partidos": 74,
     "bonus_rendimiento": 2,
-    "puntos_ganador_perdedor": -2,
-    "aciertos_1x2": 55,
+    "puntos_ganador_perdedor": -1,
+    "aciertos_1x2": 56,
     "aciertos_exactos": 18,
     "partidos_pronosticados": 125,
     "jornadas_jugadas": 13,
-    "jornadas_ganadas": 2,
+    "jornadas_ganadas": 3,
     "jornadas_perdidas": 4,
     "punto_partida": 0,
     "por_jornada": {
@@ -645,11 +645,11 @@
             }
         },
         "J08": {
-            "puntos": 7,
+            "puntos": 8,
             "aciertos_1x2": 6,
             "aciertos_exactos": 1,
             "bonus": 0,
-            "ganador": false,
+            "ganador": true,
             "perdedor": false,
             "detalle": {
                 "Alavés_vs_Atlético": {
@@ -680,14 +680,6 @@
                     "id": 16421058,
                     "pronostico": "2-0",
                     "real": "0-0",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
-                "Real Sociedad_vs_Deportivo de A Coruña": {
-                    "id": 16421067,
-                    "pronostico": "1-1",
-                    "real": "3-2",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
@@ -1047,8 +1039,8 @@
             }
         },
         "J14": {
-            "puntos": -1,
-            "aciertos_1x2": 0,
+            "puntos": 0,
+            "aciertos_1x2": 1,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
@@ -1093,6 +1085,14 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
+                },
+                "Valencia_vs_Osasuna": {
+                    "id": 16462482,
+                    "pronostico": "1-1",
+                    "real": "0-0",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
                 }
             }
         }

@@ -7,11 +7,11 @@
             "descripcion": "Mundial 2026"
         }
     ],
-    "puntos_totales": 96,
-    "puntos_partidos": 90,
+    "puntos_totales": 95,
+    "puntos_partidos": 89,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 6,
-    "aciertos_1x2": 71,
+    "aciertos_1x2": 70,
     "aciertos_exactos": 19,
     "partidos_pronosticados": 140,
     "jornadas_jugadas": 14,
@@ -650,8 +650,8 @@
             }
         },
         "J08": {
-            "puntos": 11,
-            "aciertos_1x2": 7,
+            "puntos": 10,
+            "aciertos_1x2": 6,
             "aciertos_exactos": 3,
             "bonus": 0,
             "ganador": true,
@@ -696,14 +696,6 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
-                },
-                "Real Sociedad_vs_Deportivo de A Coruña": {
-                    "id": 16421067,
-                    "pronostico": "2-1",
-                    "real": "3-2",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
                 },
                 "Betis_vs_Osasuna": {
                     "id": 16421054,
@@ -1225,6 +1217,14 @@
                     "id": 16421129,
                     "pronostico": "3-0",
                     "real": "1-2",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "Valencia_vs_Osasuna": {
+                    "id": 16462482,
+                    "pronostico": "2-1",
+                    "real": "0-0",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0

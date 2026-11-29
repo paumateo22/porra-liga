@@ -11,6 +11,10 @@
             {
                 "slug": "pau",
                 "nombre": "Pau"
+            },
+            {
+                "slug": "álvaro",
+                "nombre": "Álvaro"
             }
         ],
         "perdedores": [
@@ -62,14 +66,6 @@
             "id_escudo_local": 2846,
             "id_escudo_visitante": 2821,
             "fecha": "2026-10-11T14:00:00"
-        },
-        {
-            "id": 16421067,
-            "local": "Real Sociedad",
-            "visitante": "Deportivo de A Coruña",
-            "id_escudo_local": 2824,
-            "id_escudo_visitante": 2832,
-            "fecha": "2026-10-11T16:15:00"
         },
         {
             "id": 16421054,
@@ -130,11 +126,6 @@
             "goles_visitante": 0,
             "estado": "finished"
         },
-        "16421067": {
-            "goles_local": 3,
-            "goles_visitante": 2,
-            "estado": "finished"
-        },
         "16421054": {
             "goles_local": 5,
             "goles_visitante": 2,
@@ -166,13 +157,13 @@
                     "descripcion": "Mundial 2026"
                 }
             ],
-            "aciertos_1x2": 7,
+            "aciertos_1x2": 6,
             "aciertos_exactos": 3,
             "bonus": 0,
             "elegible": true,
             "ganador": true,
             "perdedor": false,
-            "puntos": 11,
+            "puntos": 10,
             "pronosticados": 10,
             "predicciones": {
                 "16421062": {
@@ -204,12 +195,6 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
-                },
-                "16421067": {
-                    "pronostico": "2-1",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
                 },
                 "16421054": {
                     "pronostico": "3-1",
@@ -240,13 +225,13 @@
                     "descripcion": "Liga 2023/24"
                 }
             ],
-            "aciertos_1x2": 7,
+            "aciertos_1x2": 6,
             "aciertos_exactos": 2,
             "bonus": 0,
             "elegible": true,
             "ganador": true,
             "perdedor": false,
-            "puntos": 10,
+            "puntos": 9,
             "pronosticados": 10,
             "predicciones": {
                 "16421062": {
@@ -279,14 +264,65 @@
                     "acierto_exacto": false,
                     "puntos": 0
                 },
-                "16421067": {
-                    "pronostico": "2-0",
+                "16421054": {
+                    "pronostico": "3-1",
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
                 },
-                "16421054": {
+                "16421064": {
+                    "pronostico": "1-1",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
+                },
+                "16421063": {
+                    "pronostico": "1-1",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
+                }
+            }
+        },
+        {
+            "slug": "álvaro",
+            "nombre": "Álvaro",
+            "insignias": [],
+            "aciertos_1x2": 6,
+            "aciertos_exactos": 1,
+            "bonus": 0,
+            "elegible": true,
+            "ganador": true,
+            "perdedor": false,
+            "puntos": 8,
+            "pronosticados": 9,
+            "predicciones": {
+                "16421056": {
+                    "pronostico": "1-2",
+                    "acierto_1x2": true,
+                    "acierto_exacto": true,
+                    "puntos": 2
+                },
+                "16421060": {
                     "pronostico": "3-1",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
+                },
+                "16421066": {
+                    "pronostico": "2-1",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
+                },
+                "16421058": {
+                    "pronostico": "2-0",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "16421054": {
+                    "pronostico": "1-0",
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
@@ -309,13 +345,13 @@
             "slug": "carlos",
             "nombre": "Carlos",
             "insignias": [],
-            "aciertos_1x2": 6,
+            "aciertos_1x2": 5,
             "aciertos_exactos": 2,
             "bonus": 0,
             "elegible": true,
             "ganador": false,
             "perdedor": false,
-            "puntos": 8,
+            "puntos": 7,
             "pronosticados": 10,
             "predicciones": {
                 "16421062": {
@@ -347,12 +383,6 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
-                },
-                "16421067": {
-                    "pronostico": "2-1",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
                 },
                 "16421054": {
                     "pronostico": "1-1",
@@ -378,13 +408,13 @@
             "slug": "aitor",
             "nombre": "Aitor",
             "insignias": [],
-            "aciertos_1x2": 6,
-            "aciertos_exactos": 1,
+            "aciertos_1x2": 5,
+            "aciertos_exactos": 0,
             "bonus": 0,
             "elegible": true,
             "ganador": false,
             "perdedor": false,
-            "puntos": 7,
+            "puntos": 5,
             "pronosticados": 10,
             "predicciones": {
                 "16421062": {
@@ -417,12 +447,6 @@
                     "acierto_exacto": false,
                     "puntos": 0
                 },
-                "16421067": {
-                    "pronostico": "3-2",
-                    "acierto_1x2": true,
-                    "acierto_exacto": true,
-                    "puntos": 2
-                },
                 "16421054": {
                     "pronostico": "2-1",
                     "acierto_1x2": true,
@@ -444,79 +468,16 @@
             }
         },
         {
-            "slug": "álvaro",
-            "nombre": "Álvaro",
-            "insignias": [],
-            "aciertos_1x2": 6,
-            "aciertos_exactos": 1,
-            "bonus": 0,
-            "elegible": true,
-            "ganador": false,
-            "perdedor": false,
-            "puntos": 7,
-            "pronosticados": 9,
-            "predicciones": {
-                "16421056": {
-                    "pronostico": "1-2",
-                    "acierto_1x2": true,
-                    "acierto_exacto": true,
-                    "puntos": 2
-                },
-                "16421060": {
-                    "pronostico": "3-1",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
-                },
-                "16421066": {
-                    "pronostico": "2-1",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
-                },
-                "16421058": {
-                    "pronostico": "2-0",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
-                "16421067": {
-                    "pronostico": "1-1",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
-                "16421054": {
-                    "pronostico": "1-0",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
-                },
-                "16421064": {
-                    "pronostico": "1-1",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
-                },
-                "16421063": {
-                    "pronostico": "1-1",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
-                }
-            }
-        },
-        {
             "slug": "manu",
             "nombre": "Manu",
             "insignias": [],
-            "aciertos_1x2": 6,
+            "aciertos_1x2": 5,
             "aciertos_exactos": 0,
             "bonus": 0,
             "elegible": true,
             "ganador": false,
             "perdedor": false,
-            "puntos": 6,
+            "puntos": 5,
             "pronosticados": 10,
             "predicciones": {
                 "16421062": {
@@ -549,12 +510,6 @@
                     "acierto_exacto": false,
                     "puntos": 1
                 },
-                "16421067": {
-                    "pronostico": "2-1",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
-                },
                 "16421054": {
                     "pronostico": "3-1",
                     "acierto_1x2": true,
@@ -579,13 +534,13 @@
             "slug": "adrián",
             "nombre": "Adrián",
             "insignias": [],
-            "aciertos_1x2": 5,
+            "aciertos_1x2": 4,
             "aciertos_exactos": 0,
             "bonus": 0,
             "elegible": true,
             "ganador": false,
             "perdedor": true,
-            "puntos": 4,
+            "puntos": 3,
             "pronosticados": 10,
             "predicciones": {
                 "16421062": {
@@ -617,12 +572,6 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
-                },
-                "16421067": {
-                    "pronostico": "2-1",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
                 },
                 "16421054": {
                     "pronostico": "2-0",

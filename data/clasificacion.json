@@ -1,6 +1,6 @@
 {
     "competicion": "LaLiga 2026-27",
-    "generado": "2026-11-29T13:19:11",
+    "generado": "2026-11-29T14:05:04",
     "jornadas_calculadas": [
         "J01",
         "J02",
@@ -33,11 +33,11 @@
                     "descripcion": "Mundial 2026"
                 }
             ],
-            "puntos_totales": 96,
-            "puntos_partidos": 90,
+            "puntos_totales": 95,
+            "puntos_partidos": 89,
             "bonus_rendimiento": 0,
             "puntos_ganador_perdedor": 6,
-            "aciertos_1x2": 71,
+            "aciertos_1x2": 70,
             "aciertos_exactos": 19,
             "partidos_pronosticados": 140,
             "jornadas_jugadas": 14,
@@ -102,8 +102,8 @@
                     "perdedor": false
                 },
                 "J08": {
-                    "puntos": 11,
-                    "aciertos_1x2": 7,
+                    "puntos": 10,
+                    "aciertos_1x2": 6,
                     "aciertos_exactos": 3,
                     "bonus": 0,
                     "ganador": true,
@@ -169,15 +169,15 @@
                     "descripcion": "Liga 2023/24"
                 }
             ],
-            "puntos_totales": 82,
+            "puntos_totales": 83,
             "puntos_partidos": 79,
             "bonus_rendimiento": 0,
-            "puntos_ganador_perdedor": 3,
+            "puntos_ganador_perdedor": 4,
             "aciertos_1x2": 65,
             "aciertos_exactos": 14,
             "partidos_pronosticados": 140,
             "jornadas_jugadas": 14,
-            "jornadas_ganadas": 5,
+            "jornadas_ganadas": 6,
             "jornadas_perdidas": 2,
             "punto_partida": 0,
             "por_jornada": {
@@ -238,8 +238,8 @@
                     "perdedor": false
                 },
                 "J08": {
-                    "puntos": 10,
-                    "aciertos_1x2": 7,
+                    "puntos": 9,
+                    "aciertos_1x2": 6,
                     "aciertos_exactos": 2,
                     "bonus": 0,
                     "ganador": true,
@@ -286,11 +286,11 @@
                     "perdedor": false
                 },
                 "J14": {
-                    "puntos": 1,
-                    "aciertos_1x2": 1,
+                    "puntos": 3,
+                    "aciertos_1x2": 2,
                     "aciertos_exactos": 0,
                     "bonus": 0,
-                    "ganador": false,
+                    "ganador": true,
                     "perdedor": false
                 }
             }
@@ -300,12 +300,12 @@
             "slug": "aitor",
             "nombre": "Aitor",
             "insignias": [],
-            "puntos_totales": 78,
-            "puntos_partidos": 77,
+            "puntos_totales": 76,
+            "puntos_partidos": 75,
             "bonus_rendimiento": 0,
             "puntos_ganador_perdedor": 1,
-            "aciertos_1x2": 67,
-            "aciertos_exactos": 10,
+            "aciertos_1x2": 66,
+            "aciertos_exactos": 9,
             "partidos_pronosticados": 138,
             "jornadas_jugadas": 14,
             "jornadas_ganadas": 6,
@@ -369,9 +369,9 @@
                     "perdedor": true
                 },
                 "J08": {
-                    "puntos": 7,
-                    "aciertos_1x2": 6,
-                    "aciertos_exactos": 1,
+                    "puntos": 5,
+                    "aciertos_1x2": 5,
+                    "aciertos_exactos": 0,
                     "bonus": 0,
                     "ganador": false,
                     "perdedor": false
@@ -431,15 +431,15 @@
             "slug": "adrián",
             "nombre": "Adrián",
             "insignias": [],
-            "puntos_totales": 74,
+            "puntos_totales": 75,
             "puntos_partidos": 73,
             "bonus_rendimiento": 0,
-            "puntos_ganador_perdedor": 1,
+            "puntos_ganador_perdedor": 2,
             "aciertos_1x2": 64,
             "aciertos_exactos": 9,
             "partidos_pronosticados": 138,
             "jornadas_jugadas": 14,
-            "jornadas_ganadas": 4,
+            "jornadas_ganadas": 5,
             "jornadas_perdidas": 3,
             "punto_partida": 0,
             "por_jornada": {
@@ -500,8 +500,8 @@
                     "perdedor": false
                 },
                 "J08": {
-                    "puntos": 4,
-                    "aciertos_1x2": 5,
+                    "puntos": 3,
+                    "aciertos_1x2": 4,
                     "aciertos_exactos": 0,
                     "bonus": 0,
                     "ganador": false,
@@ -548,11 +548,11 @@
                     "perdedor": false
                 },
                 "J14": {
-                    "puntos": 1,
-                    "aciertos_1x2": 1,
+                    "puntos": 3,
+                    "aciertos_1x2": 2,
                     "aciertos_exactos": 0,
                     "bonus": 0,
-                    "ganador": false,
+                    "ganador": true,
                     "perdedor": false
                 }
             }
@@ -562,15 +562,15 @@
             "slug": "álvaro",
             "nombre": "Álvaro",
             "insignias": [],
-            "puntos_totales": 73,
-            "puntos_partidos": 73,
+            "puntos_totales": 75,
+            "puntos_partidos": 74,
             "bonus_rendimiento": 2,
-            "puntos_ganador_perdedor": -2,
-            "aciertos_1x2": 55,
+            "puntos_ganador_perdedor": -1,
+            "aciertos_1x2": 56,
             "aciertos_exactos": 18,
             "partidos_pronosticados": 125,
             "jornadas_jugadas": 13,
-            "jornadas_ganadas": 2,
+            "jornadas_ganadas": 3,
             "jornadas_perdidas": 4,
             "punto_partida": 0,
             "por_jornada": {
@@ -631,11 +631,11 @@
                     "perdedor": false
                 },
                 "J08": {
-                    "puntos": 7,
+                    "puntos": 8,
                     "aciertos_1x2": 6,
                     "aciertos_exactos": 1,
                     "bonus": 0,
-                    "ganador": false,
+                    "ganador": true,
                     "perdedor": false
                 },
                 "J09": {
@@ -671,8 +671,8 @@
                     "perdedor": true
                 },
                 "J14": {
-                    "puntos": -1,
-                    "aciertos_1x2": 0,
+                    "puntos": 0,
+                    "aciertos_1x2": 1,
                     "aciertos_exactos": 0,
                     "bonus": 0,
                     "ganador": false,
@@ -685,16 +685,16 @@
             "slug": "carlos",
             "nombre": "Carlos",
             "insignias": [],
-            "puntos_totales": 67,
-            "puntos_partidos": 67,
+            "puntos_totales": 65,
+            "puntos_partidos": 66,
             "bonus_rendimiento": 0,
-            "puntos_ganador_perdedor": 0,
-            "aciertos_1x2": 58,
+            "puntos_ganador_perdedor": -1,
+            "aciertos_1x2": 57,
             "aciertos_exactos": 9,
             "partidos_pronosticados": 129,
             "jornadas_jugadas": 13,
             "jornadas_ganadas": 3,
-            "jornadas_perdidas": 3,
+            "jornadas_perdidas": 4,
             "punto_partida": 0,
             "por_jornada": {
                 "J01": {
@@ -754,8 +754,8 @@
                     "perdedor": false
                 },
                 "J08": {
-                    "puntos": 8,
-                    "aciertos_1x2": 6,
+                    "puntos": 7,
+                    "aciertos_1x2": 5,
                     "aciertos_exactos": 2,
                     "bonus": 0,
                     "ganador": false,
@@ -794,12 +794,12 @@
                     "perdedor": false
                 },
                 "J14": {
-                    "puntos": 1,
+                    "puntos": 0,
                     "aciertos_1x2": 1,
                     "aciertos_exactos": 0,
                     "bonus": 0,
                     "ganador": false,
-                    "perdedor": false
+                    "perdedor": true
                 }
             }
         },
@@ -808,11 +808,11 @@
             "slug": "manu",
             "nombre": "Manu",
             "insignias": [],
-            "puntos_totales": 46,
-            "puntos_partidos": 40,
+            "puntos_totales": 45,
+            "puntos_partidos": 39,
             "bonus_rendimiento": 0,
             "puntos_ganador_perdedor": 2,
-            "aciertos_1x2": 37,
+            "aciertos_1x2": 36,
             "aciertos_exactos": 3,
             "partidos_pronosticados": 70,
             "jornadas_jugadas": 7,
@@ -861,8 +861,8 @@
                     "perdedor": false
                 },
                 "J08": {
-                    "puntos": 6,
-                    "aciertos_1x2": 6,
+                    "puntos": 5,
+                    "aciertos_1x2": 5,
                     "aciertos_exactos": 0,
                     "bonus": 0,
                     "ganador": false,

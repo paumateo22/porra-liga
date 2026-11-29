@@ -2,12 +2,12 @@
     "participante": "aitor",
     "nombre": "Aitor",
     "insignias": [],
-    "puntos_totales": 78,
-    "puntos_partidos": 77,
+    "puntos_totales": 76,
+    "puntos_partidos": 75,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 1,
-    "aciertos_1x2": 67,
-    "aciertos_exactos": 10,
+    "aciertos_1x2": 66,
+    "aciertos_exactos": 9,
     "partidos_pronosticados": 138,
     "jornadas_jugadas": 14,
     "jornadas_ganadas": 6,
@@ -645,9 +645,9 @@
             }
         },
         "J08": {
-            "puntos": 7,
-            "aciertos_1x2": 6,
-            "aciertos_exactos": 1,
+            "puntos": 5,
+            "aciertos_1x2": 5,
+            "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
             "perdedor": false,
@@ -691,14 +691,6 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
-                },
-                "Real Sociedad_vs_Deportivo de A Coruña": {
-                    "id": 16421067,
-                    "pronostico": "3-2",
-                    "real": "3-2",
-                    "acierto_1x2": true,
-                    "acierto_exacto": true,
-                    "puntos": 2
                 },
                 "Betis_vs_Osasuna": {
                     "id": 16421054,
@@ -1204,6 +1196,14 @@
                     "id": 16421129,
                     "pronostico": "4-1",
                     "real": "1-2",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "Valencia_vs_Osasuna": {
+                    "id": 16462482,
+                    "pronostico": "0-1",
+                    "real": "0-0",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
