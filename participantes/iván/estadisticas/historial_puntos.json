@@ -7,15 +7,15 @@
             "descripcion": "Mundial 2026"
         }
     ],
-    "puntos_totales": 95,
+    "puntos_totales": 94,
     "puntos_partidos": 89,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": 6,
+    "puntos_ganador_perdedor": 5,
     "aciertos_1x2": 70,
     "aciertos_exactos": 19,
     "partidos_pronosticados": 140,
     "jornadas_jugadas": 14,
-    "jornadas_ganadas": 7,
+    "jornadas_ganadas": 6,
     "jornadas_perdidas": 1,
     "punto_partida": 0,
     "por_jornada": {
@@ -1174,11 +1174,11 @@
             }
         },
         "J14": {
-            "puntos": 3,
+            "puntos": 2,
             "aciertos_1x2": 2,
             "aciertos_exactos": 0,
             "bonus": 0,
-            "ganador": true,
+            "ganador": false,
             "perdedor": false,
             "detalle": {
                 "Levante UD_vs_Real Racing Club": {
@@ -1224,7 +1224,7 @@
                 "Valencia_vs_Osasuna": {
                     "id": 16462482,
                     "pronostico": "2-1",
-                    "real": "0-0",
+                    "real": "0-1",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0

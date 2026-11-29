@@ -7,15 +7,15 @@
             "descripcion": "Liga 2023/24"
         }
     ],
-    "puntos_totales": 83,
-    "puntos_partidos": 79,
+    "puntos_totales": 81,
+    "puntos_partidos": 78,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": 4,
-    "aciertos_1x2": 65,
+    "puntos_ganador_perdedor": 3,
+    "aciertos_1x2": 64,
     "aciertos_exactos": 14,
     "partidos_pronosticados": 140,
     "jornadas_jugadas": 14,
-    "jornadas_ganadas": 6,
+    "jornadas_ganadas": 5,
     "jornadas_perdidas": 2,
     "punto_partida": 0,
     "por_jornada": {
@@ -1174,11 +1174,11 @@
             }
         },
         "J14": {
-            "puntos": 3,
-            "aciertos_1x2": 2,
+            "puntos": 1,
+            "aciertos_1x2": 1,
             "aciertos_exactos": 0,
             "bonus": 0,
-            "ganador": true,
+            "ganador": false,
             "perdedor": false,
             "detalle": {
                 "Levante UD_vs_Real Racing Club": {
@@ -1224,10 +1224,10 @@
                 "Valencia_vs_Osasuna": {
                     "id": 16462482,
                     "pronostico": "1-1",
-                    "real": "0-0",
-                    "acierto_1x2": true,
+                    "real": "0-1",
+                    "acierto_1x2": false,
                     "acierto_exacto": false,
-                    "puntos": 1
+                    "puntos": 0
                 }
             }
         }
