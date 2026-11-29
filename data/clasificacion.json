@@ -1,6 +1,6 @@
 {
     "competicion": "LaLiga 2026-27",
-    "generado": "2026-11-29T16:40:12",
+    "generado": "2026-11-29T17:31:11",
     "jornadas_calculadas": [
         "J01",
         "J02",
@@ -33,12 +33,12 @@
                     "descripcion": "Mundial 2026"
                 }
             ],
-            "puntos_totales": 95,
-            "puntos_partidos": 89,
+            "puntos_totales": 96,
+            "puntos_partidos": 90,
             "bonus_rendimiento": 0,
             "puntos_ganador_perdedor": 6,
             "aciertos_1x2": 70,
-            "aciertos_exactos": 19,
+            "aciertos_exactos": 20,
             "partidos_pronosticados": 140,
             "jornadas_jugadas": 14,
             "jornadas_ganadas": 7,
@@ -150,9 +150,9 @@
                     "perdedor": false
                 },
                 "J14": {
-                    "puntos": 4,
+                    "puntos": 5,
                     "aciertos_1x2": 3,
-                    "aciertos_exactos": 0,
+                    "aciertos_exactos": 1,
                     "bonus": 0,
                     "ganador": true,
                     "perdedor": false
@@ -300,12 +300,12 @@
             "slug": "álvaro",
             "nombre": "Álvaro",
             "insignias": [],
-            "puntos_totales": 77,
-            "puntos_partidos": 75,
+            "puntos_totales": 78,
+            "puntos_partidos": 76,
             "bonus_rendimiento": 2,
             "puntos_ganador_perdedor": 0,
             "aciertos_1x2": 56,
-            "aciertos_exactos": 19,
+            "aciertos_exactos": 20,
             "partidos_pronosticados": 125,
             "jornadas_jugadas": 13,
             "jornadas_ganadas": 3,
@@ -409,9 +409,9 @@
                     "perdedor": true
                 },
                 "J14": {
-                    "puntos": 3,
+                    "puntos": 4,
                     "aciertos_1x2": 2,
-                    "aciertos_exactos": 1,
+                    "aciertos_exactos": 2,
                     "bonus": 0,
                     "ganador": false,
                     "perdedor": false
@@ -554,12 +554,12 @@
             "slug": "adrián",
             "nombre": "Adrián",
             "insignias": [],
-            "puntos_totales": 75,
-            "puntos_partidos": 73,
+            "puntos_totales": 76,
+            "puntos_partidos": 74,
             "bonus_rendimiento": 0,
             "puntos_ganador_perdedor": 2,
             "aciertos_1x2": 64,
-            "aciertos_exactos": 9,
+            "aciertos_exactos": 10,
             "partidos_pronosticados": 138,
             "jornadas_jugadas": 14,
             "jornadas_ganadas": 5,
@@ -671,9 +671,9 @@
                     "perdedor": false
                 },
                 "J14": {
-                    "puntos": 4,
+                    "puntos": 5,
                     "aciertos_1x2": 3,
-                    "aciertos_exactos": 0,
+                    "aciertos_exactos": 1,
                     "bonus": 0,
                     "ganador": true,
                     "perdedor": false
