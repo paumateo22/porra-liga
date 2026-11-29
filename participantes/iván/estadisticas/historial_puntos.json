@@ -696,14 +696,6 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
-                },
-                "Levante UD_vs_Sevilla": {
-                    "id": 16421063,
-                    "pronostico": "1-2",
-                    "real": "3-3",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
                 }
             }
         },
@@ -1228,6 +1220,14 @@
                     "acierto_1x2": true,
                     "acierto_exacto": true,
                     "puntos": 2
+                },
+                "Real Sociedad_vs_Sevilla": {
+                    "id": 16462479,
+                    "pronostico": "2-2",
+                    "real": "0-1",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
                 }
             }
         }

@@ -2,16 +2,16 @@
     "participante": "álvaro",
     "nombre": "Álvaro",
     "insignias": [],
-    "puntos_totales": 76,
-    "puntos_partidos": 74,
+    "puntos_totales": 73,
+    "puntos_partidos": 73,
     "bonus_rendimiento": 2,
-    "puntos_ganador_perdedor": 0,
-    "aciertos_1x2": 55,
+    "puntos_ganador_perdedor": -2,
+    "aciertos_1x2": 54,
     "aciertos_exactos": 19,
     "partidos_pronosticados": 125,
     "jornadas_jugadas": 13,
-    "jornadas_ganadas": 3,
-    "jornadas_perdidas": 3,
+    "jornadas_ganadas": 2,
+    "jornadas_perdidas": 4,
     "punto_partida": 0,
     "por_jornada": {
         "J01": {
@@ -645,11 +645,11 @@
             }
         },
         "J08": {
-            "puntos": 6,
-            "aciertos_1x2": 4,
+            "puntos": 4,
+            "aciertos_1x2": 3,
             "aciertos_exactos": 1,
             "bonus": 0,
-            "ganador": true,
+            "ganador": false,
             "perdedor": false,
             "detalle": {
                 "Alavés_vs_Atlético": {
@@ -683,14 +683,6 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
-                },
-                "Levante UD_vs_Sevilla": {
-                    "id": 16421063,
-                    "pronostico": "1-1",
-                    "real": "3-3",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
                 }
             }
         },
@@ -1023,12 +1015,12 @@
             }
         },
         "J14": {
-            "puntos": 3,
+            "puntos": 2,
             "aciertos_1x2": 2,
             "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": false,
-            "perdedor": false,
+            "perdedor": true,
             "detalle": {
                 "Levante UD_vs_Real Racing Club": {
                     "id": 16421127,
@@ -1090,6 +1082,14 @@
                     "id": 16421121,
                     "pronostico": "1-1",
                     "real": "1-2",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "Real Sociedad_vs_Sevilla": {
+                    "id": 16462479,
+                    "pronostico": "1-1",
+                    "real": "0-1",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
