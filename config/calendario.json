@@ -2067,6 +2067,22 @@
             "fecha": "2027-02-28T20:00:00"
         },
         {
+            "id": 16462636,
+            "local": "Celta",
+            "visitante": "Espanyol",
+            "id_escudo_local": 2821,
+            "id_escudo_visitante": 2814,
+            "fecha": "2027-02-28T20:00:00"
+        },
+        {
+            "id": 16462639,
+            "local": "Getafe",
+            "visitante": "Alavés",
+            "id_escudo_local": 2859,
+            "id_escudo_visitante": 2885,
+            "fecha": "2027-02-28T20:00:00"
+        },
+        {
             "id": 16462642,
             "local": "Levante UD",
             "visitante": "Deportivo de A Coruña",
@@ -2096,6 +2112,14 @@
             "visitante": "Rayo",
             "id_escudo_local": 2835,
             "id_escudo_visitante": 2818,
+            "fecha": "2027-02-28T20:00:00"
+        },
+        {
+            "id": 16462657,
+            "local": "Real Sociedad",
+            "visitante": "Elche",
+            "id_escudo_local": 2824,
+            "id_escudo_visitante": 2846,
             "fecha": "2027-02-28T20:00:00"
         }
     ],
@@ -2313,35 +2337,11 @@
             "fecha": "2027-03-21T20:00:00"
         },
         {
-            "id": 16462695,
-            "local": "Real Sociedad",
-            "visitante": "Alavés",
-            "id_escudo_local": 2824,
-            "id_escudo_visitante": 2885,
-            "fecha": "2027-03-21T20:00:00"
-        },
-        {
-            "id": 16462696,
-            "local": "Sevilla",
-            "visitante": "Elche",
-            "id_escudo_local": 2833,
-            "id_escudo_visitante": 2846,
-            "fecha": "2027-03-21T20:00:00"
-        },
-        {
             "id": 16462697,
             "local": "Valencia",
             "visitante": "Deportivo de A Coruña",
             "id_escudo_local": 2828,
             "id_escudo_visitante": 2832,
-            "fecha": "2027-03-21T20:00:00"
-        },
-        {
-            "id": 16462698,
-            "local": "Villarreal",
-            "visitante": "Málaga CF",
-            "id_escudo_local": 2819,
-            "id_escudo_visitante": 2830,
             "fecha": "2027-03-21T20:00:00"
         }
     ],
