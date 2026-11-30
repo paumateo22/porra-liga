@@ -7,15 +7,15 @@
             "descripcion": "Liga 2023/24"
         }
     ],
-    "puntos_totales": 83,
-    "puntos_partidos": 80,
+    "puntos_totales": 88,
+    "puntos_partidos": 84,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": 3,
-    "aciertos_1x2": 64,
+    "puntos_ganador_perdedor": 4,
+    "aciertos_1x2": 68,
     "aciertos_exactos": 16,
     "partidos_pronosticados": 140,
     "jornadas_jugadas": 14,
-    "jornadas_ganadas": 5,
+    "jornadas_ganadas": 6,
     "jornadas_perdidas": 2,
     "punto_partida": 0,
     "por_jornada": {
@@ -650,11 +650,11 @@
             }
         },
         "J08": {
-            "puntos": 5,
-            "aciertos_1x2": 3,
+            "puntos": 10,
+            "aciertos_1x2": 7,
             "aciertos_exactos": 2,
             "bonus": 0,
-            "ganador": false,
+            "ganador": true,
             "perdedor": false,
             "detalle": {
                 "Málaga CF_vs_Espanyol": {
@@ -696,6 +696,38 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
+                },
+                "Real Sociedad_vs_Deportivo de A Coruña": {
+                    "id": 16421067,
+                    "pronostico": "2-0",
+                    "real": "3-2",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
+                },
+                "Betis_vs_Osasuna": {
+                    "id": 16421054,
+                    "pronostico": "3-1",
+                    "real": "5-2",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
+                },
+                "Real Racing Club_vs_Valencia": {
+                    "id": 16421064,
+                    "pronostico": "1-1",
+                    "real": "2-2",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
+                },
+                "Levante UD_vs_Sevilla": {
+                    "id": 16421063,
+                    "pronostico": "1-1",
+                    "real": "3-3",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
                 }
             }
         },

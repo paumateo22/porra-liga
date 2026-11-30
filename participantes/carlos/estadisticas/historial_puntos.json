@@ -2,15 +2,15 @@
     "participante": "carlos",
     "nombre": "Carlos",
     "insignias": [],
-    "puntos_totales": 65,
-    "puntos_partidos": 65,
+    "puntos_totales": 67,
+    "puntos_partidos": 68,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": 0,
-    "aciertos_1x2": 57,
-    "aciertos_exactos": 8,
+    "puntos_ganador_perdedor": -1,
+    "aciertos_1x2": 59,
+    "aciertos_exactos": 9,
     "partidos_pronosticados": 129,
     "jornadas_jugadas": 13,
-    "jornadas_ganadas": 4,
+    "jornadas_ganadas": 3,
     "jornadas_perdidas": 4,
     "punto_partida": 0,
     "por_jornada": {
@@ -645,11 +645,11 @@
             }
         },
         "J08": {
-            "puntos": 6,
-            "aciertos_1x2": 4,
-            "aciertos_exactos": 1,
+            "puntos": 8,
+            "aciertos_1x2": 6,
+            "aciertos_exactos": 2,
             "bonus": 0,
-            "ganador": true,
+            "ganador": false,
             "perdedor": false,
             "detalle": {
                 "Málaga CF_vs_Espanyol": {
@@ -688,6 +688,38 @@
                     "id": 16421058,
                     "pronostico": "2-1",
                     "real": "0-0",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "Real Sociedad_vs_Deportivo de A Coruña": {
+                    "id": 16421067,
+                    "pronostico": "2-1",
+                    "real": "3-2",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
+                },
+                "Betis_vs_Osasuna": {
+                    "id": 16421054,
+                    "pronostico": "1-1",
+                    "real": "5-2",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "Real Racing Club_vs_Valencia": {
+                    "id": 16421064,
+                    "pronostico": "2-2",
+                    "real": "2-2",
+                    "acierto_1x2": true,
+                    "acierto_exacto": true,
+                    "puntos": 2
+                },
+                "Levante UD_vs_Sevilla": {
+                    "id": 16421063,
+                    "pronostico": "1-2",
+                    "real": "3-3",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0

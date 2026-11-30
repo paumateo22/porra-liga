@@ -2,11 +2,11 @@
     "participante": "álvaro",
     "nombre": "Álvaro",
     "insignias": [],
-    "puntos_totales": 73,
-    "puntos_partidos": 73,
+    "puntos_totales": 76,
+    "puntos_partidos": 76,
     "bonus_rendimiento": 2,
     "puntos_ganador_perdedor": -2,
-    "aciertos_1x2": 54,
+    "aciertos_1x2": 57,
     "aciertos_exactos": 19,
     "partidos_pronosticados": 125,
     "jornadas_jugadas": 13,
@@ -645,8 +645,8 @@
             }
         },
         "J08": {
-            "puntos": 4,
-            "aciertos_1x2": 3,
+            "puntos": 7,
+            "aciertos_1x2": 6,
             "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": false,
@@ -683,6 +683,38 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
+                },
+                "Real Sociedad_vs_Deportivo de A Coruña": {
+                    "id": 16421067,
+                    "pronostico": "1-1",
+                    "real": "3-2",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "Betis_vs_Osasuna": {
+                    "id": 16421054,
+                    "pronostico": "1-0",
+                    "real": "5-2",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
+                },
+                "Real Racing Club_vs_Valencia": {
+                    "id": 16421064,
+                    "pronostico": "1-1",
+                    "real": "2-2",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
+                },
+                "Levante UD_vs_Sevilla": {
+                    "id": 16421063,
+                    "pronostico": "1-1",
+                    "real": "3-3",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
                 }
             }
         },
