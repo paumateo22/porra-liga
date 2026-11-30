@@ -908,17 +908,6 @@
     ],
     "J09": [
         {
-            "id": 16421070,
-            "local": "Deportivo de A Coruña",
-            "visitante": "Levante UD",
-            "id_escudo_local": 2832,
-            "id_escudo_visitante": 2849,
-            "fecha": "2026-10-16T21:00:00",
-            "goles_local": 1,
-            "goles_visitante": 1,
-            "estado": "finished"
-        },
-        {
             "id": 16421071,
             "local": "Espanyol",
             "visitante": "Atlético",
@@ -1573,9 +1562,9 @@
             "id_escudo_local": 2814,
             "id_escudo_visitante": 2859,
             "fecha": "2026-11-30T21:00:00",
-            "goles_local": null,
-            "goles_visitante": null,
-            "estado": "notstarted"
+            "goles_local": 0,
+            "goles_visitante": 0,
+            "estado": "inprogress"
         }
     ],
     "J15": [
