@@ -1,7 +1,7 @@
 {
     "clave": "J14",
     "jornada": 14,
-    "cerrada": false,
+    "cerrada": true,
     "resultado_jornada": {
         "ganadores": [
             {
@@ -19,7 +19,7 @@
                 "nombre": "Carlos"
             }
         ],
-        "ganador_seguro": false,
+        "ganador_seguro": true,
         "perdedor_seguro": true
     },
     "partidos": [
@@ -153,7 +153,7 @@
         "16421122": {
             "goles_local": 0,
             "goles_visitante": 0,
-            "estado": "inprogress"
+            "estado": "finished"
         }
     },
     "jugadores": [
