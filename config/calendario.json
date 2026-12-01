@@ -657,6 +657,14 @@
     ],
     "J09": [
         {
+            "id": 16421070,
+            "local": "Deportivo de A Coruña",
+            "visitante": "Levante UD",
+            "id_escudo_local": 2832,
+            "id_escudo_visitante": 2849,
+            "fecha": "2026-10-16T21:00:00"
+        },
+        {
             "id": 16421071,
             "local": "Espanyol",
             "visitante": "Atlético",
@@ -1842,14 +1850,6 @@
             "visitante": "Málaga CF",
             "id_escudo_local": 2832,
             "id_escudo_visitante": 2830,
-            "fecha": "2027-02-07T20:00:00"
-        },
-        {
-            "id": 16462552,
-            "local": "Elche",
-            "visitante": "Levante UD",
-            "id_escudo_local": 2846,
-            "id_escudo_visitante": 2849,
             "fecha": "2027-02-07T20:00:00"
         },
         {
