@@ -2,12 +2,12 @@
     "participante": "álvaro",
     "nombre": "Álvaro",
     "insignias": [],
-    "puntos_totales": 74,
-    "puntos_partidos": 75,
-    "bonus_rendimiento": 0,
+    "puntos_totales": 78,
+    "puntos_partidos": 77,
+    "bonus_rendimiento": 2,
     "puntos_ganador_perdedor": -1,
-    "aciertos_1x2": 57,
-    "aciertos_exactos": 18,
+    "aciertos_1x2": 58,
+    "aciertos_exactos": 19,
     "partidos_pronosticados": 125,
     "jornadas_jugadas": 13,
     "jornadas_ganadas": 2,
@@ -719,13 +719,21 @@
             }
         },
         "J09": {
-            "puntos": 9,
-            "aciertos_1x2": 7,
-            "aciertos_exactos": 1,
-            "bonus": 0,
+            "puntos": 13,
+            "aciertos_1x2": 8,
+            "aciertos_exactos": 2,
+            "bonus": 2,
             "ganador": true,
             "perdedor": false,
             "detalle": {
+                "Deportivo de A Coruña_vs_Levante UD": {
+                    "id": 16421070,
+                    "pronostico": "1-1",
+                    "real": "1-1",
+                    "acierto_1x2": true,
+                    "acierto_exacto": true,
+                    "puntos": 2
+                },
                 "Espanyol_vs_Atlético": {
                     "id": 16421071,
                     "pronostico": "1-3",

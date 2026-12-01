@@ -718,6 +718,14 @@
             "ganador": false,
             "perdedor": false,
             "detalle": {
+                "Deportivo de A Coruña_vs_Levante UD": {
+                    "id": 16421070,
+                    "pronostico": "2-1",
+                    "real": "1-1",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
                 "Espanyol_vs_Atlético": {
                     "id": 16421071,
                     "pronostico": "1-3",
