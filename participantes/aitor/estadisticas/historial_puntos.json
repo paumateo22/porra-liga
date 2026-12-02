@@ -2,11 +2,11 @@
     "participante": "aitor",
     "nombre": "Aitor",
     "insignias": [],
-    "puntos_totales": 77,
-    "puntos_partidos": 77,
+    "puntos_totales": 78,
+    "puntos_partidos": 78,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 0,
-    "aciertos_1x2": 67,
+    "aciertos_1x2": 68,
     "aciertos_exactos": 10,
     "partidos_pronosticados": 140,
     "jornadas_jugadas": 15,
@@ -1243,8 +1243,8 @@
             }
         },
         "J23": {
-            "puntos": 0,
-            "aciertos_1x2": 0,
+            "puntos": 1,
+            "aciertos_1x2": 1,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
@@ -1253,10 +1253,10 @@
                 "Real Sociedad_vs_Real Madrid": {
                     "id": 16462564,
                     "pronostico": "2-3",
-                    "real": "0-0",
-                    "acierto_1x2": false,
+                    "real": "0-1",
+                    "acierto_1x2": true,
                     "acierto_exacto": false,
-                    "puntos": 0
+                    "puntos": 1
                 }
             }
         }

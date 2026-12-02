@@ -88,7 +88,7 @@
     "resultados": {
         "16462564": {
             "goles_local": 0,
-            "goles_visitante": 0,
+            "goles_visitante": 1,
             "estado": "inprogress"
         },
         "16462558": {
@@ -142,20 +142,20 @@
             "slug": "adrián",
             "nombre": "Adrián",
             "insignias": [],
-            "aciertos_1x2": 0,
+            "aciertos_1x2": 1,
             "aciertos_exactos": 0,
             "bonus": 0,
             "elegible": false,
             "ganador": false,
             "perdedor": false,
-            "puntos": 0,
+            "puntos": 1,
             "pronosticados": 2,
             "predicciones": {
                 "16462564": {
                     "pronostico": "1-2",
-                    "acierto_1x2": false,
+                    "acierto_1x2": true,
                     "acierto_exacto": false,
-                    "puntos": 0
+                    "puntos": 1
                 }
             }
         },
@@ -163,20 +163,20 @@
             "slug": "aitor",
             "nombre": "Aitor",
             "insignias": [],
-            "aciertos_1x2": 0,
+            "aciertos_1x2": 1,
             "aciertos_exactos": 0,
             "bonus": 0,
             "elegible": false,
             "ganador": false,
             "perdedor": false,
-            "puntos": 0,
+            "puntos": 1,
             "pronosticados": 2,
             "predicciones": {
                 "16462564": {
                     "pronostico": "2-3",
-                    "acierto_1x2": false,
+                    "acierto_1x2": true,
                     "acierto_exacto": false,
-                    "puntos": 0
+                    "puntos": 1
                 }
             }
         },
@@ -184,20 +184,20 @@
             "slug": "carlos",
             "nombre": "Carlos",
             "insignias": [],
-            "aciertos_1x2": 0,
+            "aciertos_1x2": 1,
             "aciertos_exactos": 0,
             "bonus": 0,
             "elegible": false,
             "ganador": false,
             "perdedor": false,
-            "puntos": 0,
+            "puntos": 1,
             "pronosticados": 2,
             "predicciones": {
                 "16462564": {
                     "pronostico": "2-3",
-                    "acierto_1x2": false,
+                    "acierto_1x2": true,
                     "acierto_exacto": false,
-                    "puntos": 0
+                    "puntos": 1
                 }
             }
         },
@@ -210,20 +210,20 @@
                     "descripcion": "Mundial 2026"
                 }
             ],
-            "aciertos_1x2": 0,
+            "aciertos_1x2": 1,
             "aciertos_exactos": 0,
             "bonus": 0,
             "elegible": false,
             "ganador": false,
             "perdedor": false,
-            "puntos": 0,
+            "puntos": 1,
             "pronosticados": 2,
             "predicciones": {
                 "16462564": {
                     "pronostico": "1-2",
-                    "acierto_1x2": false,
+                    "acierto_1x2": true,
                     "acierto_exacto": false,
-                    "puntos": 0
+                    "puntos": 1
                 }
             }
         },
@@ -236,20 +236,20 @@
                     "descripcion": "Liga 2023/24"
                 }
             ],
-            "aciertos_1x2": 0,
+            "aciertos_1x2": 1,
             "aciertos_exactos": 0,
             "bonus": 0,
             "elegible": false,
             "ganador": false,
             "perdedor": false,
-            "puntos": 0,
+            "puntos": 1,
             "pronosticados": 2,
             "predicciones": {
                 "16462564": {
                     "pronostico": "1-2",
-                    "acierto_1x2": false,
+                    "acierto_1x2": true,
                     "acierto_exacto": false,
-                    "puntos": 0
+                    "puntos": 1
                 }
             }
         }

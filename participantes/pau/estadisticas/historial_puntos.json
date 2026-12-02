@@ -7,11 +7,11 @@
             "descripcion": "Liga 2023/24"
         }
     ],
-    "puntos_totales": 89,
-    "puntos_partidos": 85,
+    "puntos_totales": 90,
+    "puntos_partidos": 86,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 4,
-    "aciertos_1x2": 68,
+    "aciertos_1x2": 69,
     "aciertos_exactos": 17,
     "partidos_pronosticados": 142,
     "jornadas_jugadas": 15,
@@ -1264,8 +1264,8 @@
             }
         },
         "J23": {
-            "puntos": 0,
-            "aciertos_1x2": 0,
+            "puntos": 1,
+            "aciertos_1x2": 1,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
@@ -1274,10 +1274,10 @@
                 "Real Sociedad_vs_Real Madrid": {
                     "id": 16462564,
                     "pronostico": "1-2",
-                    "real": "0-0",
-                    "acierto_1x2": false,
+                    "real": "0-1",
+                    "acierto_1x2": true,
                     "acierto_exacto": false,
-                    "puntos": 0
+                    "puntos": 1
                 }
             }
         }
