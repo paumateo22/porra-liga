@@ -7,11 +7,11 @@
             "descripcion": "Mundial 2026"
         }
     ],
-    "puntos_totales": 99,
-    "puntos_partidos": 93,
+    "puntos_totales": 100,
+    "puntos_partidos": 94,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 6,
-    "aciertos_1x2": 73,
+    "aciertos_1x2": 74,
     "aciertos_exactos": 20,
     "partidos_pronosticados": 142,
     "jornadas_jugadas": 15,
@@ -1256,8 +1256,8 @@
             }
         },
         "J23": {
-            "puntos": 1,
-            "aciertos_1x2": 1,
+            "puntos": 2,
+            "aciertos_1x2": 2,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
@@ -1274,10 +1274,10 @@
                 "FC Barcelona_vs_Atlético": {
                     "id": 16462558,
                     "pronostico": "2-0",
-                    "real": "0-0",
-                    "acierto_1x2": false,
+                    "real": "1-0",
+                    "acierto_1x2": true,
                     "acierto_exacto": false,
-                    "puntos": 0
+                    "puntos": 1
                 }
             }
         }
