@@ -1,0 +1,25 @@
+{
+    "participante": "iván",
+    "nombre": "Iván",
+    "jornada": 23,
+    "generado": "2026-12-02T08:19:53",
+    "ingerido": "2026-12-02T15:57:43",
+    "predicciones": [
+        {
+            "id": 16462564,
+            "local": "Real Sociedad",
+            "visitante": "Real Madrid",
+            "fecha": "2026-12-02T19:00:00",
+            "goles_local": 1,
+            "goles_visitante": 2
+        },
+        {
+            "id": 16462558,
+            "local": "FC Barcelona",
+            "visitante": "Atlético",
+            "fecha": "2026-12-02T21:30:00",
+            "goles_local": 2,
+            "goles_visitante": 0
+        }
+    ]
+}
