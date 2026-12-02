@@ -1,0 +1,257 @@
+{
+    "clave": "J23",
+    "jornada": 23,
+    "cerrada": false,
+    "resultado_jornada": null,
+    "partidos": [
+        {
+            "id": 16462564,
+            "local": "Real Sociedad",
+            "visitante": "Real Madrid",
+            "id_escudo_local": 2824,
+            "id_escudo_visitante": 2829,
+            "fecha": "2026-12-02T19:00:00"
+        },
+        {
+            "id": 16462558,
+            "local": "FC Barcelona",
+            "visitante": "Atlético",
+            "id_escudo_local": 2817,
+            "id_escudo_visitante": 2836,
+            "fecha": "2026-12-02T21:30:00"
+        },
+        {
+            "id": 16462540,
+            "local": "Alavés",
+            "visitante": "Celta",
+            "id_escudo_local": 2885,
+            "id_escudo_visitante": 2821,
+            "fecha": "2027-02-07T20:00:00"
+        },
+        {
+            "id": 16462543,
+            "local": "Athletic",
+            "visitante": "Osasuna",
+            "id_escudo_local": 2825,
+            "id_escudo_visitante": 2820,
+            "fecha": "2027-02-07T20:00:00"
+        },
+        {
+            "id": 16462546,
+            "local": "Betis",
+            "visitante": "Sevilla",
+            "id_escudo_local": 2816,
+            "id_escudo_visitante": 2833,
+            "fecha": "2027-02-07T20:00:00"
+        },
+        {
+            "id": 16462549,
+            "local": "Deportivo de A Coruña",
+            "visitante": "Málaga CF",
+            "id_escudo_local": 2832,
+            "id_escudo_visitante": 2830,
+            "fecha": "2027-02-07T20:00:00"
+        },
+        {
+            "id": 16462552,
+            "local": "Elche",
+            "visitante": "Levante UD",
+            "id_escudo_local": 2846,
+            "id_escudo_visitante": 2849,
+            "fecha": "2027-02-07T20:00:00"
+        },
+        {
+            "id": 16462555,
+            "local": "Espanyol",
+            "visitante": "Rayo",
+            "id_escudo_local": 2814,
+            "id_escudo_visitante": 2818,
+            "fecha": "2027-02-07T20:00:00"
+        },
+        {
+            "id": 16462561,
+            "local": "Getafe",
+            "visitante": "Villarreal",
+            "id_escudo_local": 2859,
+            "id_escudo_visitante": 2819,
+            "fecha": "2027-02-07T20:00:00"
+        },
+        {
+            "id": 16462567,
+            "local": "Valencia",
+            "visitante": "Real Racing Club",
+            "id_escudo_local": 2828,
+            "id_escudo_visitante": 2835,
+            "fecha": "2027-02-07T20:00:00"
+        }
+    ],
+    "resultados": {
+        "16462564": {
+            "goles_local": 0,
+            "goles_visitante": 0,
+            "estado": "inprogress"
+        },
+        "16462558": {
+            "goles_local": null,
+            "goles_visitante": null,
+            "estado": "notstarted"
+        },
+        "16462540": {
+            "goles_local": null,
+            "goles_visitante": null,
+            "estado": "notstarted"
+        },
+        "16462543": {
+            "goles_local": null,
+            "goles_visitante": null,
+            "estado": "notstarted"
+        },
+        "16462546": {
+            "goles_local": null,
+            "goles_visitante": null,
+            "estado": "notstarted"
+        },
+        "16462549": {
+            "goles_local": null,
+            "goles_visitante": null,
+            "estado": "notstarted"
+        },
+        "16462552": {
+            "goles_local": null,
+            "goles_visitante": null,
+            "estado": "notstarted"
+        },
+        "16462555": {
+            "goles_local": null,
+            "goles_visitante": null,
+            "estado": "notstarted"
+        },
+        "16462561": {
+            "goles_local": null,
+            "goles_visitante": null,
+            "estado": "notstarted"
+        },
+        "16462567": {
+            "goles_local": null,
+            "goles_visitante": null,
+            "estado": "notstarted"
+        }
+    },
+    "jugadores": [
+        {
+            "slug": "adrián",
+            "nombre": "Adrián",
+            "insignias": [],
+            "aciertos_1x2": 0,
+            "aciertos_exactos": 0,
+            "bonus": 0,
+            "elegible": false,
+            "ganador": false,
+            "perdedor": false,
+            "puntos": 0,
+            "pronosticados": 2,
+            "predicciones": {
+                "16462564": {
+                    "pronostico": "1-2",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                }
+            }
+        },
+        {
+            "slug": "aitor",
+            "nombre": "Aitor",
+            "insignias": [],
+            "aciertos_1x2": 0,
+            "aciertos_exactos": 0,
+            "bonus": 0,
+            "elegible": false,
+            "ganador": false,
+            "perdedor": false,
+            "puntos": 0,
+            "pronosticados": 2,
+            "predicciones": {
+                "16462564": {
+                    "pronostico": "2-3",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                }
+            }
+        },
+        {
+            "slug": "carlos",
+            "nombre": "Carlos",
+            "insignias": [],
+            "aciertos_1x2": 0,
+            "aciertos_exactos": 0,
+            "bonus": 0,
+            "elegible": false,
+            "ganador": false,
+            "perdedor": false,
+            "puntos": 0,
+            "pronosticados": 2,
+            "predicciones": {
+                "16462564": {
+                    "pronostico": "2-3",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                }
+            }
+        },
+        {
+            "slug": "iván",
+            "nombre": "Iván",
+            "insignias": [
+                {
+                    "emoji": "⭐",
+                    "descripcion": "Mundial 2026"
+                }
+            ],
+            "aciertos_1x2": 0,
+            "aciertos_exactos": 0,
+            "bonus": 0,
+            "elegible": false,
+            "ganador": false,
+            "perdedor": false,
+            "puntos": 0,
+            "pronosticados": 2,
+            "predicciones": {
+                "16462564": {
+                    "pronostico": "1-2",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                }
+            }
+        },
+        {
+            "slug": "pau",
+            "nombre": "Pau",
+            "insignias": [
+                {
+                    "emoji": "🏆",
+                    "descripcion": "Liga 2023/24"
+                }
+            ],
+            "aciertos_1x2": 0,
+            "aciertos_exactos": 0,
+            "bonus": 0,
+            "elegible": false,
+            "ganador": false,
+            "perdedor": false,
+            "puntos": 0,
+            "pronosticados": 2,
+            "predicciones": {
+                "16462564": {
+                    "pronostico": "1-2",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                }
+            }
+        }
+    ]
+}

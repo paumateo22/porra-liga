@@ -7,14 +7,14 @@
             "descripcion": "Mundial 2026"
         }
     ],
-    "puntos_totales": 98,
-    "puntos_partidos": 93,
+    "puntos_totales": 97,
+    "puntos_partidos": 92,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 5,
-    "aciertos_1x2": 73,
+    "aciertos_1x2": 72,
     "aciertos_exactos": 20,
-    "partidos_pronosticados": 140,
-    "jornadas_jugadas": 14,
+    "partidos_pronosticados": 142,
+    "jornadas_jugadas": 15,
     "jornadas_ganadas": 6,
     "jornadas_perdidas": 1,
     "punto_partida": 0,
@@ -732,8 +732,8 @@
             }
         },
         "J09": {
-            "puntos": 7,
-            "aciertos_1x2": 7,
+            "puntos": 6,
+            "aciertos_1x2": 6,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
@@ -746,14 +746,6 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
-                },
-                "Espanyol_vs_Atlético": {
-                    "id": 16421071,
-                    "pronostico": "1-3",
-                    "real": "0-1",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
                 },
                 "Villarreal_vs_Elche": {
                     "id": 16421076,
@@ -1264,6 +1256,24 @@
                 "Espanyol_vs_Getafe": {
                     "id": 16421122,
                     "pronostico": "1-0",
+                    "real": "0-0",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                }
+            }
+        },
+        "J23": {
+            "puntos": 0,
+            "aciertos_1x2": 0,
+            "aciertos_exactos": 0,
+            "bonus": 0,
+            "ganador": false,
+            "perdedor": false,
+            "detalle": {
+                "Real Sociedad_vs_Real Madrid": {
+                    "id": 16462564,
+                    "pronostico": "1-2",
                     "real": "0-0",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
