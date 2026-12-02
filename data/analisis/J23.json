@@ -93,7 +93,7 @@
         },
         "16462558": {
             "goles_local": 2,
-            "goles_visitante": 0,
+            "goles_visitante": 1,
             "estado": "inprogress"
         },
         "16462540": {
@@ -138,38 +138,6 @@
         }
     },
     "jugadores": [
-        {
-            "slug": "iván",
-            "nombre": "Iván",
-            "insignias": [
-                {
-                    "emoji": "⭐",
-                    "descripcion": "Mundial 2026"
-                }
-            ],
-            "aciertos_1x2": 2,
-            "aciertos_exactos": 1,
-            "bonus": 0,
-            "elegible": false,
-            "ganador": false,
-            "perdedor": false,
-            "puntos": 3,
-            "pronosticados": 2,
-            "predicciones": {
-                "16462564": {
-                    "pronostico": "1-2",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
-                },
-                "16462558": {
-                    "pronostico": "2-0",
-                    "acierto_1x2": true,
-                    "acierto_exacto": true,
-                    "puntos": 2
-                }
-            }
-        },
         {
             "slug": "adrián",
             "nombre": "Adrián",
@@ -245,6 +213,38 @@
                 },
                 "16462558": {
                     "pronostico": "4-3",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
+                }
+            }
+        },
+        {
+            "slug": "iván",
+            "nombre": "Iván",
+            "insignias": [
+                {
+                    "emoji": "⭐",
+                    "descripcion": "Mundial 2026"
+                }
+            ],
+            "aciertos_1x2": 2,
+            "aciertos_exactos": 0,
+            "bonus": 0,
+            "elegible": false,
+            "ganador": false,
+            "perdedor": false,
+            "puntos": 2,
+            "pronosticados": 2,
+            "predicciones": {
+                "16462564": {
+                    "pronostico": "1-2",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
+                },
+                "16462558": {
+                    "pronostico": "2-0",
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
