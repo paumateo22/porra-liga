@@ -1,0 +1,87 @@
+{
+    "participante": "Aitor",
+    "jornada": 23,
+    "generado": "2026-12-02T15:13:35",
+    "predicciones": [
+        {
+            "id": 16462564,
+            "local": "Real Sociedad",
+            "visitante": "Real Madrid",
+            "fecha": "2026-12-02T19:00:00",
+            "goles_local": 2,
+            "goles_visitante": 3
+        },
+        {
+            "id": 16462558,
+            "local": "FC Barcelona",
+            "visitante": "Atlético",
+            "fecha": "2026-12-02T21:30:00",
+            "goles_local": 4,
+            "goles_visitante": 2
+        },
+        {
+            "id": 16462540,
+            "local": "Alavés",
+            "visitante": "Celta",
+            "fecha": "2027-02-07T20:00:00",
+            "goles_local": null,
+            "goles_visitante": null
+        },
+        {
+            "id": 16462543,
+            "local": "Athletic",
+            "visitante": "Osasuna",
+            "fecha": "2027-02-07T20:00:00",
+            "goles_local": null,
+            "goles_visitante": null
+        },
+        {
+            "id": 16462546,
+            "local": "Betis",
+            "visitante": "Sevilla",
+            "fecha": "2027-02-07T20:00:00",
+            "goles_local": null,
+            "goles_visitante": null
+        },
+        {
+            "id": 16462549,
+            "local": "Deportivo de A Coruña",
+            "visitante": "Málaga CF",
+            "fecha": "2027-02-07T20:00:00",
+            "goles_local": null,
+            "goles_visitante": null
+        },
+        {
+            "id": 16462552,
+            "local": "Elche",
+            "visitante": "Levante UD",
+            "fecha": "2027-02-07T20:00:00",
+            "goles_local": null,
+            "goles_visitante": null
+        },
+        {
+            "id": 16462555,
+            "local": "Espanyol",
+            "visitante": "Rayo",
+            "fecha": "2027-02-07T20:00:00",
+            "goles_local": null,
+            "goles_visitante": null
+        },
+        {
+            "id": 16462561,
+            "local": "Getafe",
+            "visitante": "Villarreal",
+            "fecha": "2027-02-07T20:00:00",
+            "goles_local": null,
+            "goles_visitante": null
+        },
+        {
+            "id": 16462567,
+            "local": "Valencia",
+            "visitante": "Real Racing Club",
+            "fecha": "2027-02-07T20:00:00",
+            "goles_local": null,
+            "goles_visitante": null
+        }
+    ]
+}
