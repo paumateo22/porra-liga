@@ -742,14 +742,6 @@
                     "acierto_exacto": false,
                     "puntos": 0
                 },
-                "Villarreal_vs_Elche": {
-                    "id": 16421076,
-                    "pronostico": "2-0",
-                    "real": "0-0",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
                 "Betis_vs_FC Barcelona": {
                     "id": 16421068,
                     "pronostico": "1-4",
@@ -1257,6 +1249,14 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
+                },
+                "FC Barcelona_vs_Atlético": {
+                    "id": 16462558,
+                    "pronostico": "4-2",
+                    "real": "0-0",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
                 }
             }
         }

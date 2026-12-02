@@ -2,11 +2,11 @@
     "participante": "álvaro",
     "nombre": "Álvaro",
     "insignias": [],
-    "puntos_totales": 75,
-    "puntos_partidos": 76,
+    "puntos_totales": 74,
+    "puntos_partidos": 75,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": -1,
-    "aciertos_1x2": 57,
+    "aciertos_1x2": 56,
     "aciertos_exactos": 19,
     "partidos_pronosticados": 125,
     "jornadas_jugadas": 13,
@@ -719,8 +719,8 @@
             }
         },
         "J09": {
-            "puntos": 10,
-            "aciertos_1x2": 7,
+            "puntos": 9,
+            "aciertos_1x2": 6,
             "aciertos_exactos": 2,
             "bonus": 0,
             "ganador": true,
@@ -733,14 +733,6 @@
                     "acierto_1x2": true,
                     "acierto_exacto": true,
                     "puntos": 2
-                },
-                "Villarreal_vs_Elche": {
-                    "id": 16421076,
-                    "pronostico": "1-1",
-                    "real": "0-0",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
                 },
                 "Betis_vs_FC Barcelona": {
                     "id": 16421068,

@@ -1,6 +1,6 @@
 {
     "competicion": "LaLiga 2026-27",
-    "generado": "2026-12-02T20:55:15",
+    "generado": "2026-12-02T21:34:14",
     "jornadas_calculadas": [
         "J01",
         "J02",
@@ -34,15 +34,15 @@
                     "descripcion": "Mundial 2026"
                 }
             ],
-            "puntos_totales": 98,
+            "puntos_totales": 99,
             "puntos_partidos": 93,
             "bonus_rendimiento": 0,
-            "puntos_ganador_perdedor": 5,
+            "puntos_ganador_perdedor": 6,
             "aciertos_1x2": 73,
             "aciertos_exactos": 20,
             "partidos_pronosticados": 142,
             "jornadas_jugadas": 15,
-            "jornadas_ganadas": 6,
+            "jornadas_ganadas": 7,
             "jornadas_perdidas": 1,
             "punto_partida": 0,
             "por_jornada": {
@@ -111,11 +111,11 @@
                     "perdedor": false
                 },
                 "J09": {
-                    "puntos": 6,
+                    "puntos": 7,
                     "aciertos_1x2": 6,
                     "aciertos_exactos": 0,
                     "bonus": 0,
-                    "ganador": false,
+                    "ganador": true,
                     "perdedor": false
                 },
                 "J10": {
@@ -178,15 +178,15 @@
                     "descripcion": "Liga 2023/24"
                 }
             ],
-            "puntos_totales": 90,
+            "puntos_totales": 91,
             "puntos_partidos": 86,
             "bonus_rendimiento": 0,
-            "puntos_ganador_perdedor": 4,
+            "puntos_ganador_perdedor": 5,
             "aciertos_1x2": 69,
             "aciertos_exactos": 17,
             "partidos_pronosticados": 142,
             "jornadas_jugadas": 15,
-            "jornadas_ganadas": 6,
+            "jornadas_ganadas": 7,
             "jornadas_perdidas": 2,
             "punto_partida": 0,
             "por_jornada": {
@@ -255,11 +255,11 @@
                     "perdedor": false
                 },
                 "J09": {
-                    "puntos": 6,
+                    "puntos": 7,
                     "aciertos_1x2": 6,
                     "aciertos_exactos": 0,
                     "bonus": 0,
-                    "ganador": false,
+                    "ganador": true,
                     "perdedor": false
                 },
                 "J10": {
@@ -595,11 +595,11 @@
             "slug": "álvaro",
             "nombre": "Álvaro",
             "insignias": [],
-            "puntos_totales": 75,
-            "puntos_partidos": 76,
+            "puntos_totales": 74,
+            "puntos_partidos": 75,
             "bonus_rendimiento": 0,
             "puntos_ganador_perdedor": -1,
-            "aciertos_1x2": 57,
+            "aciertos_1x2": 56,
             "aciertos_exactos": 19,
             "partidos_pronosticados": 125,
             "jornadas_jugadas": 13,
@@ -672,8 +672,8 @@
                     "perdedor": false
                 },
                 "J09": {
-                    "puntos": 10,
-                    "aciertos_1x2": 7,
+                    "puntos": 9,
+                    "aciertos_1x2": 6,
                     "aciertos_exactos": 2,
                     "bonus": 0,
                     "ganador": true,
@@ -718,11 +718,11 @@
             "slug": "carlos",
             "nombre": "Carlos",
             "insignias": [],
-            "puntos_totales": 67,
-            "puntos_partidos": 68,
+            "puntos_totales": 66,
+            "puntos_partidos": 67,
             "bonus_rendimiento": 0,
             "puntos_ganador_perdedor": -1,
-            "aciertos_1x2": 59,
+            "aciertos_1x2": 58,
             "aciertos_exactos": 9,
             "partidos_pronosticados": 131,
             "jornadas_jugadas": 14,
@@ -795,8 +795,8 @@
                     "perdedor": false
                 },
                 "J09": {
-                    "puntos": 7,
-                    "aciertos_1x2": 6,
+                    "puntos": 6,
+                    "aciertos_1x2": 5,
                     "aciertos_exactos": 1,
                     "bonus": 0,
                     "ganador": false,

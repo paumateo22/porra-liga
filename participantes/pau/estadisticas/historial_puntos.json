@@ -7,15 +7,15 @@
             "descripcion": "Liga 2023/24"
         }
     ],
-    "puntos_totales": 90,
+    "puntos_totales": 91,
     "puntos_partidos": 86,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": 4,
+    "puntos_ganador_perdedor": 5,
     "aciertos_1x2": 69,
     "aciertos_exactos": 17,
     "partidos_pronosticados": 142,
     "jornadas_jugadas": 15,
-    "jornadas_ganadas": 6,
+    "jornadas_ganadas": 7,
     "jornadas_perdidas": 2,
     "punto_partida": 0,
     "por_jornada": {
@@ -732,25 +732,17 @@
             }
         },
         "J09": {
-            "puntos": 6,
+            "puntos": 7,
             "aciertos_1x2": 6,
             "aciertos_exactos": 0,
             "bonus": 0,
-            "ganador": false,
+            "ganador": true,
             "perdedor": false,
             "detalle": {
                 "Deportivo de A Coruña_vs_Levante UD": {
                     "id": 16421070,
                     "pronostico": "2-1",
                     "real": "1-1",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
-                "Villarreal_vs_Elche": {
-                    "id": 16421076,
-                    "pronostico": "2-0",
-                    "real": "0-0",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
@@ -1278,6 +1270,14 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
+                },
+                "FC Barcelona_vs_Atlético": {
+                    "id": 16462558,
+                    "pronostico": "3-2",
+                    "real": "0-0",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
                 }
             }
         }
