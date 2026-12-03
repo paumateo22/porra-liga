@@ -1837,6 +1837,14 @@
             "fecha": "2027-02-07T20:00:00"
         },
         {
+            "id": 16462549,
+            "local": "Deportivo de A Coruña",
+            "visitante": "Málaga CF",
+            "id_escudo_local": 2832,
+            "id_escudo_visitante": 2830,
+            "fecha": "2027-02-07T20:00:00"
+        },
+        {
             "id": 16462552,
             "local": "Elche",
             "visitante": "Levante UD",
@@ -1900,6 +1908,14 @@
             "visitante": "Atlético",
             "id_escudo_local": 2820,
             "id_escudo_visitante": 2836,
+            "fecha": "2027-02-14T20:00:00"
+        },
+        {
+            "id": 16462584,
+            "local": "Real Madrid",
+            "visitante": "Athletic",
+            "id_escudo_local": 2829,
+            "id_escudo_visitante": 2825,
             "fecha": "2027-02-14T20:00:00"
         },
         {
