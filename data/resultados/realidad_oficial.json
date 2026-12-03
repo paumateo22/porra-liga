@@ -236,17 +236,6 @@
             "estado": "finished"
         },
         {
-            "id": 16416290,
-            "local": "Alavés",
-            "visitante": "Villarreal",
-            "id_escudo_local": 2885,
-            "id_escudo_visitante": 2819,
-            "fecha": "2026-08-28T21:30:00",
-            "goles_local": 1,
-            "goles_visitante": 0,
-            "estado": "finished"
-        },
-        {
             "id": 16416309,
             "local": "Levante UD",
             "visitante": "Betis",
@@ -916,6 +905,28 @@
             "fecha": "2026-10-16T21:00:00",
             "goles_local": 1,
             "goles_visitante": 1,
+            "estado": "finished"
+        },
+        {
+            "id": 16421071,
+            "local": "Espanyol",
+            "visitante": "Atlético",
+            "id_escudo_local": 2814,
+            "id_escudo_visitante": 2836,
+            "fecha": "2026-10-17T14:00:00",
+            "goles_local": 0,
+            "goles_visitante": 1,
+            "estado": "finished"
+        },
+        {
+            "id": 16421076,
+            "local": "Villarreal",
+            "visitante": "Elche",
+            "id_escudo_local": 2819,
+            "id_escudo_visitante": 2846,
+            "fecha": "2026-10-17T16:15:00",
+            "goles_local": 0,
+            "goles_visitante": 0,
             "estado": "finished"
         },
         {
@@ -2509,17 +2520,6 @@
             "estado": "notstarted"
         },
         {
-            "id": 16462549,
-            "local": "Deportivo de A Coruña",
-            "visitante": "Málaga CF",
-            "id_escudo_local": 2832,
-            "id_escudo_visitante": 2830,
-            "fecha": "2027-02-07T20:00:00",
-            "goles_local": null,
-            "goles_visitante": null,
-            "estado": "notstarted"
-        },
-        {
             "id": 16462552,
             "local": "Elche",
             "visitante": "Levante UD",
@@ -2604,17 +2604,6 @@
             "visitante": "Atlético",
             "id_escudo_local": 2820,
             "id_escudo_visitante": 2836,
-            "fecha": "2027-02-14T20:00:00",
-            "goles_local": null,
-            "goles_visitante": null,
-            "estado": "notstarted"
-        },
-        {
-            "id": 16462584,
-            "local": "Real Madrid",
-            "visitante": "Athletic",
-            "id_escudo_local": 2829,
-            "id_escudo_visitante": 2825,
             "fecha": "2027-02-14T20:00:00",
             "goles_local": null,
             "goles_visitante": null,
