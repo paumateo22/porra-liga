@@ -7,11 +7,11 @@
             "descripcion": "Liga 2023/24"
         }
     ],
-    "puntos_totales": 92,
-    "puntos_partidos": 88,
+    "puntos_totales": 91,
+    "puntos_partidos": 87,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 4,
-    "aciertos_1x2": 71,
+    "aciertos_1x2": 70,
     "aciertos_exactos": 17,
     "partidos_pronosticados": 152,
     "jornadas_jugadas": 16,
@@ -1264,8 +1264,8 @@
             }
         },
         "J15": {
-            "puntos": 1,
-            "aciertos_1x2": 1,
+            "puntos": 0,
+            "aciertos_1x2": 0,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
@@ -1274,10 +1274,10 @@
                 "Alavés_vs_Espanyol": {
                     "id": 16462485,
                     "pronostico": "2-1",
-                    "real": "3-2",
-                    "acierto_1x2": true,
+                    "real": "2-2",
+                    "acierto_1x2": false,
                     "acierto_exacto": false,
-                    "puntos": 1
+                    "puntos": 0
                 }
             }
         },
