@@ -2,26 +2,7 @@
     "clave": "J15",
     "jornada": 15,
     "cerrada": false,
-    "resultado_jornada": {
-        "ganadores": [
-            {
-                "slug": "iván",
-                "nombre": "Iván"
-            }
-        ],
-        "perdedores": [
-            {
-                "slug": "adrián",
-                "nombre": "Adrián"
-            },
-            {
-                "slug": "pau",
-                "nombre": "Pau"
-            }
-        ],
-        "ganador_seguro": false,
-        "perdedor_seguro": false
-    },
+    "resultado_jornada": null,
     "partidos": [
         {
             "id": 16462485,
@@ -121,7 +102,7 @@
             "estado": "finished"
         },
         "16462514": {
-            "goles_local": 0,
+            "goles_local": 1,
             "goles_visitante": 0,
             "estado": "inprogress"
         },
@@ -166,13 +147,13 @@
                     "descripcion": "Mundial 2026"
                 }
             ],
-            "aciertos_1x2": 2,
+            "aciertos_1x2": 1,
             "aciertos_exactos": 1,
             "bonus": 0,
             "elegible": true,
-            "ganador": true,
+            "ganador": false,
             "perdedor": false,
-            "puntos": 4,
+            "puntos": 2,
             "pronosticados": 10,
             "predicciones": {
                 "16462485": {
@@ -195,9 +176,9 @@
                 },
                 "16462514": {
                     "pronostico": "2-2",
-                    "acierto_1x2": true,
+                    "acierto_1x2": false,
                     "acierto_exacto": false,
-                    "puntos": 1
+                    "puntos": 0
                 }
             }
         },
@@ -205,13 +186,13 @@
             "slug": "adrián",
             "nombre": "Adrián",
             "insignias": [],
-            "aciertos_1x2": 0,
+            "aciertos_1x2": 1,
             "aciertos_exactos": 0,
             "bonus": 0,
             "elegible": true,
             "ganador": false,
-            "perdedor": true,
-            "puntos": -1,
+            "perdedor": false,
+            "puntos": 1,
             "pronosticados": 10,
             "predicciones": {
                 "16462485": {
@@ -234,9 +215,9 @@
                 },
                 "16462514": {
                     "pronostico": "3-2",
-                    "acierto_1x2": false,
+                    "acierto_1x2": true,
                     "acierto_exacto": false,
-                    "puntos": 0
+                    "puntos": 1
                 }
             }
         },
@@ -249,13 +230,13 @@
                     "descripcion": "Liga 2023/24"
                 }
             ],
-            "aciertos_1x2": 0,
+            "aciertos_1x2": 1,
             "aciertos_exactos": 0,
             "bonus": 0,
             "elegible": true,
             "ganador": false,
-            "perdedor": true,
-            "puntos": -1,
+            "perdedor": false,
+            "puntos": 1,
             "pronosticados": 10,
             "predicciones": {
                 "16462485": {
@@ -278,9 +259,9 @@
                 },
                 "16462514": {
                     "pronostico": "2-0",
-                    "acierto_1x2": false,
+                    "acierto_1x2": true,
                     "acierto_exacto": false,
-                    "puntos": 0
+                    "puntos": 1
                 }
             }
         }
