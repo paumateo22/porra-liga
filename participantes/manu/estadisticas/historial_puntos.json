@@ -2,16 +2,16 @@
     "participante": "manu",
     "nombre": "Manu",
     "insignias": [],
-    "puntos_totales": 46,
-    "puntos_partidos": 40,
+    "puntos_totales": 44,
+    "puntos_partidos": 39,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": 2,
-    "aciertos_1x2": 37,
+    "puntos_ganador_perdedor": 1,
+    "aciertos_1x2": 36,
     "aciertos_exactos": 3,
     "partidos_pronosticados": 70,
     "jornadas_jugadas": 7,
     "jornadas_ganadas": 3,
-    "jornadas_perdidas": 1,
+    "jornadas_perdidas": 2,
     "punto_partida": 4,
     "por_jornada": {
         "J02": {
@@ -539,12 +539,12 @@
             }
         },
         "J09": {
-            "puntos": 5,
-            "aciertos_1x2": 5,
+            "puntos": 3,
+            "aciertos_1x2": 4,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
-            "perdedor": false,
+            "perdedor": true,
             "detalle": {
                 "Deportivo de A Coruña_vs_Levante UD": {
                     "id": 16421070,
@@ -574,14 +574,6 @@
                     "id": 16421068,
                     "pronostico": "2-4",
                     "real": "2-5",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
-                },
-                "Valencia_vs_Athletic": {
-                    "id": 16421074,
-                    "pronostico": "1-1",
-                    "real": "0-0",
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1

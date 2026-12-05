@@ -2,15 +2,15 @@
     "participante": "carlos",
     "nombre": "Carlos",
     "insignias": [],
-    "puntos_totales": 69,
+    "puntos_totales": 70,
     "puntos_partidos": 70,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": -1,
+    "puntos_ganador_perdedor": 0,
     "aciertos_1x2": 61,
     "aciertos_exactos": 9,
     "partidos_pronosticados": 131,
     "jornadas_jugadas": 14,
-    "jornadas_ganadas": 3,
+    "jornadas_ganadas": 4,
     "jornadas_perdidas": 4,
     "punto_partida": 0,
     "por_jornada": {
@@ -719,11 +719,11 @@
             }
         },
         "J09": {
-            "puntos": 8,
+            "puntos": 9,
             "aciertos_1x2": 7,
             "aciertos_exactos": 1,
             "bonus": 0,
-            "ganador": false,
+            "ganador": true,
             "perdedor": false,
             "detalle": {
                 "Deportivo de A Coruña_vs_Levante UD": {
@@ -757,14 +757,6 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
-                },
-                "Valencia_vs_Athletic": {
-                    "id": 16421074,
-                    "pronostico": "1-0",
-                    "real": "0-0",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
                 },
                 "Osasuna_vs_Real Racing Club": {
                     "id": 16421078,
