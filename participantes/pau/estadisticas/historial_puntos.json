@@ -7,11 +7,11 @@
             "descripcion": "Liga 2023/24"
         }
     ],
-    "puntos_totales": 91,
-    "puntos_partidos": 87,
+    "puntos_totales": 92,
+    "puntos_partidos": 88,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 4,
-    "aciertos_1x2": 70,
+    "aciertos_1x2": 71,
     "aciertos_exactos": 17,
     "partidos_pronosticados": 152,
     "jornadas_jugadas": 16,
@@ -219,14 +219,6 @@
                     "id": 16416290,
                     "pronostico": "1-2",
                     "real": "1-0",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
-                "Levante UD_vs_Betis": {
-                    "id": 16416309,
-                    "pronostico": "0-2",
-                    "real": "5-2",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
@@ -732,8 +724,8 @@
             }
         },
         "J09": {
-            "puntos": 6,
-            "aciertos_1x2": 6,
+            "puntos": 7,
+            "aciertos_1x2": 7,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
@@ -762,6 +754,14 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
+                },
+                "Betis_vs_FC Barcelona": {
+                    "id": 16421068,
+                    "pronostico": "1-3",
+                    "real": "2-5",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
                 },
                 "Valencia_vs_Athletic": {
                     "id": 16421074,
