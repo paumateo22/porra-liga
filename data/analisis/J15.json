@@ -2,26 +2,7 @@
     "clave": "J15",
     "jornada": 15,
     "cerrada": false,
-    "resultado_jornada": {
-        "ganadores": [
-            {
-                "slug": "iván",
-                "nombre": "Iván"
-            }
-        ],
-        "perdedores": [
-            {
-                "slug": "adrián",
-                "nombre": "Adrián"
-            },
-            {
-                "slug": "pau",
-                "nombre": "Pau"
-            }
-        ],
-        "ganador_seguro": false,
-        "perdedor_seguro": false
-    },
+    "resultado_jornada": null,
     "partidos": [
         {
             "id": 16462485,
@@ -112,7 +93,7 @@
         },
         "16462504": {
             "goles_local": 1,
-            "goles_visitante": 1,
+            "goles_visitante": 2,
             "estado": "inprogress"
         },
         "16462508": {
@@ -158,38 +139,6 @@
     },
     "jugadores": [
         {
-            "slug": "iván",
-            "nombre": "Iván",
-            "insignias": [
-                {
-                    "emoji": "⭐",
-                    "descripcion": "Mundial 2026"
-                }
-            ],
-            "aciertos_1x2": 1,
-            "aciertos_exactos": 1,
-            "bonus": 0,
-            "elegible": true,
-            "ganador": true,
-            "perdedor": false,
-            "puntos": 3,
-            "pronosticados": 10,
-            "predicciones": {
-                "16462485": {
-                    "pronostico": "2-1",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
-                "16462504": {
-                    "pronostico": "1-1",
-                    "acierto_1x2": true,
-                    "acierto_exacto": true,
-                    "puntos": 2
-                }
-            }
-        },
-        {
             "slug": "adrián",
             "nombre": "Adrián",
             "insignias": [],
@@ -198,8 +147,8 @@
             "bonus": 0,
             "elegible": true,
             "ganador": false,
-            "perdedor": true,
-            "puntos": -1,
+            "perdedor": false,
+            "puntos": 0,
             "pronosticados": 10,
             "predicciones": {
                 "16462485": {
@@ -210,6 +159,38 @@
                 },
                 "16462504": {
                     "pronostico": "2-1",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                }
+            }
+        },
+        {
+            "slug": "iván",
+            "nombre": "Iván",
+            "insignias": [
+                {
+                    "emoji": "⭐",
+                    "descripcion": "Mundial 2026"
+                }
+            ],
+            "aciertos_1x2": 0,
+            "aciertos_exactos": 0,
+            "bonus": 0,
+            "elegible": true,
+            "ganador": false,
+            "perdedor": false,
+            "puntos": 0,
+            "pronosticados": 10,
+            "predicciones": {
+                "16462485": {
+                    "pronostico": "2-1",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "16462504": {
+                    "pronostico": "1-1",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
@@ -230,8 +211,8 @@
             "bonus": 0,
             "elegible": true,
             "ganador": false,
-            "perdedor": true,
-            "puntos": -1,
+            "perdedor": false,
+            "puntos": 0,
             "pronosticados": 10,
             "predicciones": {
                 "16462485": {
