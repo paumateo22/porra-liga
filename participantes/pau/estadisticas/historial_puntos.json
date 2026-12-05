@@ -1278,6 +1278,14 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
+                },
+                "FC Barcelona_vs_Celta": {
+                    "id": 16462494,
+                    "pronostico": "3-0",
+                    "real": "0-0",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
                 }
             }
         },
