@@ -771,14 +771,6 @@
                     "acierto_exacto": false,
                     "puntos": 1
                 },
-                "Celta_vs_Alavés": {
-                    "id": 16421069,
-                    "pronostico": "2-2",
-                    "real": "2-1",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
                 "Málaga CF_vs_Real Sociedad": {
                     "id": 16421073,
                     "pronostico": "0-1",
@@ -1283,6 +1275,14 @@
                     "id": 16462508,
                     "pronostico": "2-2",
                     "real": "2-1",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "Villarreal_vs_Real Sociedad": {
+                    "id": 16462514,
+                    "pronostico": "2-0",
+                    "real": "0-0",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0

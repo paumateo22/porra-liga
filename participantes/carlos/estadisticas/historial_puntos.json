@@ -2,15 +2,15 @@
     "participante": "carlos",
     "nombre": "Carlos",
     "insignias": [],
-    "puntos_totales": 70,
-    "puntos_partidos": 70,
+    "puntos_totales": 68,
+    "puntos_partidos": 69,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": 0,
-    "aciertos_1x2": 61,
+    "puntos_ganador_perdedor": -1,
+    "aciertos_1x2": 60,
     "aciertos_exactos": 9,
     "partidos_pronosticados": 131,
     "jornadas_jugadas": 14,
-    "jornadas_ganadas": 4,
+    "jornadas_ganadas": 3,
     "jornadas_perdidas": 4,
     "punto_partida": 0,
     "por_jornada": {
@@ -727,11 +727,11 @@
             }
         },
         "J09": {
-            "puntos": 9,
-            "aciertos_1x2": 7,
+            "puntos": 7,
+            "aciertos_1x2": 6,
             "aciertos_exactos": 1,
             "bonus": 0,
-            "ganador": true,
+            "ganador": false,
             "perdedor": false,
             "detalle": {
                 "Deportivo de A Coruña_vs_Levante UD": {
@@ -762,14 +762,6 @@
                     "id": 16421068,
                     "pronostico": "2-4",
                     "real": "2-5",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
-                },
-                "Celta_vs_Alavés": {
-                    "id": 16421069,
-                    "pronostico": "3-1",
-                    "real": "2-1",
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
