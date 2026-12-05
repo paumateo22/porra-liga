@@ -2,16 +2,16 @@
     "participante": "aitor",
     "nombre": "Aitor",
     "insignias": [],
-    "puntos_totales": 80,
+    "puntos_totales": 81,
     "puntos_partidos": 80,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": 0,
+    "puntos_ganador_perdedor": 1,
     "aciertos_1x2": 70,
     "aciertos_exactos": 10,
     "partidos_pronosticados": 140,
     "jornadas_jugadas": 15,
     "jornadas_ganadas": 5,
-    "jornadas_perdidas": 5,
+    "jornadas_perdidas": 4,
     "punto_partida": 0,
     "por_jornada": {
         "J01": {
@@ -719,12 +719,12 @@
             }
         },
         "J09": {
-            "puntos": 3,
+            "puntos": 4,
             "aciertos_1x2": 4,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
-            "perdedor": true,
+            "perdedor": false,
             "detalle": {
                 "Deportivo de A Coruña_vs_Levante UD": {
                     "id": 16421070,
@@ -757,14 +757,6 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
-                },
-                "Osasuna_vs_Real Racing Club": {
-                    "id": 16421078,
-                    "pronostico": "2-2",
-                    "real": "2-0",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
                 },
                 "Celta_vs_Alavés": {
                     "id": 16421069,
