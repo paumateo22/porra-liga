@@ -1,6 +1,6 @@
 {
     "competicion": "LaLiga 2026-27",
-    "generado": "2026-12-05T19:46:09",
+    "generado": "2026-12-05T19:55:09",
     "jornadas_calculadas": [
         "J01",
         "J02",
@@ -187,12 +187,12 @@
                     "descripcion": "Liga 2023/24"
                 }
             ],
-            "puntos_totales": 91,
-            "puntos_partidos": 87,
+            "puntos_totales": 92,
+            "puntos_partidos": 88,
             "bonus_rendimiento": 0,
             "puntos_ganador_perdedor": 4,
             "aciertos_1x2": 70,
-            "aciertos_exactos": 17,
+            "aciertos_exactos": 18,
             "partidos_pronosticados": 152,
             "jornadas_jugadas": 16,
             "jornadas_ganadas": 6,
@@ -312,9 +312,9 @@
                     "perdedor": false
                 },
                 "J15": {
-                    "puntos": 1,
+                    "puntos": 2,
                     "aciertos_1x2": 1,
-                    "aciertos_exactos": 0,
+                    "aciertos_exactos": 1,
                     "bonus": 0,
                     "ganador": false,
                     "perdedor": false
