@@ -181,14 +181,6 @@
             "fecha": "2026-08-28T21:30:00"
         },
         {
-            "id": 16416309,
-            "local": "Levante UD",
-            "visitante": "Betis",
-            "id_escudo_local": 2849,
-            "id_escudo_visitante": 2816,
-            "fecha": "2026-08-29T17:00:00"
-        },
-        {
             "id": 16416310,
             "local": "Real Sociedad",
             "visitante": "Espanyol",
@@ -679,6 +671,14 @@
             "id_escudo_local": 2819,
             "id_escudo_visitante": 2846,
             "fecha": "2026-10-17T16:15:00"
+        },
+        {
+            "id": 16421068,
+            "local": "Betis",
+            "visitante": "FC Barcelona",
+            "id_escudo_local": 2816,
+            "id_escudo_visitante": 2817,
+            "fecha": "2026-10-17T18:30:00"
         },
         {
             "id": 16421074,
@@ -2403,14 +2403,6 @@
             "fecha": "2027-04-04T21:00:00"
         },
         {
-            "id": 16462703,
-            "local": "FC Barcelona",
-            "visitante": "Sevilla",
-            "id_escudo_local": 2817,
-            "id_escudo_visitante": 2833,
-            "fecha": "2027-04-04T21:00:00"
-        },
-        {
             "id": 16462704,
             "local": "Getafe",
             "visitante": "Espanyol",
@@ -2622,6 +2614,14 @@
             "visitante": "Deportivo de A Coruña",
             "id_escudo_local": 2825,
             "id_escudo_visitante": 2832,
+            "fecha": "2027-04-21T21:00:00"
+        },
+        {
+            "id": 16462527,
+            "local": "Celta",
+            "visitante": "FC Barcelona",
+            "id_escudo_local": 2821,
+            "id_escudo_visitante": 2817,
             "fecha": "2027-04-21T21:00:00"
         },
         {
