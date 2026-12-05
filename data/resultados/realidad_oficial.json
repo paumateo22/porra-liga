@@ -1872,6 +1872,28 @@
     ],
     "J18": [
         {
+            "id": 16462603,
+            "local": "Villarreal",
+            "visitante": "Sevilla",
+            "id_escudo_local": 2819,
+            "id_escudo_visitante": 2833,
+            "fecha": "2027-01-03T14:00:00",
+            "goles_local": null,
+            "goles_visitante": null,
+            "estado": "notstarted"
+        },
+        {
+            "id": 16462597,
+            "local": "Real Madrid",
+            "visitante": "Getafe",
+            "id_escudo_local": 2829,
+            "id_escudo_visitante": 2859,
+            "fecha": "2027-01-03T16:15:00",
+            "goles_local": null,
+            "goles_visitante": null,
+            "estado": "notstarted"
+        },
+        {
             "id": 16462576,
             "local": "Betis",
             "visitante": "Alavés",
@@ -1938,17 +1960,6 @@
             "estado": "notstarted"
         },
         {
-            "id": 16462597,
-            "local": "Real Madrid",
-            "visitante": "Getafe",
-            "id_escudo_local": 2829,
-            "id_escudo_visitante": 2859,
-            "fecha": "2027-01-03T20:00:00",
-            "goles_local": null,
-            "goles_visitante": null,
-            "estado": "notstarted"
-        },
-        {
             "id": 16462591,
             "local": "Real Racing Club",
             "visitante": "Athletic",
@@ -1965,17 +1976,6 @@
             "visitante": "Osasuna",
             "id_escudo_local": 2824,
             "id_escudo_visitante": 2820,
-            "fecha": "2027-01-03T20:00:00",
-            "goles_local": null,
-            "goles_visitante": null,
-            "estado": "notstarted"
-        },
-        {
-            "id": 16462603,
-            "local": "Villarreal",
-            "visitante": "Sevilla",
-            "id_escudo_local": 2819,
-            "id_escudo_visitante": 2833,
             "fecha": "2027-01-03T20:00:00",
             "goles_local": null,
             "goles_visitante": null,
