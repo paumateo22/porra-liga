@@ -7,16 +7,16 @@
             "descripcion": "Mundial 2026"
         }
     ],
-    "puntos_totales": 97,
-    "puntos_partidos": 93,
+    "puntos_totales": 100,
+    "puntos_partidos": 94,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": 4,
-    "aciertos_1x2": 73,
+    "puntos_ganador_perdedor": 6,
+    "aciertos_1x2": 74,
     "aciertos_exactos": 20,
     "partidos_pronosticados": 152,
     "jornadas_jugadas": 16,
-    "jornadas_ganadas": 6,
-    "jornadas_perdidas": 2,
+    "jornadas_ganadas": 7,
+    "jornadas_perdidas": 1,
     "punto_partida": 0,
     "por_jornada": {
         "J01": {
@@ -1248,12 +1248,12 @@
             }
         },
         "J15": {
-            "puntos": -1,
-            "aciertos_1x2": 0,
+            "puntos": 2,
+            "aciertos_1x2": 1,
             "aciertos_exactos": 0,
             "bonus": 0,
-            "ganador": false,
-            "perdedor": true,
+            "ganador": true,
+            "perdedor": false,
             "detalle": {
                 "Alavés_vs_Espanyol": {
                     "id": 16462485,
@@ -1274,10 +1274,10 @@
                 "Rayo_vs_Levante UD": {
                     "id": 16462508,
                     "pronostico": "2-1",
-                    "real": "0-0",
-                    "acierto_1x2": false,
+                    "real": "1-0",
+                    "acierto_1x2": true,
                     "acierto_exacto": false,
-                    "puntos": 0
+                    "puntos": 1
                 }
             }
         },

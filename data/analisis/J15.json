@@ -5,18 +5,18 @@
     "resultado_jornada": {
         "ganadores": [
             {
+                "slug": "iván",
+                "nombre": "Iván"
+            }
+        ],
+        "perdedores": [
+            {
                 "slug": "adrián",
                 "nombre": "Adrián"
             },
             {
                 "slug": "pau",
                 "nombre": "Pau"
-            }
-        ],
-        "perdedores": [
-            {
-                "slug": "iván",
-                "nombre": "Iván"
             }
         ],
         "ganador_seguro": false,
@@ -116,7 +116,7 @@
             "estado": "finished"
         },
         "16462508": {
-            "goles_local": 0,
+            "goles_local": 1,
             "goles_visitante": 0,
             "estado": "inprogress"
         },
@@ -158,45 +158,12 @@
     },
     "jugadores": [
         {
-            "slug": "adrián",
-            "nombre": "Adrián",
-            "insignias": [],
-            "aciertos_1x2": 1,
-            "aciertos_exactos": 0,
-            "bonus": 0,
-            "elegible": true,
-            "ganador": true,
-            "perdedor": false,
-            "puntos": 2,
-            "pronosticados": 10,
-            "predicciones": {
-                "16462485": {
-                    "pronostico": "1-0",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
-                "16462504": {
-                    "pronostico": "2-1",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
-                "16462508": {
-                    "pronostico": "2-2",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
-                }
-            }
-        },
-        {
-            "slug": "pau",
-            "nombre": "Pau",
+            "slug": "iván",
+            "nombre": "Iván",
             "insignias": [
                 {
-                    "emoji": "🏆",
-                    "descripcion": "Liga 2023/24"
+                    "emoji": "⭐",
+                    "descripcion": "Mundial 2026"
                 }
             ],
             "aciertos_1x2": 1,
@@ -215,13 +182,13 @@
                     "puntos": 0
                 },
                 "16462504": {
-                    "pronostico": "2-1",
+                    "pronostico": "1-1",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
                 },
                 "16462508": {
-                    "pronostico": "2-2",
+                    "pronostico": "2-1",
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
@@ -229,12 +196,45 @@
             }
         },
         {
-            "slug": "iván",
-            "nombre": "Iván",
+            "slug": "adrián",
+            "nombre": "Adrián",
+            "insignias": [],
+            "aciertos_1x2": 0,
+            "aciertos_exactos": 0,
+            "bonus": 0,
+            "elegible": true,
+            "ganador": false,
+            "perdedor": true,
+            "puntos": -1,
+            "pronosticados": 10,
+            "predicciones": {
+                "16462485": {
+                    "pronostico": "1-0",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "16462504": {
+                    "pronostico": "2-1",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "16462508": {
+                    "pronostico": "2-2",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                }
+            }
+        },
+        {
+            "slug": "pau",
+            "nombre": "Pau",
             "insignias": [
                 {
-                    "emoji": "⭐",
-                    "descripcion": "Mundial 2026"
+                    "emoji": "🏆",
+                    "descripcion": "Liga 2023/24"
                 }
             ],
             "aciertos_1x2": 0,
@@ -253,13 +253,13 @@
                     "puntos": 0
                 },
                 "16462504": {
-                    "pronostico": "1-1",
+                    "pronostico": "2-1",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
                 },
                 "16462508": {
-                    "pronostico": "2-1",
+                    "pronostico": "2-2",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
