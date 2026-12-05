@@ -941,17 +941,6 @@
             "estado": "finished"
         },
         {
-            "id": 16421078,
-            "local": "Osasuna",
-            "visitante": "Real Racing Club",
-            "id_escudo_local": 2820,
-            "id_escudo_visitante": 2835,
-            "fecha": "2026-10-18T14:00:00",
-            "goles_local": 2,
-            "goles_visitante": 0,
-            "estado": "finished"
-        },
-        {
             "id": 16421069,
             "local": "Celta",
             "visitante": "Alavés",
@@ -1586,9 +1575,9 @@
             "id_escudo_local": 2818,
             "id_escudo_visitante": 2849,
             "fecha": "2026-12-05T16:15:00",
-            "goles_local": null,
-            "goles_visitante": null,
-            "estado": "notstarted"
+            "goles_local": 0,
+            "goles_visitante": 0,
+            "estado": "inprogress"
         },
         {
             "id": 16462514,
