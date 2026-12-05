@@ -2,11 +2,11 @@
     "participante": "carlos",
     "nombre": "Carlos",
     "insignias": [],
-    "puntos_totales": 68,
-    "puntos_partidos": 69,
+    "puntos_totales": 67,
+    "puntos_partidos": 68,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": -1,
-    "aciertos_1x2": 60,
+    "aciertos_1x2": 59,
     "aciertos_exactos": 9,
     "partidos_pronosticados": 131,
     "jornadas_jugadas": 14,
@@ -727,8 +727,8 @@
             }
         },
         "J09": {
-            "puntos": 7,
-            "aciertos_1x2": 6,
+            "puntos": 6,
+            "aciertos_1x2": 5,
             "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": false,
@@ -761,14 +761,6 @@
                 "Betis_vs_FC Barcelona": {
                     "id": 16421068,
                     "pronostico": "2-4",
-                    "real": "2-5",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
-                },
-                "Málaga CF_vs_Real Sociedad": {
-                    "id": 16421073,
-                    "pronostico": "1-2",
                     "real": "2-5",
                     "acierto_1x2": true,
                     "acierto_exacto": false,
