@@ -941,17 +941,6 @@
             "estado": "finished"
         },
         {
-            "id": 16421074,
-            "local": "Valencia",
-            "visitante": "Athletic",
-            "id_escudo_local": 2828,
-            "id_escudo_visitante": 2825,
-            "fecha": "2026-10-17T21:00:00",
-            "goles_local": 0,
-            "goles_visitante": 0,
-            "estado": "finished"
-        },
-        {
             "id": 16421078,
             "local": "Osasuna",
             "visitante": "Real Racing Club",
@@ -1586,9 +1575,9 @@
             "id_escudo_local": 2835,
             "id_escudo_visitante": 2832,
             "fecha": "2026-12-05T14:00:00",
-            "goles_local": null,
-            "goles_visitante": null,
-            "estado": "notstarted"
+            "goles_local": 0,
+            "goles_visitante": 0,
+            "estado": "inprogress"
         },
         {
             "id": 16462508,
