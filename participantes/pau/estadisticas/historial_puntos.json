@@ -7,11 +7,11 @@
             "descripcion": "Liga 2023/24"
         }
     ],
-    "puntos_totales": 90,
-    "puntos_partidos": 86,
+    "puntos_totales": 91,
+    "puntos_partidos": 87,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 4,
-    "aciertos_1x2": 69,
+    "aciertos_1x2": 70,
     "aciertos_exactos": 17,
     "partidos_pronosticados": 152,
     "jornadas_jugadas": 16,
@@ -1240,8 +1240,8 @@
             }
         },
         "J15": {
-            "puntos": 1,
-            "aciertos_1x2": 1,
+            "puntos": 2,
+            "aciertos_1x2": 2,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
@@ -1282,10 +1282,10 @@
                 "FC Barcelona_vs_Celta": {
                     "id": 16462494,
                     "pronostico": "3-0",
-                    "real": "0-0",
-                    "acierto_1x2": false,
+                    "real": "1-0",
+                    "acierto_1x2": true,
                     "acierto_exacto": false,
-                    "puntos": 0
+                    "puntos": 1
                 }
             }
         },
