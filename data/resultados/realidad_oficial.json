@@ -987,17 +987,6 @@
     ],
     "J10": [
         {
-            "id": 16421077,
-            "local": "Alavés",
-            "visitante": "Málaga CF",
-            "id_escudo_local": 2885,
-            "id_escudo_visitante": 2830,
-            "fecha": "2026-10-23T21:00:00",
-            "goles_local": 1,
-            "goles_visitante": 1,
-            "estado": "finished"
-        },
-        {
             "id": 16421084,
             "local": "Rayo",
             "visitante": "Elche",
@@ -1641,8 +1630,8 @@
             "id_escudo_local": 2836,
             "id_escudo_visitante": 2816,
             "fecha": "2026-12-06T21:00:00",
-            "goles_local": null,
-            "goles_visitante": null,
+            "goles_local": 0,
+            "goles_visitante": 0,
             "estado": "notstarted"
         },
         {
@@ -1955,17 +1944,6 @@
             "id_escudo_local": 2835,
             "id_escudo_visitante": 2825,
             "fecha": "2027-01-03T18:30:00",
-            "goles_local": null,
-            "goles_visitante": null,
-            "estado": "notstarted"
-        },
-        {
-            "id": 16462582,
-            "local": "Espanyol",
-            "visitante": "FC Barcelona",
-            "id_escudo_local": 2814,
-            "id_escudo_visitante": 2817,
-            "fecha": "2027-01-03T20:00:00",
             "goles_local": null,
             "goles_visitante": null,
             "estado": "notstarted"
