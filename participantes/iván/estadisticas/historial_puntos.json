@@ -7,11 +7,11 @@
             "descripcion": "Mundial 2026"
         }
     ],
-    "puntos_totales": 100,
-    "puntos_partidos": 96,
+    "puntos_totales": 99,
+    "puntos_partidos": 95,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 4,
-    "aciertos_1x2": 75,
+    "aciertos_1x2": 74,
     "aciertos_exactos": 21,
     "partidos_pronosticados": 152,
     "jornadas_jugadas": 16,
@@ -716,8 +716,8 @@
             }
         },
         "J09": {
-            "puntos": 6,
-            "aciertos_1x2": 6,
+            "puntos": 5,
+            "aciertos_1x2": 5,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
@@ -783,14 +783,6 @@
                     "id": 16421073,
                     "pronostico": "1-2",
                     "real": "2-5",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
-                },
-                "Getafe_vs_Rayo": {
-                    "id": 16421072,
-                    "pronostico": "0-0",
-                    "real": "1-1",
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
@@ -1299,6 +1291,14 @@
                     "id": 16462501,
                     "pronostico": "1-2",
                     "real": "2-0",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "Athletic_vs_Real Madrid": {
+                    "id": 16462488,
+                    "pronostico": "0-2",
+                    "real": "0-0",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0

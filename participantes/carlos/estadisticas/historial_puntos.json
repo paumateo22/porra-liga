@@ -2,12 +2,12 @@
     "participante": "carlos",
     "nombre": "Carlos",
     "insignias": [],
-    "puntos_totales": 67,
-    "puntos_partidos": 68,
+    "puntos_totales": 65,
+    "puntos_partidos": 66,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": -1,
-    "aciertos_1x2": 59,
-    "aciertos_exactos": 9,
+    "aciertos_1x2": 58,
+    "aciertos_exactos": 8,
     "partidos_pronosticados": 131,
     "jornadas_jugadas": 14,
     "jornadas_ganadas": 3,
@@ -711,9 +711,9 @@
             }
         },
         "J09": {
-            "puntos": 7,
-            "aciertos_1x2": 6,
-            "aciertos_exactos": 1,
+            "puntos": 5,
+            "aciertos_1x2": 5,
+            "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
             "perdedor": false,
@@ -781,14 +781,6 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
-                },
-                "Getafe_vs_Rayo": {
-                    "id": 16421072,
-                    "pronostico": "1-1",
-                    "real": "1-1",
-                    "acierto_1x2": true,
-                    "acierto_exacto": true,
-                    "puntos": 2
                 }
             }
         },

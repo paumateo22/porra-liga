@@ -2,12 +2,12 @@
     "participante": "álvaro",
     "nombre": "Álvaro",
     "insignias": [],
-    "puntos_totales": 74,
-    "puntos_partidos": 75,
+    "puntos_totales": 72,
+    "puntos_partidos": 73,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": -1,
-    "aciertos_1x2": 56,
-    "aciertos_exactos": 19,
+    "aciertos_1x2": 55,
+    "aciertos_exactos": 18,
     "partidos_pronosticados": 125,
     "jornadas_jugadas": 13,
     "jornadas_ganadas": 2,
@@ -703,9 +703,9 @@
             }
         },
         "J09": {
-            "puntos": 10,
-            "aciertos_1x2": 7,
-            "aciertos_exactos": 2,
+            "puntos": 8,
+            "aciertos_1x2": 6,
+            "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": true,
             "perdedor": false,
@@ -773,14 +773,6 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
-                },
-                "Getafe_vs_Rayo": {
-                    "id": 16421072,
-                    "pronostico": "1-1",
-                    "real": "1-1",
-                    "acierto_1x2": true,
-                    "acierto_exacto": true,
-                    "puntos": 2
                 }
             }
         },

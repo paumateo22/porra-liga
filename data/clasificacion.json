@@ -1,6 +1,6 @@
 {
     "competicion": "LaLiga 2026-27",
-    "generado": "2026-12-06T15:55:09",
+    "generado": "2026-12-06T16:19:09",
     "jornadas_calculadas": [
         "J01",
         "J02",
@@ -35,11 +35,11 @@
                     "descripcion": "Mundial 2026"
                 }
             ],
-            "puntos_totales": 100,
-            "puntos_partidos": 96,
+            "puntos_totales": 99,
+            "puntos_partidos": 95,
             "bonus_rendimiento": 0,
             "puntos_ganador_perdedor": 4,
-            "aciertos_1x2": 75,
+            "aciertos_1x2": 74,
             "aciertos_exactos": 21,
             "partidos_pronosticados": 152,
             "jornadas_jugadas": 16,
@@ -112,8 +112,8 @@
                     "perdedor": false
                 },
                 "J09": {
-                    "puntos": 6,
-                    "aciertos_1x2": 6,
+                    "puntos": 5,
+                    "aciertos_1x2": 5,
                     "aciertos_exactos": 0,
                     "bonus": 0,
                     "ganador": false,
@@ -187,11 +187,11 @@
                     "descripcion": "Liga 2023/24"
                 }
             ],
-            "puntos_totales": 93,
-            "puntos_partidos": 89,
+            "puntos_totales": 92,
+            "puntos_partidos": 88,
             "bonus_rendimiento": 0,
             "puntos_ganador_perdedor": 4,
-            "aciertos_1x2": 71,
+            "aciertos_1x2": 70,
             "aciertos_exactos": 18,
             "partidos_pronosticados": 152,
             "jornadas_jugadas": 16,
@@ -264,8 +264,8 @@
                     "perdedor": false
                 },
                 "J09": {
-                    "puntos": 6,
-                    "aciertos_1x2": 6,
+                    "puntos": 5,
+                    "aciertos_1x2": 5,
                     "aciertos_exactos": 0,
                     "bonus": 0,
                     "ganador": false,
@@ -620,12 +620,12 @@
             "slug": "álvaro",
             "nombre": "Álvaro",
             "insignias": [],
-            "puntos_totales": 74,
-            "puntos_partidos": 75,
+            "puntos_totales": 72,
+            "puntos_partidos": 73,
             "bonus_rendimiento": 0,
             "puntos_ganador_perdedor": -1,
-            "aciertos_1x2": 56,
-            "aciertos_exactos": 19,
+            "aciertos_1x2": 55,
+            "aciertos_exactos": 18,
             "partidos_pronosticados": 125,
             "jornadas_jugadas": 13,
             "jornadas_ganadas": 2,
@@ -697,9 +697,9 @@
                     "perdedor": false
                 },
                 "J09": {
-                    "puntos": 10,
-                    "aciertos_1x2": 7,
-                    "aciertos_exactos": 2,
+                    "puntos": 8,
+                    "aciertos_1x2": 6,
+                    "aciertos_exactos": 1,
                     "bonus": 0,
                     "ganador": true,
                     "perdedor": false
@@ -743,12 +743,12 @@
             "slug": "carlos",
             "nombre": "Carlos",
             "insignias": [],
-            "puntos_totales": 67,
-            "puntos_partidos": 68,
+            "puntos_totales": 65,
+            "puntos_partidos": 66,
             "bonus_rendimiento": 0,
             "puntos_ganador_perdedor": -1,
-            "aciertos_1x2": 59,
-            "aciertos_exactos": 9,
+            "aciertos_1x2": 58,
+            "aciertos_exactos": 8,
             "partidos_pronosticados": 131,
             "jornadas_jugadas": 14,
             "jornadas_ganadas": 3,
@@ -820,9 +820,9 @@
                     "perdedor": false
                 },
                 "J09": {
-                    "puntos": 7,
-                    "aciertos_1x2": 6,
-                    "aciertos_exactos": 1,
+                    "puntos": 5,
+                    "aciertos_1x2": 5,
+                    "aciertos_exactos": 0,
                     "bonus": 0,
                     "ganador": false,
                     "perdedor": false
