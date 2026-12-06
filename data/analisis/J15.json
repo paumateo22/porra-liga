@@ -13,10 +13,6 @@
             {
                 "slug": "adrián",
                 "nombre": "Adrián"
-            },
-            {
-                "slug": "iván",
-                "nombre": "Iván"
             }
         ],
         "ganador_seguro": false,
@@ -142,7 +138,7 @@
         },
         "16462498": {
             "goles_local": 0,
-            "goles_visitante": 0,
+            "goles_visitante": 2,
             "estado": "inprogress"
         },
         "16462491": {
@@ -166,13 +162,13 @@
                     "descripcion": "Liga 2023/24"
                 }
             ],
-            "aciertos_1x2": 3,
+            "aciertos_1x2": 4,
             "aciertos_exactos": 1,
             "bonus": 0,
             "elegible": true,
             "ganador": true,
             "perdedor": false,
-            "puntos": 5,
+            "puntos": 6,
             "pronosticados": 10,
             "predicciones": {
                 "16462485": {
@@ -219,9 +215,9 @@
                 },
                 "16462498": {
                     "pronostico": "0-1",
-                    "acierto_1x2": false,
+                    "acierto_1x2": true,
                     "acierto_exacto": false,
-                    "puntos": 0
+                    "puntos": 1
                 }
             }
         },
@@ -234,13 +230,13 @@
                     "descripcion": "Mundial 2026"
                 }
             ],
-            "aciertos_1x2": 2,
+            "aciertos_1x2": 3,
             "aciertos_exactos": 1,
             "bonus": 0,
             "elegible": true,
             "ganador": false,
-            "perdedor": true,
-            "puntos": 2,
+            "perdedor": false,
+            "puntos": 4,
             "pronosticados": 10,
             "predicciones": {
                 "16462485": {
@@ -287,9 +283,9 @@
                 },
                 "16462498": {
                     "pronostico": "0-1",
-                    "acierto_1x2": false,
+                    "acierto_1x2": true,
                     "acierto_exacto": false,
-                    "puntos": 0
+                    "puntos": 1
                 }
             }
         },

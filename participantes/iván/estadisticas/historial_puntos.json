@@ -7,16 +7,16 @@
             "descripcion": "Mundial 2026"
         }
     ],
-    "puntos_totales": 100,
-    "puntos_partidos": 96,
+    "puntos_totales": 102,
+    "puntos_partidos": 97,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": 4,
-    "aciertos_1x2": 75,
+    "puntos_ganador_perdedor": 5,
+    "aciertos_1x2": 76,
     "aciertos_exactos": 21,
     "partidos_pronosticados": 152,
     "jornadas_jugadas": 16,
     "jornadas_ganadas": 6,
-    "jornadas_perdidas": 2,
+    "jornadas_perdidas": 1,
     "punto_partida": 0,
     "por_jornada": {
         "J01": {
@@ -1248,12 +1248,12 @@
             }
         },
         "J15": {
-            "puntos": 2,
-            "aciertos_1x2": 2,
+            "puntos": 4,
+            "aciertos_1x2": 3,
             "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": false,
-            "perdedor": true,
+            "perdedor": false,
             "detalle": {
                 "Alavés_vs_Espanyol": {
                     "id": 16462485,
@@ -1314,10 +1314,10 @@
                 "Getafe_vs_Valencia": {
                     "id": 16462498,
                     "pronostico": "0-1",
-                    "real": "0-0",
-                    "acierto_1x2": false,
+                    "real": "0-2",
+                    "acierto_1x2": true,
                     "acierto_exacto": false,
-                    "puntos": 0
+                    "puntos": 1
                 }
             }
         },

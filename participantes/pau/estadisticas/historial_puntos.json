@@ -7,11 +7,11 @@
             "descripcion": "Liga 2023/24"
         }
     ],
-    "puntos_totales": 95,
-    "puntos_partidos": 90,
+    "puntos_totales": 96,
+    "puntos_partidos": 91,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 5,
-    "aciertos_1x2": 72,
+    "aciertos_1x2": 73,
     "aciertos_exactos": 18,
     "partidos_pronosticados": 152,
     "jornadas_jugadas": 16,
@@ -1248,8 +1248,8 @@
             }
         },
         "J15": {
-            "puntos": 5,
-            "aciertos_1x2": 3,
+            "puntos": 6,
+            "aciertos_1x2": 4,
             "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": true,
@@ -1314,10 +1314,10 @@
                 "Getafe_vs_Valencia": {
                     "id": 16462498,
                     "pronostico": "0-1",
-                    "real": "0-0",
-                    "acierto_1x2": false,
+                    "real": "0-2",
+                    "acierto_1x2": true,
                     "acierto_exacto": false,
-                    "puntos": 0
+                    "puntos": 1
                 }
             }
         },
