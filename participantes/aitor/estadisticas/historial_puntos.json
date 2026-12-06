@@ -2,11 +2,11 @@
     "participante": "aitor",
     "nombre": "Aitor",
     "insignias": [],
-    "puntos_totales": 77,
-    "puntos_partidos": 77,
+    "puntos_totales": 79,
+    "puntos_partidos": 79,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 0,
-    "aciertos_1x2": 67,
+    "aciertos_1x2": 69,
     "aciertos_exactos": 10,
     "partidos_pronosticados": 140,
     "jornadas_jugadas": 15,
@@ -195,8 +195,8 @@
             }
         },
         "J03": {
-            "puntos": 9,
-            "aciertos_1x2": 5,
+            "puntos": 11,
+            "aciertos_1x2": 7,
             "aciertos_exactos": 3,
             "bonus": 0,
             "ganador": true,
@@ -241,6 +241,22 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
+                },
+                "Real Madrid_vs_Málaga CF": {
+                    "id": 16416312,
+                    "pronostico": "3-1",
+                    "real": "4-0",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
+                },
+                "Deportivo de A Coruña_vs_Valencia": {
+                    "id": 16416291,
+                    "pronostico": "2-1",
+                    "real": "3-1",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
                 },
                 "Celta_vs_Athletic": {
                     "id": 16416308,
