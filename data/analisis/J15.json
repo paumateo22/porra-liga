@@ -13,6 +13,10 @@
             {
                 "slug": "adrián",
                 "nombre": "Adrián"
+            },
+            {
+                "slug": "iván",
+                "nombre": "Iván"
             }
         ],
         "ganador_seguro": false,
@@ -142,7 +146,7 @@
             "estado": "finished"
         },
         "16462491": {
-            "goles_local": 3,
+            "goles_local": 4,
             "goles_visitante": 4,
             "estado": "inprogress"
         },
@@ -241,8 +245,8 @@
             "bonus": 0,
             "elegible": true,
             "ganador": false,
-            "perdedor": false,
-            "puntos": 4,
+            "perdedor": true,
+            "puntos": 3,
             "pronosticados": 10,
             "predicciones": {
                 "16462485": {
@@ -305,13 +309,13 @@
             "slug": "adrián",
             "nombre": "Adrián",
             "insignias": [],
-            "aciertos_1x2": 2,
+            "aciertos_1x2": 3,
             "aciertos_exactos": 0,
             "bonus": 0,
             "elegible": true,
             "ganador": false,
             "perdedor": true,
-            "puntos": 1,
+            "puntos": 2,
             "pronosticados": 10,
             "predicciones": {
                 "16462485": {
@@ -364,9 +368,9 @@
                 },
                 "16462491": {
                     "pronostico": "2-2",
-                    "acierto_1x2": false,
+                    "acierto_1x2": true,
                     "acierto_exacto": false,
-                    "puntos": 0
+                    "puntos": 1
                 }
             }
         }
