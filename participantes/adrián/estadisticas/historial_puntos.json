@@ -2,12 +2,12 @@
     "participante": "adrián",
     "nombre": "Adrián",
     "insignias": [],
-    "puntos_totales": 83,
-    "puntos_partidos": 82,
+    "puntos_totales": 81,
+    "puntos_partidos": 80,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 1,
-    "aciertos_1x2": 72,
-    "aciertos_exactos": 10,
+    "aciertos_1x2": 71,
+    "aciertos_exactos": 9,
     "partidos_pronosticados": 150,
     "jornadas_jugadas": 16,
     "jornadas_ganadas": 5,
@@ -777,21 +777,13 @@
             }
         },
         "J10": {
-            "puntos": 9,
-            "aciertos_1x2": 7,
-            "aciertos_exactos": 1,
+            "puntos": 7,
+            "aciertos_1x2": 6,
+            "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": true,
             "perdedor": false,
             "detalle": {
-                "Alavés_vs_Málaga CF": {
-                    "id": 16421077,
-                    "pronostico": "1-1",
-                    "real": "1-1",
-                    "acierto_1x2": true,
-                    "acierto_exacto": true,
-                    "puntos": 2
-                },
                 "Rayo_vs_Elche": {
                     "id": 16421084,
                     "pronostico": "2-1",
