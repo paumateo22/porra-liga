@@ -2,16 +2,16 @@
     "participante": "aitor",
     "nombre": "Aitor",
     "insignias": [],
-    "puntos_totales": 80,
-    "puntos_partidos": 79,
+    "puntos_totales": 78,
+    "puntos_partidos": 78,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": 1,
-    "aciertos_1x2": 69,
+    "puntos_ganador_perdedor": 0,
+    "aciertos_1x2": 68,
     "aciertos_exactos": 10,
     "partidos_pronosticados": 140,
     "jornadas_jugadas": 15,
     "jornadas_ganadas": 5,
-    "jornadas_perdidas": 4,
+    "jornadas_perdidas": 5,
     "punto_partida": 0,
     "por_jornada": {
         "J01": {
@@ -195,8 +195,8 @@
             }
         },
         "J03": {
-            "puntos": 11,
-            "aciertos_1x2": 7,
+            "puntos": 9,
+            "aciertos_1x2": 5,
             "aciertos_exactos": 3,
             "bonus": 0,
             "ganador": true,
@@ -241,22 +241,6 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
-                },
-                "Real Madrid_vs_Málaga CF": {
-                    "id": 16416312,
-                    "pronostico": "3-1",
-                    "real": "4-0",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
-                },
-                "Deportivo de A Coruña_vs_Valencia": {
-                    "id": 16416291,
-                    "pronostico": "2-1",
-                    "real": "3-1",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
                 },
                 "Celta_vs_Athletic": {
                     "id": 16416308,
@@ -728,11 +712,11 @@
         },
         "J09": {
             "puntos": 3,
-            "aciertos_1x2": 3,
+            "aciertos_1x2": 4,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
-            "perdedor": false,
+            "perdedor": true,
             "detalle": {
                 "Deportivo de A Coruña_vs_Levante UD": {
                     "id": 16421070,
@@ -761,6 +745,38 @@
                 "Betis_vs_FC Barcelona": {
                     "id": 16421068,
                     "pronostico": "1-4",
+                    "real": "2-5",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
+                },
+                "Valencia_vs_Athletic": {
+                    "id": 16421074,
+                    "pronostico": "1-2",
+                    "real": "0-0",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "Osasuna_vs_Real Racing Club": {
+                    "id": 16421078,
+                    "pronostico": "2-2",
+                    "real": "2-0",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "Celta_vs_Alavés": {
+                    "id": 16421069,
+                    "pronostico": "0-1",
+                    "real": "2-1",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "Málaga CF_vs_Real Sociedad": {
+                    "id": 16421073,
+                    "pronostico": "0-2",
                     "real": "2-5",
                     "acierto_1x2": true,
                     "acierto_exacto": false,
