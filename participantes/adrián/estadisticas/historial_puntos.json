@@ -527,14 +527,6 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
-                },
-                "Levante UD_vs_Athletic": {
-                    "id": 17122851,
-                    "pronostico": "2-2",
-                    "real": "3-1",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
                 }
             }
         },
@@ -1294,6 +1286,14 @@
                     "id": 16462488,
                     "pronostico": "1-2",
                     "real": "1-1",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "Getafe_vs_Valencia": {
+                    "id": 16462498,
+                    "pronostico": "1-0",
+                    "real": "0-0",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0

@@ -1,7 +1,7 @@
 {
     "clave": "J06",
     "jornada": 6,
-    "cerrada": true,
+    "cerrada": false,
     "resultado_jornada": {
         "ganadores": [
             {
@@ -11,10 +11,6 @@
             {
                 "slug": "iván",
                 "nombre": "Iván"
-            },
-            {
-                "slug": "manu",
-                "nombre": "Manu"
             }
         ],
         "perdedores": [
@@ -27,8 +23,8 @@
                 "nombre": "Javi"
             }
         ],
-        "ganador_seguro": true,
-        "perdedor_seguro": true
+        "ganador_seguro": false,
+        "perdedor_seguro": false
     },
     "partidos": [
         {
@@ -88,6 +84,14 @@
             "fecha": "2026-09-16T21:30:00"
         },
         {
+            "id": 16416341,
+            "local": "Levante UD",
+            "visitante": "Athletic",
+            "id_escudo_local": 2849,
+            "id_escudo_visitante": 2825,
+            "fecha": "2026-09-16T21:30:00"
+        },
+        {
             "id": 16416336,
             "local": "Betis",
             "visitante": "Getafe",
@@ -102,14 +106,6 @@
             "id_escudo_local": 2830,
             "id_escudo_visitante": 2819,
             "fecha": "2026-09-17T21:30:00"
-        },
-        {
-            "id": 17122851,
-            "local": "Levante UD",
-            "visitante": "Athletic",
-            "id_escudo_local": 2849,
-            "id_escudo_visitante": 2825,
-            "fecha": "2026-10-21T20:00:00"
         }
     ],
     "resultados": {
@@ -161,11 +157,6 @@
         "16416338": {
             "goles_local": 1,
             "goles_visitante": 3,
-            "estado": "finished"
-        },
-        "17122851": {
-            "goles_local": 3,
-            "goles_visitante": 1,
             "estado": "finished"
         }
     },
@@ -236,12 +227,6 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
-                },
-                "17122851": {
-                    "pronostico": "1-2",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
                 }
             }
         },
@@ -316,12 +301,6 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
-                },
-                "17122851": {
-                    "pronostico": "1-2",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
                 }
             }
         },
@@ -329,13 +308,13 @@
             "slug": "manu",
             "nombre": "Manu",
             "insignias": [],
-            "aciertos_1x2": 6,
+            "aciertos_1x2": 5,
             "aciertos_exactos": 0,
             "bonus": 0,
             "elegible": true,
-            "ganador": true,
+            "ganador": false,
             "perdedor": false,
-            "puntos": 7,
+            "puntos": 5,
             "pronosticados": 10,
             "predicciones": {
                 "16416340": {
@@ -388,12 +367,6 @@
                 },
                 "16416338": {
                     "pronostico": "2-3",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
-                },
-                "17122851": {
-                    "pronostico": "2-1",
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
@@ -471,12 +444,6 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
-                },
-                "17122851": {
-                    "pronostico": "1-1",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
                 }
             }
         },
@@ -546,12 +513,6 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
-                },
-                "17122851": {
-                    "pronostico": "1-2",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
                 }
             }
         },
@@ -605,12 +566,6 @@
                     "puntos": 1
                 },
                 "16416338": {
-                    "pronostico": "2-2",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
-                "17122851": {
                     "pronostico": "2-2",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
@@ -684,12 +639,6 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
-                },
-                "17122851": {
-                    "pronostico": "1-2",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
                 }
             }
         },
@@ -756,12 +705,6 @@
                 },
                 "16416338": {
                     "pronostico": "1-0",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
-                "17122851": {
-                    "pronostico": "1-2",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
