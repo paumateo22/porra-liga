@@ -7,12 +7,12 @@
             "descripcion": "Liga 2023/24"
         }
     ],
-    "puntos_totales": 92,
-    "puntos_partidos": 88,
+    "puntos_totales": 93,
+    "puntos_partidos": 89,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 4,
     "aciertos_1x2": 71,
-    "aciertos_exactos": 17,
+    "aciertos_exactos": 18,
     "partidos_pronosticados": 152,
     "jornadas_jugadas": 16,
     "jornadas_ganadas": 7,
@@ -1248,9 +1248,9 @@
             }
         },
         "J15": {
-            "puntos": 4,
+            "puntos": 5,
             "aciertos_1x2": 3,
-            "aciertos_exactos": 0,
+            "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": true,
             "perdedor": false,
@@ -1298,10 +1298,10 @@
                 "Osasuna_vs_Elche": {
                     "id": 16462501,
                     "pronostico": "2-0",
-                    "real": "1-0",
+                    "real": "2-0",
                     "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
+                    "acierto_exacto": true,
+                    "puntos": 2
                 }
             }
         },
