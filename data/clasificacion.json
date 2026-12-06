@@ -1,6 +1,6 @@
 {
     "competicion": "LaLiga 2026-27",
-    "generado": "2026-12-06T14:04:29",
+    "generado": "2026-12-06T14:07:09",
     "jornadas_calculadas": [
         "J01",
         "J02",
@@ -187,16 +187,16 @@
                     "descripcion": "Liga 2023/24"
                 }
             ],
-            "puntos_totales": 89,
-            "puntos_partidos": 87,
+            "puntos_totales": 92,
+            "puntos_partidos": 88,
             "bonus_rendimiento": 0,
-            "puntos_ganador_perdedor": 2,
-            "aciertos_1x2": 70,
+            "puntos_ganador_perdedor": 4,
+            "aciertos_1x2": 71,
             "aciertos_exactos": 17,
             "partidos_pronosticados": 152,
             "jornadas_jugadas": 16,
-            "jornadas_ganadas": 6,
-            "jornadas_perdidas": 4,
+            "jornadas_ganadas": 7,
+            "jornadas_perdidas": 3,
             "punto_partida": 0,
             "por_jornada": {
                 "J01": {
@@ -312,12 +312,12 @@
                     "perdedor": false
                 },
                 "J15": {
-                    "puntos": 1,
-                    "aciertos_1x2": 2,
+                    "puntos": 4,
+                    "aciertos_1x2": 3,
                     "aciertos_exactos": 0,
                     "bonus": 0,
-                    "ganador": false,
-                    "perdedor": true
+                    "ganador": true,
+                    "perdedor": false
                 },
                 "J23": {
                     "puntos": 2,
@@ -334,16 +334,16 @@
             "slug": "adrián",
             "nombre": "Adrián",
             "insignias": [],
-            "puntos_totales": 85,
-            "puntos_partidos": 82,
+            "puntos_totales": 82,
+            "puntos_partidos": 81,
             "bonus_rendimiento": 0,
-            "puntos_ganador_perdedor": 3,
-            "aciertos_1x2": 72,
+            "puntos_ganador_perdedor": 1,
+            "aciertos_1x2": 71,
             "aciertos_exactos": 10,
             "partidos_pronosticados": 150,
             "jornadas_jugadas": 16,
-            "jornadas_ganadas": 6,
-            "jornadas_perdidas": 3,
+            "jornadas_ganadas": 5,
+            "jornadas_perdidas": 4,
             "punto_partida": 0,
             "por_jornada": {
                 "J01": {
@@ -459,12 +459,12 @@
                     "perdedor": false
                 },
                 "J15": {
-                    "puntos": 4,
-                    "aciertos_1x2": 3,
+                    "puntos": 1,
+                    "aciertos_1x2": 2,
                     "aciertos_exactos": 0,
                     "bonus": 0,
-                    "ganador": true,
-                    "perdedor": false
+                    "ganador": false,
+                    "perdedor": true
                 },
                 "J23": {
                     "puntos": 2,
