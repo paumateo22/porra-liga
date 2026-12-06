@@ -2,11 +2,11 @@
     "participante": "adrián",
     "nombre": "Adrián",
     "insignias": [],
-    "puntos_totales": 81,
-    "puntos_partidos": 80,
+    "puntos_totales": 82,
+    "puntos_partidos": 81,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 1,
-    "aciertos_1x2": 71,
+    "aciertos_1x2": 72,
     "aciertos_exactos": 9,
     "partidos_pronosticados": 150,
     "jornadas_jugadas": 16,
@@ -1219,8 +1219,8 @@
             }
         },
         "J15": {
-            "puntos": 1,
-            "aciertos_1x2": 2,
+            "puntos": 2,
+            "aciertos_1x2": 3,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
@@ -1293,10 +1293,10 @@
                 "Atlético_vs_Betis": {
                     "id": 16462491,
                     "pronostico": "2-2",
-                    "real": "5-4",
-                    "acierto_1x2": false,
+                    "real": "5-5",
+                    "acierto_1x2": true,
                     "acierto_exacto": false,
-                    "puntos": 0
+                    "puntos": 1
                 }
             }
         },
