@@ -7,12 +7,12 @@
             "descripcion": "Mundial 2026"
         }
     ],
-    "puntos_totales": 104,
-    "puntos_partidos": 98,
+    "puntos_totales": 105,
+    "puntos_partidos": 99,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 6,
     "aciertos_1x2": 77,
-    "aciertos_exactos": 21,
+    "aciertos_exactos": 22,
     "partidos_pronosticados": 152,
     "jornadas_jugadas": 16,
     "jornadas_ganadas": 7,
@@ -1240,9 +1240,9 @@
             }
         },
         "J15": {
-            "puntos": 5,
+            "puntos": 6,
             "aciertos_1x2": 4,
-            "aciertos_exactos": 1,
+            "aciertos_exactos": 2,
             "bonus": 0,
             "ganador": false,
             "perdedor": false,
@@ -1314,10 +1314,10 @@
                 "Atlético_vs_Betis": {
                     "id": 16462491,
                     "pronostico": "2-1",
-                    "real": "2-0",
+                    "real": "2-1",
                     "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
+                    "acierto_exacto": true,
+                    "puntos": 2
                 }
             }
         },
