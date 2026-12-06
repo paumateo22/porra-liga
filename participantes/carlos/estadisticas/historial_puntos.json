@@ -2,11 +2,11 @@
     "participante": "carlos",
     "nombre": "Carlos",
     "insignias": [],
-    "puntos_totales": 68,
-    "puntos_partidos": 69,
+    "puntos_totales": 67,
+    "puntos_partidos": 68,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": -1,
-    "aciertos_1x2": 60,
+    "aciertos_1x2": 59,
     "aciertos_exactos": 9,
     "partidos_pronosticados": 131,
     "jornadas_jugadas": 14,
@@ -711,8 +711,8 @@
             }
         },
         "J09": {
-            "puntos": 8,
-            "aciertos_1x2": 7,
+            "puntos": 7,
+            "aciertos_1x2": 6,
             "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": false,
@@ -778,14 +778,6 @@
                     "id": 16421073,
                     "pronostico": "1-2",
                     "real": "2-5",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
-                },
-                "Real Madrid_vs_Sevilla": {
-                    "id": 16421075,
-                    "pronostico": "3-1",
-                    "real": "4-1",
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1

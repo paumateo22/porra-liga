@@ -2,15 +2,15 @@
     "participante": "adrián",
     "nombre": "Adrián",
     "insignias": [],
-    "puntos_totales": 83,
-    "puntos_partidos": 81,
+    "puntos_totales": 85,
+    "puntos_partidos": 82,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": 2,
-    "aciertos_1x2": 71,
+    "puntos_ganador_perdedor": 3,
+    "aciertos_1x2": 72,
     "aciertos_exactos": 10,
     "partidos_pronosticados": 150,
     "jornadas_jugadas": 16,
-    "jornadas_ganadas": 5,
+    "jornadas_ganadas": 6,
     "jornadas_perdidas": 3,
     "punto_partida": 0,
     "por_jornada": {
@@ -766,14 +766,6 @@
                     "acierto_exacto": false,
                     "puntos": 0
                 },
-                "Real Madrid_vs_Sevilla": {
-                    "id": 16421075,
-                    "pronostico": "2-2",
-                    "real": "4-1",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
                 "Getafe_vs_Rayo": {
                     "id": 16421072,
                     "pronostico": "0-1",
@@ -1235,11 +1227,11 @@
             }
         },
         "J15": {
-            "puntos": 2,
-            "aciertos_1x2": 2,
+            "puntos": 4,
+            "aciertos_1x2": 3,
             "aciertos_exactos": 0,
             "bonus": 0,
-            "ganador": false,
+            "ganador": true,
             "perdedor": false,
             "detalle": {
                 "Alavés_vs_Espanyol": {
@@ -1278,6 +1270,14 @@
                     "id": 16462494,
                     "pronostico": "3-1",
                     "real": "4-1",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
+                },
+                "Osasuna_vs_Elche": {
+                    "id": 16462501,
+                    "pronostico": "1-1",
+                    "real": "0-0",
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1

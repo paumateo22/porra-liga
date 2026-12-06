@@ -2,11 +2,11 @@
     "participante": "aitor",
     "nombre": "Aitor",
     "insignias": [],
-    "puntos_totales": 78,
-    "puntos_partidos": 78,
+    "puntos_totales": 77,
+    "puntos_partidos": 77,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 0,
-    "aciertos_1x2": 68,
+    "aciertos_1x2": 67,
     "aciertos_exactos": 10,
     "partidos_pronosticados": 140,
     "jornadas_jugadas": 15,
@@ -711,8 +711,8 @@
             }
         },
         "J09": {
-            "puntos": 3,
-            "aciertos_1x2": 4,
+            "puntos": 2,
+            "aciertos_1x2": 3,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
@@ -778,14 +778,6 @@
                     "id": 16421073,
                     "pronostico": "0-2",
                     "real": "2-5",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
-                },
-                "Real Madrid_vs_Sevilla": {
-                    "id": 16421075,
-                    "pronostico": "2-1",
-                    "real": "4-1",
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1

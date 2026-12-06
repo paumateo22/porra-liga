@@ -7,16 +7,16 @@
             "descripcion": "Liga 2023/24"
         }
     ],
-    "puntos_totales": 91,
-    "puntos_partidos": 88,
+    "puntos_totales": 89,
+    "puntos_partidos": 87,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": 3,
-    "aciertos_1x2": 71,
+    "puntos_ganador_perdedor": 2,
+    "aciertos_1x2": 70,
     "aciertos_exactos": 17,
     "partidos_pronosticados": 152,
     "jornadas_jugadas": 16,
     "jornadas_ganadas": 6,
-    "jornadas_perdidas": 3,
+    "jornadas_perdidas": 4,
     "punto_partida": 0,
     "por_jornada": {
         "J01": {
@@ -716,8 +716,8 @@
             }
         },
         "J09": {
-            "puntos": 7,
-            "aciertos_1x2": 7,
+            "puntos": 6,
+            "aciertos_1x2": 6,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
@@ -783,14 +783,6 @@
                     "id": 16421073,
                     "pronostico": "0-1",
                     "real": "2-5",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
-                },
-                "Real Madrid_vs_Sevilla": {
-                    "id": 16421075,
-                    "pronostico": "2-1",
-                    "real": "4-1",
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
@@ -1256,12 +1248,12 @@
             }
         },
         "J15": {
-            "puntos": 2,
+            "puntos": 1,
             "aciertos_1x2": 2,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
-            "perdedor": false,
+            "perdedor": true,
             "detalle": {
                 "Alavés_vs_Espanyol": {
                     "id": 16462485,
@@ -1302,6 +1294,14 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
+                },
+                "Osasuna_vs_Elche": {
+                    "id": 16462501,
+                    "pronostico": "2-0",
+                    "real": "0-0",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
                 }
             }
         },
