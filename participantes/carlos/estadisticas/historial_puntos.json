@@ -2,12 +2,12 @@
     "participante": "carlos",
     "nombre": "Carlos",
     "insignias": [],
-    "puntos_totales": 66,
-    "puntos_partidos": 67,
+    "puntos_totales": 68,
+    "puntos_partidos": 69,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": -1,
-    "aciertos_1x2": 59,
-    "aciertos_exactos": 8,
+    "aciertos_1x2": 60,
+    "aciertos_exactos": 9,
     "partidos_pronosticados": 131,
     "jornadas_jugadas": 14,
     "jornadas_ganadas": 3,
@@ -195,8 +195,8 @@
             }
         },
         "J03": {
-            "puntos": 5,
-            "aciertos_1x2": 5,
+            "puntos": 4,
+            "aciertos_1x2": 4,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
@@ -270,14 +270,6 @@
                     "id": 16416314,
                     "pronostico": "2-1",
                     "real": "1-0",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
-                },
-                "FC Barcelona_vs_Rayo": {
-                    "id": 16416295,
-                    "pronostico": "2-0",
-                    "real": "5-2",
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
@@ -472,14 +464,6 @@
             "ganador": false,
             "perdedor": true,
             "detalle": {
-                "Real Sociedad_vs_Celta": {
-                    "id": 16416340,
-                    "pronostico": "3-1",
-                    "real": "0-0",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
                 "Rayo_vs_Espanyol": {
                     "id": 16416345,
                     "pronostico": "1-2",
@@ -543,6 +527,14 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
+                },
+                "Levante UD_vs_Athletic": {
+                    "id": 17122851,
+                    "pronostico": "1-2",
+                    "real": "3-1",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
                 }
             }
         },
@@ -719,9 +711,9 @@
             }
         },
         "J09": {
-            "puntos": 5,
-            "aciertos_1x2": 5,
-            "aciertos_exactos": 0,
+            "puntos": 8,
+            "aciertos_1x2": 7,
+            "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": false,
             "perdedor": false,
@@ -789,6 +781,22 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
+                },
+                "Real Madrid_vs_Sevilla": {
+                    "id": 16421075,
+                    "pronostico": "3-1",
+                    "real": "4-1",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
+                },
+                "Getafe_vs_Rayo": {
+                    "id": 16421072,
+                    "pronostico": "1-1",
+                    "real": "1-1",
+                    "acierto_1x2": true,
+                    "acierto_exacto": true,
+                    "puntos": 2
                 }
             }
         },
@@ -800,6 +808,14 @@
             "ganador": false,
             "perdedor": false,
             "detalle": {
+                "Alavés_vs_Málaga CF": {
+                    "id": 16421077,
+                    "pronostico": "3-2",
+                    "real": "1-1",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
                 "Rayo_vs_Elche": {
                     "id": 16421084,
                     "pronostico": "0-3",

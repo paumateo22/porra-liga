@@ -7,10 +7,6 @@
             {
                 "slug": "adrián",
                 "nombre": "Adrián"
-            },
-            {
-                "slug": "iván",
-                "nombre": "Iván"
             }
         ],
         "perdedores": [
@@ -23,6 +19,14 @@
         "perdedor_seguro": true
     },
     "partidos": [
+        {
+            "id": 16421077,
+            "local": "Alavés",
+            "visitante": "Málaga CF",
+            "id_escudo_local": 2885,
+            "id_escudo_visitante": 2830,
+            "fecha": "2026-10-23T21:00:00"
+        },
         {
             "id": 16421084,
             "local": "Rayo",
@@ -97,6 +101,11 @@
         }
     ],
     "resultados": {
+        "16421077": {
+            "goles_local": 1,
+            "goles_visitante": 1,
+            "estado": "finished"
+        },
         "16421084": {
             "goles_local": 0,
             "goles_visitante": 3,
@@ -145,16 +154,11 @@
     },
     "jugadores": [
         {
-            "slug": "iván",
-            "nombre": "Iván",
-            "insignias": [
-                {
-                    "emoji": "⭐",
-                    "descripcion": "Mundial 2026"
-                }
-            ],
-            "aciertos_1x2": 6,
-            "aciertos_exactos": 2,
+            "slug": "adrián",
+            "nombre": "Adrián",
+            "insignias": [],
+            "aciertos_1x2": 7,
+            "aciertos_exactos": 1,
             "bonus": 0,
             "elegible": true,
             "ganador": true,
@@ -162,75 +166,12 @@
             "puntos": 9,
             "pronosticados": 10,
             "predicciones": {
-                "16421084": {
-                    "pronostico": "1-2",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
-                },
-                "16421083": {
+                "16421077": {
                     "pronostico": "1-1",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
-                "16421089": {
-                    "pronostico": "1-2",
                     "acierto_1x2": true,
                     "acierto_exacto": true,
                     "puntos": 2
                 },
-                "16421082": {
-                    "pronostico": "3-1",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
-                },
-                "16421081": {
-                    "pronostico": "3-0",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
-                },
-                "16421079": {
-                    "pronostico": "1-2",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
-                "16421086": {
-                    "pronostico": "2-1",
-                    "acierto_1x2": true,
-                    "acierto_exacto": true,
-                    "puntos": 2
-                },
-                "16421080": {
-                    "pronostico": "4-2",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
-                "16421085": {
-                    "pronostico": "2-1",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
-                }
-            }
-        },
-        {
-            "slug": "adrián",
-            "nombre": "Adrián",
-            "insignias": [],
-            "aciertos_1x2": 6,
-            "aciertos_exactos": 0,
-            "bonus": 0,
-            "elegible": true,
-            "ganador": true,
-            "perdedor": false,
-            "puntos": 7,
-            "pronosticados": 10,
-            "predicciones": {
                 "16421084": {
                     "pronostico": "2-1",
                     "acierto_1x2": false,
@@ -288,6 +229,86 @@
             }
         },
         {
+            "slug": "iván",
+            "nombre": "Iván",
+            "insignias": [
+                {
+                    "emoji": "⭐",
+                    "descripcion": "Mundial 2026"
+                }
+            ],
+            "aciertos_1x2": 6,
+            "aciertos_exactos": 2,
+            "bonus": 0,
+            "elegible": true,
+            "ganador": false,
+            "perdedor": false,
+            "puntos": 8,
+            "pronosticados": 10,
+            "predicciones": {
+                "16421077": {
+                    "pronostico": "2-0",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "16421084": {
+                    "pronostico": "1-2",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
+                },
+                "16421083": {
+                    "pronostico": "1-1",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "16421089": {
+                    "pronostico": "1-2",
+                    "acierto_1x2": true,
+                    "acierto_exacto": true,
+                    "puntos": 2
+                },
+                "16421082": {
+                    "pronostico": "3-1",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
+                },
+                "16421081": {
+                    "pronostico": "3-0",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
+                },
+                "16421079": {
+                    "pronostico": "1-2",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "16421086": {
+                    "pronostico": "2-1",
+                    "acierto_1x2": true,
+                    "acierto_exacto": true,
+                    "puntos": 2
+                },
+                "16421080": {
+                    "pronostico": "4-2",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "16421085": {
+                    "pronostico": "2-1",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
+                }
+            }
+        },
+        {
             "slug": "carlos",
             "nombre": "Carlos",
             "insignias": [],
@@ -300,6 +321,12 @@
             "puntos": 6,
             "pronosticados": 10,
             "predicciones": {
+                "16421077": {
+                    "pronostico": "3-2",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
                 "16421084": {
                     "pronostico": "0-3",
                     "acierto_1x2": true,
@@ -369,6 +396,12 @@
             "puntos": 5,
             "pronosticados": 10,
             "predicciones": {
+                "16421077": {
+                    "pronostico": "2-0",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
                 "16421084": {
                     "pronostico": "2-0",
                     "acierto_1x2": false,
@@ -443,6 +476,12 @@
             "puntos": 3,
             "pronosticados": 10,
             "predicciones": {
+                "16421077": {
+                    "pronostico": "1-0",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
                 "16421084": {
                     "pronostico": "2-1",
                     "acierto_1x2": false,
