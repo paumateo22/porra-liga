@@ -2435,6 +2435,14 @@
             "fecha": "2027-04-04T21:00:00"
         },
         {
+            "id": 16462706,
+            "local": "Málaga CF",
+            "visitante": "Osasuna",
+            "id_escudo_local": 2830,
+            "id_escudo_visitante": 2820,
+            "fecha": "2027-04-04T21:00:00"
+        },
+        {
             "id": 16462707,
             "local": "Real Madrid",
             "visitante": "Atlético",
