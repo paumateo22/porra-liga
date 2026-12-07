@@ -147,7 +147,7 @@
             "estado": "finished"
         },
         "16462511": {
-            "goles_local": 1,
+            "goles_local": 2,
             "goles_visitante": 1,
             "estado": "inprogress"
         }
@@ -162,13 +162,13 @@
                     "descripcion": "Liga 2023/24"
                 }
             ],
-            "aciertos_1x2": 4,
-            "aciertos_exactos": 1,
+            "aciertos_1x2": 5,
+            "aciertos_exactos": 2,
             "bonus": 0,
             "elegible": true,
             "ganador": true,
             "perdedor": false,
-            "puntos": 6,
+            "puntos": 8,
             "pronosticados": 10,
             "predicciones": {
                 "16462485": {
@@ -227,9 +227,9 @@
                 },
                 "16462511": {
                     "pronostico": "2-1",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
+                    "acierto_1x2": true,
+                    "acierto_exacto": true,
+                    "puntos": 2
                 }
             }
         },
@@ -242,13 +242,13 @@
                     "descripcion": "Mundial 2026"
                 }
             ],
-            "aciertos_1x2": 3,
+            "aciertos_1x2": 4,
             "aciertos_exactos": 1,
             "bonus": 0,
             "elegible": true,
             "ganador": false,
             "perdedor": false,
-            "puntos": 4,
+            "puntos": 5,
             "pronosticados": 10,
             "predicciones": {
                 "16462485": {
@@ -307,9 +307,9 @@
                 },
                 "16462511": {
                     "pronostico": "3-1",
-                    "acierto_1x2": false,
+                    "acierto_1x2": true,
                     "acierto_exacto": false,
-                    "puntos": 0
+                    "puntos": 1
                 }
             }
         },
@@ -317,13 +317,13 @@
             "slug": "adrián",
             "nombre": "Adrián",
             "insignias": [],
-            "aciertos_1x2": 2,
+            "aciertos_1x2": 3,
             "aciertos_exactos": 0,
             "bonus": 0,
             "elegible": true,
             "ganador": false,
             "perdedor": true,
-            "puntos": 1,
+            "puntos": 2,
             "pronosticados": 10,
             "predicciones": {
                 "16462485": {
@@ -382,9 +382,9 @@
                 },
                 "16462511": {
                     "pronostico": "3-1",
-                    "acierto_1x2": false,
+                    "acierto_1x2": true,
                     "acierto_exacto": false,
-                    "puntos": 0
+                    "puntos": 1
                 }
             }
         }
