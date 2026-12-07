@@ -2,11 +2,11 @@
     "participante": "aitor",
     "nombre": "Aitor",
     "insignias": [],
-    "puntos_totales": 79,
-    "puntos_partidos": 79,
+    "puntos_totales": 80,
+    "puntos_partidos": 80,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 0,
-    "aciertos_1x2": 69,
+    "aciertos_1x2": 70,
     "aciertos_exactos": 10,
     "partidos_pronosticados": 140,
     "jornadas_jugadas": 15,
@@ -195,8 +195,8 @@
             }
         },
         "J03": {
-            "puntos": 10,
-            "aciertos_1x2": 6,
+            "puntos": 11,
+            "aciertos_1x2": 7,
             "aciertos_exactos": 3,
             "bonus": 0,
             "ganador": true,
@@ -273,6 +273,14 @@
                     "acierto_1x2": true,
                     "acierto_exacto": true,
                     "puntos": 2
+                },
+                "FC Barcelona_vs_Rayo": {
+                    "id": 16416295,
+                    "pronostico": "2-0",
+                    "real": "5-2",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
                 }
             }
         },
@@ -464,6 +472,14 @@
             "ganador": true,
             "perdedor": false,
             "detalle": {
+                "Real Sociedad_vs_Celta": {
+                    "id": 16416340,
+                    "pronostico": "2-1",
+                    "real": "0-0",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
                 "Rayo_vs_Espanyol": {
                     "id": 16416345,
                     "pronostico": "2-0",

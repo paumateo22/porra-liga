@@ -7,11 +7,11 @@
             "descripcion": "Liga 2023/24"
         }
     ],
-    "puntos_totales": 97,
-    "puntos_partidos": 92,
+    "puntos_totales": 98,
+    "puntos_partidos": 93,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 5,
-    "aciertos_1x2": 74,
+    "aciertos_1x2": 75,
     "aciertos_exactos": 18,
     "partidos_pronosticados": 152,
     "jornadas_jugadas": 16,
@@ -200,8 +200,8 @@
             }
         },
         "J03": {
-            "puntos": 3,
-            "aciertos_1x2": 3,
+            "puntos": 4,
+            "aciertos_1x2": 4,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
@@ -278,6 +278,14 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
+                },
+                "FC Barcelona_vs_Rayo": {
+                    "id": 16416295,
+                    "pronostico": "3-0",
+                    "real": "5-2",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
                 }
             }
         },
@@ -469,6 +477,14 @@
             "ganador": false,
             "perdedor": false,
             "detalle": {
+                "Real Sociedad_vs_Celta": {
+                    "id": 16416340,
+                    "pronostico": "2-1",
+                    "real": "0-0",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
                 "Rayo_vs_Espanyol": {
                     "id": 16416345,
                     "pronostico": "2-2",
