@@ -1,6 +1,6 @@
 {
     "competicion": "LaLiga 2026-27",
-    "generado": "2026-12-07T19:46:12",
+    "generado": "2026-12-07T21:04:13",
     "jornadas_calculadas": [
         "J01",
         "J02",
@@ -35,11 +35,11 @@
                     "descripcion": "Mundial 2026"
                 }
             ],
-            "puntos_totales": 104,
-            "puntos_partidos": 99,
+            "puntos_totales": 103,
+            "puntos_partidos": 98,
             "bonus_rendimiento": 0,
             "puntos_ganador_perdedor": 5,
-            "aciertos_1x2": 78,
+            "aciertos_1x2": 77,
             "aciertos_exactos": 21,
             "partidos_pronosticados": 152,
             "jornadas_jugadas": 16,
@@ -120,8 +120,8 @@
                     "perdedor": false
                 },
                 "J10": {
-                    "puntos": 8,
-                    "aciertos_1x2": 6,
+                    "puntos": 7,
+                    "aciertos_1x2": 5,
                     "aciertos_exactos": 2,
                     "bonus": 0,
                     "ganador": false,
@@ -743,16 +743,16 @@
             "slug": "carlos",
             "nombre": "Carlos",
             "insignias": [],
-            "puntos_totales": 69,
-            "puntos_partidos": 70,
+            "puntos_totales": 66,
+            "puntos_partidos": 68,
             "bonus_rendimiento": 0,
-            "puntos_ganador_perdedor": -1,
-            "aciertos_1x2": 61,
-            "aciertos_exactos": 9,
+            "puntos_ganador_perdedor": -2,
+            "aciertos_1x2": 60,
+            "aciertos_exactos": 8,
             "partidos_pronosticados": 131,
             "jornadas_jugadas": 14,
             "jornadas_ganadas": 3,
-            "jornadas_perdidas": 4,
+            "jornadas_perdidas": 5,
             "punto_partida": 0,
             "por_jornada": {
                 "J01": {
@@ -828,12 +828,12 @@
                     "perdedor": false
                 },
                 "J10": {
-                    "puntos": 6,
-                    "aciertos_1x2": 4,
-                    "aciertos_exactos": 2,
+                    "puntos": 3,
+                    "aciertos_1x2": 3,
+                    "aciertos_exactos": 1,
                     "bonus": 0,
                     "ganador": false,
-                    "perdedor": false
+                    "perdedor": true
                 },
                 "J11": {
                     "puntos": 5,

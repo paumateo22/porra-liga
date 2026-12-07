@@ -816,14 +816,6 @@
                     "acierto_exacto": true,
                     "puntos": 2
                 },
-                "Rayo_vs_Elche": {
-                    "id": 16421084,
-                    "pronostico": "2-1",
-                    "real": "0-3",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
                 "Real Racing Club_vs_Espanyol": {
                     "id": 16421083,
                     "pronostico": "2-2",
@@ -1326,6 +1318,14 @@
                     "id": 16462491,
                     "pronostico": "2-2",
                     "real": "5-6",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "Sevilla_vs_Málaga CF": {
+                    "id": 16462511,
+                    "pronostico": "3-1",
+                    "real": "0-0",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0

@@ -2,16 +2,16 @@
     "participante": "carlos",
     "nombre": "Carlos",
     "insignias": [],
-    "puntos_totales": 69,
-    "puntos_partidos": 70,
+    "puntos_totales": 66,
+    "puntos_partidos": 68,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": -1,
-    "aciertos_1x2": 61,
-    "aciertos_exactos": 9,
+    "puntos_ganador_perdedor": -2,
+    "aciertos_1x2": 60,
+    "aciertos_exactos": 8,
     "partidos_pronosticados": 131,
     "jornadas_jugadas": 14,
     "jornadas_ganadas": 3,
-    "jornadas_perdidas": 4,
+    "jornadas_perdidas": 5,
     "punto_partida": 0,
     "por_jornada": {
         "J01": {
@@ -817,12 +817,12 @@
             }
         },
         "J10": {
-            "puntos": 6,
-            "aciertos_1x2": 4,
-            "aciertos_exactos": 2,
+            "puntos": 3,
+            "aciertos_1x2": 3,
+            "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": false,
-            "perdedor": false,
+            "perdedor": true,
             "detalle": {
                 "Alavés_vs_Málaga CF": {
                     "id": 16421077,
@@ -831,14 +831,6 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
-                },
-                "Rayo_vs_Elche": {
-                    "id": 16421084,
-                    "pronostico": "0-3",
-                    "real": "0-3",
-                    "acierto_1x2": true,
-                    "acierto_exacto": true,
-                    "puntos": 2
                 },
                 "Real Racing Club_vs_Espanyol": {
                     "id": 16421083,
