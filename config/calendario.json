@@ -1403,6 +1403,14 @@
             "fecha": "2027-01-02T18:30:00"
         },
         {
+            "id": 16462582,
+            "local": "Espanyol",
+            "visitante": "FC Barcelona",
+            "id_escudo_local": 2814,
+            "id_escudo_visitante": 2817,
+            "fecha": "2027-01-02T21:00:00"
+        },
+        {
             "id": 16462603,
             "local": "Villarreal",
             "visitante": "Sevilla",
@@ -1433,14 +1441,6 @@
             "id_escudo_local": 2835,
             "id_escudo_visitante": 2825,
             "fecha": "2027-01-03T18:30:00"
-        },
-        {
-            "id": 16462582,
-            "local": "Espanyol",
-            "visitante": "FC Barcelona",
-            "id_escudo_local": 2814,
-            "id_escudo_visitante": 2817,
-            "fecha": "2027-01-03T20:00:00"
         },
         {
             "id": 16462579,
