@@ -1,7 +1,7 @@
 {
     "clave": "J15",
     "jornada": 15,
-    "cerrada": false,
+    "cerrada": true,
     "resultado_jornada": {
         "ganadores": [
             {
@@ -149,7 +149,7 @@
         "16462511": {
             "goles_local": 6,
             "goles_visitante": 1,
-            "estado": "inprogress"
+            "estado": "finished"
         }
     },
     "jugadores": [
