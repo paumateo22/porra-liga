@@ -7,12 +7,12 @@
             "descripcion": "Mundial 2026"
         }
     ],
-    "puntos_totales": 105,
-    "puntos_partidos": 100,
+    "puntos_totales": 104,
+    "puntos_partidos": 99,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 5,
     "aciertos_1x2": 78,
-    "aciertos_exactos": 22,
+    "aciertos_exactos": 21,
     "partidos_pronosticados": 152,
     "jornadas_jugadas": 16,
     "jornadas_ganadas": 6,
@@ -1264,9 +1264,9 @@
             }
         },
         "J15": {
-            "puntos": 6,
+            "puntos": 5,
             "aciertos_1x2": 4,
-            "aciertos_exactos": 2,
+            "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": false,
             "perdedor": false,
@@ -1346,10 +1346,10 @@
                 "Sevilla_vs_Málaga CF": {
                     "id": 16462511,
                     "pronostico": "3-1",
-                    "real": "3-1",
+                    "real": "4-1",
                     "acierto_1x2": true,
-                    "acierto_exacto": true,
-                    "puntos": 2
+                    "acierto_exacto": false,
+                    "puntos": 1
                 }
             }
         },

@@ -1,6 +1,6 @@
 {
     "competicion": "LaLiga 2026-27",
-    "generado": "2026-12-07T22:13:35",
+    "generado": "2026-12-07T22:31:14",
     "jornadas_calculadas": [
         "J01",
         "J02",
@@ -35,12 +35,12 @@
                     "descripcion": "Mundial 2026"
                 }
             ],
-            "puntos_totales": 105,
-            "puntos_partidos": 100,
+            "puntos_totales": 104,
+            "puntos_partidos": 99,
             "bonus_rendimiento": 0,
             "puntos_ganador_perdedor": 5,
             "aciertos_1x2": 78,
-            "aciertos_exactos": 22,
+            "aciertos_exactos": 21,
             "partidos_pronosticados": 152,
             "jornadas_jugadas": 16,
             "jornadas_ganadas": 6,
@@ -160,9 +160,9 @@
                     "perdedor": false
                 },
                 "J15": {
-                    "puntos": 6,
+                    "puntos": 5,
                     "aciertos_1x2": 4,
-                    "aciertos_exactos": 2,
+                    "aciertos_exactos": 1,
                     "bonus": 0,
                     "ganador": false,
                     "perdedor": false
@@ -334,12 +334,12 @@
             "slug": "adrián",
             "nombre": "Adrián",
             "insignias": [],
-            "puntos_totales": 85,
-            "puntos_partidos": 84,
+            "puntos_totales": 84,
+            "puntos_partidos": 83,
             "bonus_rendimiento": 0,
             "puntos_ganador_perdedor": 1,
             "aciertos_1x2": 73,
-            "aciertos_exactos": 11,
+            "aciertos_exactos": 10,
             "partidos_pronosticados": 150,
             "jornadas_jugadas": 16,
             "jornadas_ganadas": 5,
@@ -459,9 +459,9 @@
                     "perdedor": false
                 },
                 "J15": {
-                    "puntos": 3,
+                    "puntos": 2,
                     "aciertos_1x2": 3,
-                    "aciertos_exactos": 1,
+                    "aciertos_exactos": 0,
                     "bonus": 0,
                     "ganador": false,
                     "perdedor": true

@@ -2,12 +2,12 @@
     "participante": "adrián",
     "nombre": "Adrián",
     "insignias": [],
-    "puntos_totales": 85,
-    "puntos_partidos": 84,
+    "puntos_totales": 84,
+    "puntos_partidos": 83,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 1,
     "aciertos_1x2": 73,
-    "aciertos_exactos": 11,
+    "aciertos_exactos": 10,
     "partidos_pronosticados": 150,
     "jornadas_jugadas": 16,
     "jornadas_ganadas": 5,
@@ -1243,9 +1243,9 @@
             }
         },
         "J15": {
-            "puntos": 3,
+            "puntos": 2,
             "aciertos_1x2": 3,
-            "aciertos_exactos": 1,
+            "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
             "perdedor": true,
@@ -1325,10 +1325,10 @@
                 "Sevilla_vs_Málaga CF": {
                     "id": 16462511,
                     "pronostico": "3-1",
-                    "real": "3-1",
+                    "real": "4-1",
                     "acierto_1x2": true,
-                    "acierto_exacto": true,
-                    "puntos": 2
+                    "acierto_exacto": false,
+                    "puntos": 1
                 }
             }
         },
