@@ -247,14 +247,6 @@
     ],
     "J04": [
         {
-            "id": 16416315,
-            "local": "Betis",
-            "visitante": "Real Madrid",
-            "id_escudo_local": 2816,
-            "id_escudo_visitante": 2829,
-            "fecha": "2026-09-04T21:00:00"
-        },
-        {
             "id": 16416317,
             "local": "Athletic",
             "visitante": "Atlético",
@@ -745,6 +737,14 @@
             "id_escudo_local": 2885,
             "id_escudo_visitante": 2830,
             "fecha": "2026-10-23T21:00:00"
+        },
+        {
+            "id": 16421084,
+            "local": "Rayo",
+            "visitante": "Elche",
+            "id_escudo_local": 2818,
+            "id_escudo_visitante": 2846,
+            "fecha": "2026-10-24T14:00:00"
         },
         {
             "id": 16421083,
@@ -2485,14 +2485,6 @@
             "fecha": "2027-04-11T21:00:00"
         },
         {
-            "id": 16462476,
-            "local": "Osasuna",
-            "visitante": "Real Madrid",
-            "id_escudo_local": 2820,
-            "id_escudo_visitante": 2829,
-            "fecha": "2027-04-11T21:00:00"
-        },
-        {
             "id": 16462481,
             "local": "Rayo",
             "visitante": "Real Sociedad",
@@ -2744,6 +2736,14 @@
             "visitante": "Osasuna",
             "id_escudo_local": 2817,
             "id_escudo_visitante": 2820,
+            "fecha": "2027-05-02T21:00:00"
+        },
+        {
+            "id": 16416358,
+            "local": "Levante UD",
+            "visitante": "Real Madrid",
+            "id_escudo_local": 2849,
+            "id_escudo_visitante": 2829,
             "fecha": "2027-05-02T21:00:00"
         },
         {
