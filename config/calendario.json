@@ -2493,6 +2493,14 @@
             "fecha": "2027-04-11T21:00:00"
         },
         {
+            "id": 16462476,
+            "local": "Osasuna",
+            "visitante": "Real Madrid",
+            "id_escudo_local": 2820,
+            "id_escudo_visitante": 2829,
+            "fecha": "2027-04-11T21:00:00"
+        },
+        {
             "id": 16462481,
             "local": "Rayo",
             "visitante": "Real Sociedad",
