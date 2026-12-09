@@ -902,8 +902,8 @@
             "id_escudo_visitante": 2825,
             "fecha": "2026-12-09T20:00:00",
             "goles_local": 0,
-            "goles_visitante": 4,
-            "estado": "inprogress"
+            "goles_visitante": 5,
+            "estado": "finished"
         }
     ],
     "J09": [
