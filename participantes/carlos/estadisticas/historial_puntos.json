@@ -2,11 +2,11 @@
     "participante": "carlos",
     "nombre": "Carlos",
     "insignias": [],
-    "puntos_totales": 70,
-    "puntos_partidos": 71,
+    "puntos_totales": 69,
+    "puntos_partidos": 70,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": -1,
-    "aciertos_1x2": 62,
+    "aciertos_1x2": 61,
     "aciertos_exactos": 9,
     "partidos_pronosticados": 131,
     "jornadas_jugadas": 14,
@@ -645,8 +645,8 @@
             }
         },
         "J08": {
-            "puntos": 9,
-            "aciertos_1x2": 7,
+            "puntos": 8,
+            "aciertos_1x2": 6,
             "aciertos_exactos": 2,
             "bonus": 0,
             "ganador": false,
@@ -663,10 +663,10 @@
                 "Rayo_vs_Athletic": {
                     "id": 16421065,
                     "pronostico": "2-2",
-                    "real": "0-0",
-                    "acierto_1x2": true,
+                    "real": "0-1",
+                    "acierto_1x2": false,
                     "acierto_exacto": false,
-                    "puntos": 1
+                    "puntos": 0
                 },
                 "Alavés_vs_Atlético": {
                     "id": 16421056,

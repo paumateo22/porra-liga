@@ -7,15 +7,15 @@
             "descripcion": "Mundial 2026"
         }
     ],
-    "puntos_totales": 104,
-    "puntos_partidos": 100,
-    "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": 4,
-    "aciertos_1x2": 79,
+    "puntos_totales": 108,
+    "puntos_partidos": 101,
+    "bonus_rendimiento": 2,
+    "puntos_ganador_perdedor": 5,
+    "aciertos_1x2": 80,
     "aciertos_exactos": 21,
     "partidos_pronosticados": 152,
     "jornadas_jugadas": 16,
-    "jornadas_ganadas": 5,
+    "jornadas_ganadas": 6,
     "jornadas_perdidas": 1,
     "punto_partida": 0,
     "por_jornada": {
@@ -650,11 +650,11 @@
             }
         },
         "J08": {
-            "puntos": 10,
-            "aciertos_1x2": 7,
+            "puntos": 14,
+            "aciertos_1x2": 8,
             "aciertos_exactos": 3,
-            "bonus": 0,
-            "ganador": false,
+            "bonus": 2,
+            "ganador": true,
             "perdedor": false,
             "detalle": {
                 "Málaga CF_vs_Espanyol": {
@@ -668,10 +668,10 @@
                 "Rayo_vs_Athletic": {
                     "id": 16421065,
                     "pronostico": "1-2",
-                    "real": "0-0",
-                    "acierto_1x2": false,
+                    "real": "0-1",
+                    "acierto_1x2": true,
                     "acierto_exacto": false,
-                    "puntos": 0
+                    "puntos": 1
                 },
                 "Alavés_vs_Atlético": {
                     "id": 16421056,

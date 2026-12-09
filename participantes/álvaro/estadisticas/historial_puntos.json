@@ -2,11 +2,11 @@
     "participante": "álvaro",
     "nombre": "Álvaro",
     "insignias": [],
-    "puntos_totales": 79,
-    "puntos_partidos": 78,
+    "puntos_totales": 78,
+    "puntos_partidos": 77,
     "bonus_rendimiento": 2,
     "puntos_ganador_perdedor": -1,
-    "aciertos_1x2": 59,
+    "aciertos_1x2": 58,
     "aciertos_exactos": 19,
     "partidos_pronosticados": 125,
     "jornadas_jugadas": 13,
@@ -645,8 +645,8 @@
             }
         },
         "J08": {
-            "puntos": 8,
-            "aciertos_1x2": 7,
+            "puntos": 7,
+            "aciertos_1x2": 6,
             "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": false,
@@ -655,10 +655,10 @@
                 "Rayo_vs_Athletic": {
                     "id": 16421065,
                     "pronostico": "1-1",
-                    "real": "0-0",
-                    "acierto_1x2": true,
+                    "real": "0-1",
+                    "acierto_1x2": false,
                     "acierto_exacto": false,
-                    "puntos": 1
+                    "puntos": 0
                 },
                 "Alavés_vs_Atlético": {
                     "id": 16421056,
