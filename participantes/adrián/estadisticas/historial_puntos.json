@@ -2,11 +2,11 @@
     "participante": "adrián",
     "nombre": "Adrián",
     "insignias": [],
-    "puntos_totales": 84,
-    "puntos_partidos": 83,
+    "puntos_totales": 85,
+    "puntos_partidos": 84,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 1,
-    "aciertos_1x2": 73,
+    "aciertos_1x2": 74,
     "aciertos_exactos": 10,
     "partidos_pronosticados": 150,
     "jornadas_jugadas": 16,
@@ -629,8 +629,8 @@
             }
         },
         "J08": {
-            "puntos": 4,
-            "aciertos_1x2": 5,
+            "puntos": 5,
+            "aciertos_1x2": 6,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
@@ -643,6 +643,14 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
+                },
+                "Rayo_vs_Athletic": {
+                    "id": 16421065,
+                    "pronostico": "2-2",
+                    "real": "0-0",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
                 },
                 "Alavés_vs_Atlético": {
                     "id": 16421056,
@@ -820,14 +828,6 @@
                     "id": 16421084,
                     "pronostico": "2-1",
                     "real": "0-3",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
-                "Real Racing Club_vs_Espanyol": {
-                    "id": 16421083,
-                    "pronostico": "2-2",
-                    "real": "2-1",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0

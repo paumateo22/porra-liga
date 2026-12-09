@@ -7,11 +7,11 @@
             "descripcion": "Liga 2023/24"
         }
     ],
-    "puntos_totales": 99,
-    "puntos_partidos": 94,
-    "bonus_rendimiento": 0,
+    "puntos_totales": 102,
+    "puntos_partidos": 95,
+    "bonus_rendimiento": 2,
     "puntos_ganador_perdedor": 5,
-    "aciertos_1x2": 76,
+    "aciertos_1x2": 77,
     "aciertos_exactos": 18,
     "partidos_pronosticados": 152,
     "jornadas_jugadas": 16,
@@ -650,10 +650,10 @@
             }
         },
         "J08": {
-            "puntos": 10,
-            "aciertos_1x2": 7,
+            "puntos": 13,
+            "aciertos_1x2": 8,
             "aciertos_exactos": 2,
-            "bonus": 0,
+            "bonus": 2,
             "ganador": true,
             "perdedor": false,
             "detalle": {
@@ -664,6 +664,14 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
+                },
+                "Rayo_vs_Athletic": {
+                    "id": 16421065,
+                    "pronostico": "2-2",
+                    "real": "0-0",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
                 },
                 "Alavés_vs_Atlético": {
                     "id": 16421056,
@@ -841,14 +849,6 @@
                     "id": 16421084,
                     "pronostico": "2-1",
                     "real": "0-3",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
-                "Real Racing Club_vs_Espanyol": {
-                    "id": 16421083,
-                    "pronostico": "1-1",
-                    "real": "2-1",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0

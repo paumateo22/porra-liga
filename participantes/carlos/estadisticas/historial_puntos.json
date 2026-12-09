@@ -2,11 +2,11 @@
     "participante": "carlos",
     "nombre": "Carlos",
     "insignias": [],
-    "puntos_totales": 69,
-    "puntos_partidos": 70,
+    "puntos_totales": 70,
+    "puntos_partidos": 71,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": -1,
-    "aciertos_1x2": 61,
+    "aciertos_1x2": 62,
     "aciertos_exactos": 9,
     "partidos_pronosticados": 131,
     "jornadas_jugadas": 14,
@@ -645,8 +645,8 @@
             }
         },
         "J08": {
-            "puntos": 8,
-            "aciertos_1x2": 6,
+            "puntos": 9,
+            "aciertos_1x2": 7,
             "aciertos_exactos": 2,
             "bonus": 0,
             "ganador": false,
@@ -656,6 +656,14 @@
                     "id": 16421062,
                     "pronostico": "2-2",
                     "real": "1-1",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
+                },
+                "Rayo_vs_Athletic": {
+                    "id": 16421065,
+                    "pronostico": "2-2",
+                    "real": "0-0",
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
@@ -839,14 +847,6 @@
                     "acierto_1x2": true,
                     "acierto_exacto": true,
                     "puntos": 2
-                },
-                "Real Racing Club_vs_Espanyol": {
-                    "id": 16421083,
-                    "pronostico": "2-2",
-                    "real": "2-1",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
                 },
                 "Valencia_vs_Villarreal": {
                     "id": 16421089,
