@@ -1,7 +1,7 @@
 {
     "clave": "J08",
     "jornada": 8,
-    "cerrada": false,
+    "cerrada": true,
     "resultado_jornada": {
         "ganadores": [
             {
@@ -148,8 +148,8 @@
         },
         "16421065": {
             "goles_local": 0,
-            "goles_visitante": 4,
-            "estado": "inprogress"
+            "goles_visitante": 5,
+            "estado": "finished"
         }
     },
     "jugadores": [
