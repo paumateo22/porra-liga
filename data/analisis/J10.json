@@ -36,6 +36,14 @@
             "fecha": "2026-10-24T14:00:00"
         },
         {
+            "id": 16421083,
+            "local": "Real Racing Club",
+            "visitante": "Espanyol",
+            "id_escudo_local": 2835,
+            "id_escudo_visitante": 2814,
+            "fecha": "2026-10-24T16:15:00"
+        },
+        {
             "id": 16421089,
             "local": "Valencia",
             "visitante": "Villarreal",
@@ -103,6 +111,11 @@
             "goles_visitante": 3,
             "estado": "finished"
         },
+        "16421083": {
+            "goles_local": 2,
+            "goles_visitante": 1,
+            "estado": "finished"
+        },
         "16421089": {
             "goles_local": 1,
             "goles_visitante": 2,
@@ -161,6 +174,12 @@
                 },
                 "16421084": {
                     "pronostico": "2-1",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "16421083": {
+                    "pronostico": "2-2",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
@@ -239,6 +258,12 @@
                     "acierto_exacto": false,
                     "puntos": 1
                 },
+                "16421083": {
+                    "pronostico": "1-1",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
                 "16421089": {
                     "pronostico": "1-2",
                     "acierto_1x2": true,
@@ -308,6 +333,12 @@
                     "acierto_exacto": true,
                     "puntos": 2
                 },
+                "16421083": {
+                    "pronostico": "2-2",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
                 "16421089": {
                     "pronostico": "2-2",
                     "acierto_1x2": false,
@@ -373,6 +404,12 @@
                 },
                 "16421084": {
                     "pronostico": "2-0",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "16421083": {
+                    "pronostico": "1-1",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
@@ -447,6 +484,12 @@
                 },
                 "16421084": {
                     "pronostico": "2-1",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "16421083": {
+                    "pronostico": "1-1",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
