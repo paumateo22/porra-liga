@@ -1053,17 +1053,6 @@
             "estado": "finished"
         },
         {
-            "id": 16421089,
-            "local": "Valencia",
-            "visitante": "Villarreal",
-            "id_escudo_local": 2828,
-            "id_escudo_visitante": 2819,
-            "fecha": "2026-10-24T18:30:00",
-            "goles_local": 1,
-            "goles_visitante": 2,
-            "estado": "finished"
-        },
-        {
             "id": 16421082,
             "local": "Atlético",
             "visitante": "Deportivo de A Coruña",
@@ -1698,9 +1687,9 @@
             "id_escudo_local": 2846,
             "id_escudo_visitante": 2833,
             "fecha": "2026-12-11T21:00:00",
-            "goles_local": null,
-            "goles_visitante": null,
-            "estado": "notstarted"
+            "goles_local": 0,
+            "goles_visitante": 0,
+            "estado": "inprogress"
         },
         {
             "id": 16462532,
