@@ -1,0 +1,89 @@
+{
+    "participante": "pau",
+    "nombre": "Pau",
+    "jornada": 16,
+    "generado": "2026-12-11T19:49:57",
+    "ingerido": "2026-12-11T20:54:36",
+    "predicciones": [
+        {
+            "id": 16462526,
+            "local": "Elche",
+            "visitante": "Sevilla",
+            "fecha": "2026-12-11T21:00:00",
+            "goles_local": 0,
+            "goles_visitante": 3
+        },
+        {
+            "id": 16462532,
+            "local": "Levante UD",
+            "visitante": "Alavés",
+            "fecha": "2026-12-12T14:00:00",
+            "goles_local": 1,
+            "goles_visitante": 2
+        },
+        {
+            "id": 16462544,
+            "local": "Villarreal",
+            "visitante": "Rayo",
+            "fecha": "2026-12-12T16:15:00",
+            "goles_local": 3,
+            "goles_visitante": 1
+        },
+        {
+            "id": 16462535,
+            "local": "Málaga CF",
+            "visitante": "FC Barcelona",
+            "fecha": "2026-12-12T18:30:00",
+            "goles_local": 1,
+            "goles_visitante": 5
+        },
+        {
+            "id": 16462520,
+            "local": "Betis",
+            "visitante": "Real Racing Club",
+            "fecha": "2026-12-12T21:00:00",
+            "goles_local": 2,
+            "goles_visitante": 0
+        },
+        {
+            "id": 16462517,
+            "local": "Atlético",
+            "visitante": "Valencia",
+            "fecha": "2026-12-13T14:00:00",
+            "goles_local": 2,
+            "goles_visitante": 1
+        },
+        {
+            "id": 16462523,
+            "local": "Deportivo de A Coruña",
+            "visitante": "Athletic",
+            "fecha": "2026-12-13T16:15:00",
+            "goles_local": 1,
+            "goles_visitante": 0
+        },
+        {
+            "id": 16462541,
+            "local": "Real Sociedad",
+            "visitante": "Getafe",
+            "fecha": "2026-12-13T18:30:00",
+            "goles_local": 0,
+            "goles_visitante": 0
+        },
+        {
+            "id": 16462538,
+            "local": "Real Madrid",
+            "visitante": "Osasuna",
+            "fecha": "2026-12-13T21:00:00",
+            "goles_local": 3,
+            "goles_visitante": 2
+        },
+        {
+            "id": 16462529,
+            "local": "Espanyol",
+            "visitante": "Celta",
+            "fecha": "2026-12-14T21:00:00",
+            "goles_local": 1,
+            "goles_visitante": 0
+        }
+    ]
+}
