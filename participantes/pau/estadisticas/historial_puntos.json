@@ -7,11 +7,11 @@
             "descripcion": "Liga 2023/24"
         }
     ],
-    "puntos_totales": 96,
-    "puntos_partidos": 93,
+    "puntos_totales": 97,
+    "puntos_partidos": 94,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 3,
-    "aciertos_1x2": 75,
+    "aciertos_1x2": 76,
     "aciertos_exactos": 18,
     "partidos_pronosticados": 162,
     "jornadas_jugadas": 17,
@@ -1346,8 +1346,8 @@
             }
         },
         "J16": {
-            "puntos": 0,
-            "aciertos_1x2": 1,
+            "puntos": 1,
+            "aciertos_1x2": 2,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
@@ -1380,10 +1380,10 @@
                 "Málaga CF_vs_FC Barcelona": {
                     "id": 16462535,
                     "pronostico": "1-5",
-                    "real": "0-0",
-                    "acierto_1x2": false,
+                    "real": "0-1",
+                    "acierto_1x2": true,
                     "acierto_exacto": false,
-                    "puntos": 0
+                    "puntos": 1
                 }
             }
         },

@@ -7,11 +7,11 @@
             "descripcion": "Mundial 2026"
         }
     ],
-    "puntos_totales": 110,
-    "puntos_partidos": 101,
+    "puntos_totales": 111,
+    "puntos_partidos": 102,
     "bonus_rendimiento": 2,
     "puntos_ganador_perdedor": 7,
-    "aciertos_1x2": 80,
+    "aciertos_1x2": 81,
     "aciertos_exactos": 21,
     "partidos_pronosticados": 162,
     "jornadas_jugadas": 17,
@@ -1346,8 +1346,8 @@
             }
         },
         "J16": {
-            "puntos": 3,
-            "aciertos_1x2": 2,
+            "puntos": 4,
+            "aciertos_1x2": 3,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": true,
@@ -1380,10 +1380,10 @@
                 "Málaga CF_vs_FC Barcelona": {
                     "id": 16462535,
                     "pronostico": "1-4",
-                    "real": "0-0",
-                    "acierto_1x2": false,
+                    "real": "0-1",
+                    "acierto_1x2": true,
                     "acierto_exacto": false,
-                    "puntos": 0
+                    "puntos": 1
                 }
             }
         },
