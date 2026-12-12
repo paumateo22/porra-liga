@@ -2,16 +2,16 @@
     "participante": "adrián",
     "nombre": "Adrián",
     "insignias": [],
-    "puntos_totales": 83,
-    "puntos_partidos": 82,
+    "puntos_totales": 80,
+    "puntos_partidos": 81,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": 1,
-    "aciertos_1x2": 72,
+    "puntos_ganador_perdedor": -1,
+    "aciertos_1x2": 71,
     "aciertos_exactos": 10,
     "partidos_pronosticados": 160,
     "jornadas_jugadas": 17,
-    "jornadas_ganadas": 5,
-    "jornadas_perdidas": 4,
+    "jornadas_ganadas": 4,
+    "jornadas_perdidas": 5,
     "punto_partida": 0,
     "por_jornada": {
         "J01": {
@@ -1333,12 +1333,12 @@
             }
         },
         "J16": {
-            "puntos": 2,
-            "aciertos_1x2": 1,
+            "puntos": -1,
+            "aciertos_1x2": 0,
             "aciertos_exactos": 0,
             "bonus": 0,
-            "ganador": true,
-            "perdedor": false,
+            "ganador": false,
+            "perdedor": true,
             "detalle": {
                 "Elche_vs_Sevilla": {
                     "id": 16462526,
@@ -1351,10 +1351,10 @@
                 "Levante UD_vs_Alavés": {
                     "id": 16462532,
                     "pronostico": "2-1",
-                    "real": "3-2",
-                    "acierto_1x2": true,
+                    "real": "3-3",
+                    "acierto_1x2": false,
                     "acierto_exacto": false,
-                    "puntos": 1
+                    "puntos": 0
                 }
             }
         },
