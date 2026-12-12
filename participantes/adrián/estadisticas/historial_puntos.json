@@ -2,11 +2,11 @@
     "participante": "adrián",
     "nombre": "Adrián",
     "insignias": [],
-    "puntos_totales": 79,
-    "puntos_partidos": 80,
+    "puntos_totales": 80,
+    "puntos_partidos": 81,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": -1,
-    "aciertos_1x2": 70,
+    "aciertos_1x2": 71,
     "aciertos_exactos": 10,
     "partidos_pronosticados": 160,
     "jornadas_jugadas": 17,
@@ -1325,8 +1325,8 @@
             }
         },
         "J16": {
-            "puntos": -1,
-            "aciertos_1x2": 0,
+            "puntos": 0,
+            "aciertos_1x2": 1,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
@@ -1351,10 +1351,10 @@
                 "Villarreal_vs_Rayo": {
                     "id": 16462544,
                     "pronostico": "3-2",
-                    "real": "0-0",
-                    "acierto_1x2": false,
+                    "real": "1-0",
+                    "acierto_1x2": true,
                     "acierto_exacto": false,
-                    "puntos": 0
+                    "puntos": 1
                 }
             }
         },
