@@ -7,12 +7,12 @@
             "descripcion": "Mundial 2026"
         }
     ],
-    "puntos_totales": 108,
-    "puntos_partidos": 100,
+    "puntos_totales": 110,
+    "puntos_partidos": 102,
     "bonus_rendimiento": 2,
     "puntos_ganador_perdedor": 6,
-    "aciertos_1x2": 80,
-    "aciertos_exactos": 20,
+    "aciertos_1x2": 81,
+    "aciertos_exactos": 21,
     "partidos_pronosticados": 162,
     "jornadas_jugadas": 17,
     "jornadas_ganadas": 7,
@@ -822,9 +822,9 @@
             }
         },
         "J10": {
-            "puntos": 6,
-            "aciertos_1x2": 5,
-            "aciertos_exactos": 1,
+            "puntos": 8,
+            "aciertos_1x2": 6,
+            "aciertos_exactos": 2,
             "bonus": 0,
             "ganador": false,
             "perdedor": false,
@@ -852,6 +852,14 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
+                },
+                "Valencia_vs_Villarreal": {
+                    "id": 16421089,
+                    "pronostico": "1-2",
+                    "real": "1-2",
+                    "acierto_1x2": true,
+                    "acierto_exacto": true,
+                    "puntos": 2
                 },
                 "Atlético_vs_Deportivo de A Coruña": {
                     "id": 16421082,

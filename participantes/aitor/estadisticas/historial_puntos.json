@@ -2,11 +2,11 @@
     "participante": "aitor",
     "nombre": "Aitor",
     "insignias": [],
-    "puntos_totales": 78,
-    "puntos_partidos": 79,
+    "puntos_totales": 79,
+    "puntos_partidos": 80,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": -1,
-    "aciertos_1x2": 69,
+    "aciertos_1x2": 70,
     "aciertos_exactos": 10,
     "partidos_pronosticados": 140,
     "jornadas_jugadas": 15,
@@ -817,8 +817,8 @@
             }
         },
         "J10": {
-            "puntos": 4,
-            "aciertos_1x2": 4,
+            "puntos": 5,
+            "aciertos_1x2": 5,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
@@ -847,6 +847,14 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
+                },
+                "Valencia_vs_Villarreal": {
+                    "id": 16421089,
+                    "pronostico": "0-1",
+                    "real": "1-2",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
                 },
                 "Atlético_vs_Deportivo de A Coruña": {
                     "id": 16421082,
