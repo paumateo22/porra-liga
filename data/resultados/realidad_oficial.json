@@ -1699,7 +1699,7 @@
             "id_escudo_visitante": 2835,
             "fecha": "2026-12-12T21:00:00",
             "goles_local": 0,
-            "goles_visitante": 0,
+            "goles_visitante": 1,
             "estado": "inprogress"
         },
         {
@@ -3317,17 +3317,6 @@
     ],
     "J31": [
         {
-            "id": 16462472,
-            "local": "Alavés",
-            "visitante": "Betis",
-            "id_escudo_local": 2885,
-            "id_escudo_visitante": 2816,
-            "fecha": "2027-04-11T21:00:00",
-            "goles_local": null,
-            "goles_visitante": null,
-            "estado": "notstarted"
-        },
-        {
             "id": 16462473,
             "local": "Atlético",
             "visitante": "Levante UD",
@@ -3372,17 +3361,6 @@
             "estado": "notstarted"
         },
         {
-            "id": 16462481,
-            "local": "Rayo",
-            "visitante": "Real Sociedad",
-            "id_escudo_local": 2818,
-            "id_escudo_visitante": 2824,
-            "fecha": "2027-04-11T21:00:00",
-            "goles_local": null,
-            "goles_visitante": null,
-            "estado": "notstarted"
-        },
-        {
             "id": 16462478,
             "local": "Real Racing Club",
             "visitante": "FC Barcelona",
@@ -3399,17 +3377,6 @@
             "visitante": "Deportivo de A Coruña",
             "id_escudo_local": 2833,
             "id_escudo_visitante": 2832,
-            "fecha": "2027-04-11T21:00:00",
-            "goles_local": null,
-            "goles_visitante": null,
-            "estado": "notstarted"
-        },
-        {
-            "id": 16462487,
-            "local": "Valencia",
-            "visitante": "Getafe",
-            "id_escudo_local": 2828,
-            "id_escudo_visitante": 2859,
             "fecha": "2027-04-11T21:00:00",
             "goles_local": null,
             "goles_visitante": null,
