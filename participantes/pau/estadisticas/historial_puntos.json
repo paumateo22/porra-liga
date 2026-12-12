@@ -7,11 +7,11 @@
             "descripcion": "Liga 2023/24"
         }
     ],
-    "puntos_totales": 96,
-    "puntos_partidos": 93,
+    "puntos_totales": 95,
+    "puntos_partidos": 92,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 3,
-    "aciertos_1x2": 75,
+    "aciertos_1x2": 74,
     "aciertos_exactos": 18,
     "partidos_pronosticados": 162,
     "jornadas_jugadas": 17,
@@ -822,8 +822,8 @@
             }
         },
         "J10": {
-            "puntos": 2,
-            "aciertos_1x2": 2,
+            "puntos": 1,
+            "aciertos_1x2": 1,
             "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": false,
@@ -860,14 +860,6 @@
                     "acierto_1x2": true,
                     "acierto_exacto": true,
                     "puntos": 2
-                },
-                "Athletic_vs_Getafe": {
-                    "id": 16421081,
-                    "pronostico": "2-0",
-                    "real": "4-0",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
                 },
                 "Celta_vs_Betis": {
                     "id": 16421079,
@@ -1373,6 +1365,14 @@
                     "id": 16462532,
                     "pronostico": "1-2",
                     "real": "3-3",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "Villarreal_vs_Rayo": {
+                    "id": 16462544,
+                    "pronostico": "3-1",
+                    "real": "0-0",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
