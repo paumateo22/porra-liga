@@ -7,15 +7,15 @@
             "descripcion": "Mundial 2026"
         }
     ],
-    "puntos_totales": 109,
+    "puntos_totales": 110,
     "puntos_partidos": 101,
     "bonus_rendimiento": 2,
-    "puntos_ganador_perdedor": 6,
+    "puntos_ganador_perdedor": 7,
     "aciertos_1x2": 80,
     "aciertos_exactos": 21,
     "partidos_pronosticados": 162,
     "jornadas_jugadas": 17,
-    "jornadas_ganadas": 7,
+    "jornadas_ganadas": 8,
     "jornadas_perdidas": 1,
     "punto_partida": 0,
     "por_jornada": {
@@ -830,11 +830,11 @@
             }
         },
         "J10": {
-            "puntos": 6,
+            "puntos": 7,
             "aciertos_1x2": 4,
             "aciertos_exactos": 2,
             "bonus": 0,
-            "ganador": false,
+            "ganador": true,
             "perdedor": false,
             "detalle": {
                 "Alavés_vs_Málaga CF": {
@@ -868,14 +868,6 @@
                     "acierto_1x2": true,
                     "acierto_exacto": true,
                     "puntos": 2
-                },
-                "Celta_vs_Betis": {
-                    "id": 16421079,
-                    "pronostico": "1-2",
-                    "real": "0-0",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
                 },
                 "Real Sociedad_vs_Levante UD": {
                     "id": 16421086,
@@ -1384,6 +1376,14 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
+                },
+                "Málaga CF_vs_FC Barcelona": {
+                    "id": 16462535,
+                    "pronostico": "1-4",
+                    "real": "0-0",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
                 }
             }
         },
