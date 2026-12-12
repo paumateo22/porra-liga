@@ -1,6 +1,6 @@
 {
     "competicion": "LaLiga 2026-27",
-    "generado": "2026-12-12T20:28:11",
+    "generado": "2026-12-12T21:07:14",
     "jornadas_calculadas": [
         "J01",
         "J02",
@@ -36,12 +36,12 @@
                     "descripcion": "Mundial 2026"
                 }
             ],
-            "puntos_totales": 111,
-            "puntos_partidos": 102,
+            "puntos_totales": 109,
+            "puntos_partidos": 100,
             "bonus_rendimiento": 2,
             "puntos_ganador_perdedor": 7,
-            "aciertos_1x2": 81,
-            "aciertos_exactos": 21,
+            "aciertos_1x2": 80,
+            "aciertos_exactos": 20,
             "partidos_pronosticados": 162,
             "jornadas_jugadas": 17,
             "jornadas_ganadas": 8,
@@ -121,9 +121,9 @@
                     "perdedor": false
                 },
                 "J10": {
-                    "puntos": 7,
-                    "aciertos_1x2": 4,
-                    "aciertos_exactos": 2,
+                    "puntos": 5,
+                    "aciertos_1x2": 3,
+                    "aciertos_exactos": 1,
                     "bonus": 0,
                     "ganador": true,
                     "perdedor": false
@@ -351,11 +351,11 @@
             "slug": "adrián",
             "nombre": "Adrián",
             "insignias": [],
-            "puntos_totales": 82,
-            "puntos_partidos": 82,
+            "puntos_totales": 81,
+            "puntos_partidos": 81,
             "bonus_rendimiento": 0,
             "puntos_ganador_perdedor": 0,
-            "aciertos_1x2": 72,
+            "aciertos_1x2": 71,
             "aciertos_exactos": 10,
             "partidos_pronosticados": 160,
             "jornadas_jugadas": 17,
@@ -436,8 +436,8 @@
                     "perdedor": false
                 },
                 "J10": {
-                    "puntos": 6,
-                    "aciertos_1x2": 4,
+                    "puntos": 5,
+                    "aciertos_1x2": 3,
                     "aciertos_exactos": 1,
                     "bonus": 0,
                     "ganador": true,
@@ -506,11 +506,11 @@
             "slug": "aitor",
             "nombre": "Aitor",
             "insignias": [],
-            "puntos_totales": 79,
-            "puntos_partidos": 79,
+            "puntos_totales": 78,
+            "puntos_partidos": 78,
             "bonus_rendimiento": 0,
             "puntos_ganador_perdedor": 0,
-            "aciertos_1x2": 69,
+            "aciertos_1x2": 68,
             "aciertos_exactos": 10,
             "partidos_pronosticados": 140,
             "jornadas_jugadas": 15,
@@ -591,8 +591,8 @@
                     "perdedor": true
                 },
                 "J10": {
-                    "puntos": 3,
-                    "aciertos_1x2": 3,
+                    "puntos": 2,
+                    "aciertos_1x2": 2,
                     "aciertos_exactos": 0,
                     "bonus": 0,
                     "ganador": false,

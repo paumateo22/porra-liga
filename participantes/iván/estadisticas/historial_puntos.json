@@ -7,12 +7,12 @@
             "descripcion": "Mundial 2026"
         }
     ],
-    "puntos_totales": 111,
-    "puntos_partidos": 102,
+    "puntos_totales": 109,
+    "puntos_partidos": 100,
     "bonus_rendimiento": 2,
     "puntos_ganador_perdedor": 7,
-    "aciertos_1x2": 81,
-    "aciertos_exactos": 21,
+    "aciertos_1x2": 80,
+    "aciertos_exactos": 20,
     "partidos_pronosticados": 162,
     "jornadas_jugadas": 17,
     "jornadas_ganadas": 8,
@@ -830,9 +830,9 @@
             }
         },
         "J10": {
-            "puntos": 7,
-            "aciertos_1x2": 4,
-            "aciertos_exactos": 2,
+            "puntos": 5,
+            "aciertos_1x2": 3,
+            "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": true,
             "perdedor": false,
@@ -865,14 +865,6 @@
                     "id": 16421089,
                     "pronostico": "1-2",
                     "real": "1-2",
-                    "acierto_1x2": true,
-                    "acierto_exacto": true,
-                    "puntos": 2
-                },
-                "Real Sociedad_vs_Levante UD": {
-                    "id": 16421086,
-                    "pronostico": "2-1",
-                    "real": "2-1",
                     "acierto_1x2": true,
                     "acierto_exacto": true,
                     "puntos": 2
@@ -1384,6 +1376,14 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
+                },
+                "Betis_vs_Real Racing Club": {
+                    "id": 16462520,
+                    "pronostico": "3-2",
+                    "real": "0-0",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
                 }
             }
         },
