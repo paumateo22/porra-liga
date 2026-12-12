@@ -755,6 +755,14 @@
             "fecha": "2026-10-24T16:15:00"
         },
         {
+            "id": 16421089,
+            "local": "Valencia",
+            "visitante": "Villarreal",
+            "id_escudo_local": 2828,
+            "id_escudo_visitante": 2819,
+            "fecha": "2026-10-24T18:30:00"
+        },
+        {
             "id": 16421082,
             "local": "Atlético",
             "visitante": "Deportivo de A Coruña",
