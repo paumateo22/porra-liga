@@ -7,24 +7,24 @@
             "descripcion": "Liga 2023/24"
         }
     ],
-    "puntos_totales": 96,
-    "puntos_partidos": 93,
+    "puntos_totales": 93,
+    "puntos_partidos": 91,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": 3,
-    "aciertos_1x2": 75,
+    "puntos_ganador_perdedor": 2,
+    "aciertos_1x2": 73,
     "aciertos_exactos": 18,
     "partidos_pronosticados": 162,
     "jornadas_jugadas": 17,
-    "jornadas_ganadas": 6,
+    "jornadas_ganadas": 5,
     "jornadas_perdidas": 3,
     "punto_partida": 0,
     "por_jornada": {
         "J01": {
-            "puntos": 8,
-            "aciertos_1x2": 6,
+            "puntos": 5,
+            "aciertos_1x2": 4,
             "aciertos_exactos": 1,
             "bonus": 0,
-            "ganador": true,
+            "ganador": false,
             "perdedor": false,
             "detalle": {
                 "Alavés_vs_Getafe": {
@@ -50,30 +50,6 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
-                },
-                "Espanyol_vs_Levante UD": {
-                    "id": 16421053,
-                    "pronostico": "1-0",
-                    "real": "3-0",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
-                },
-                "Deportivo de A Coruña_vs_Elche": {
-                    "id": 16421050,
-                    "pronostico": "1-0",
-                    "real": "1-1",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
-                "Atlético_vs_Málaga CF": {
-                    "id": 16421055,
-                    "pronostico": "3-0",
-                    "real": "2-0",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
                 },
                 "Valencia_vs_Betis": {
                     "id": 16421049,
@@ -309,6 +285,14 @@
                     "id": 16416317,
                     "pronostico": "0-2",
                     "real": "3-0",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "Rayo_vs_Real Racing Club": {
+                    "id": 16416321,
+                    "pronostico": "2-2",
+                    "real": "3-2",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0

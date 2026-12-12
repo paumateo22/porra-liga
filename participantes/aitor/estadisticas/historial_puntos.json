@@ -2,21 +2,21 @@
     "participante": "aitor",
     "nombre": "Aitor",
     "insignias": [],
-    "puntos_totales": 77,
+    "puntos_totales": 78,
     "puntos_partidos": 78,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": -1,
+    "puntos_ganador_perdedor": 0,
     "aciertos_1x2": 68,
     "aciertos_exactos": 10,
     "partidos_pronosticados": 140,
     "jornadas_jugadas": 15,
-    "jornadas_ganadas": 4,
+    "jornadas_ganadas": 5,
     "jornadas_perdidas": 5,
     "punto_partida": 0,
     "por_jornada": {
         "J01": {
-            "puntos": 8,
-            "aciertos_1x2": 6,
+            "puntos": 7,
+            "aciertos_1x2": 5,
             "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": true,
@@ -45,30 +45,6 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
-                },
-                "Espanyol_vs_Levante UD": {
-                    "id": 16421053,
-                    "pronostico": "0-0",
-                    "real": "3-0",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
-                "Deportivo de A Coruña_vs_Elche": {
-                    "id": 16421050,
-                    "pronostico": "2-0",
-                    "real": "1-1",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
-                "Atlético_vs_Málaga CF": {
-                    "id": 16421055,
-                    "pronostico": "2-1",
-                    "real": "2-0",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
                 },
                 "Valencia_vs_Betis": {
                     "id": 16421049,
@@ -285,11 +261,11 @@
             }
         },
         "J04": {
-            "puntos": 3,
-            "aciertos_1x2": 3,
+            "puntos": 5,
+            "aciertos_1x2": 4,
             "aciertos_exactos": 0,
             "bonus": 0,
-            "ganador": false,
+            "ganador": true,
             "perdedor": false,
             "detalle": {
                 "Betis_vs_Real Madrid": {
@@ -307,6 +283,14 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
+                },
+                "Rayo_vs_Real Racing Club": {
+                    "id": 16416321,
+                    "pronostico": "2-1",
+                    "real": "3-2",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
                 },
                 "Villarreal_vs_Deportivo de A Coruña": {
                     "id": 16416324,
