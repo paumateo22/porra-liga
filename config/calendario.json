@@ -797,14 +797,6 @@
     ],
     "J11": [
         {
-            "id": 16421096,
-            "local": "Levante UD",
-            "visitante": "Atlético",
-            "id_escudo_local": 2849,
-            "id_escudo_visitante": 2836,
-            "fecha": "2026-10-31T14:00:00"
-        },
-        {
             "id": 16421100,
             "local": "Rayo",
             "visitante": "Celta",
