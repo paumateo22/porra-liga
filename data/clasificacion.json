@@ -1,6 +1,6 @@
 {
     "competicion": "LaLiga 2026-27",
-    "generado": "2026-12-13T14:07:12",
+    "generado": "2026-12-13T14:22:13",
     "jornadas_calculadas": [
         "J01",
         "J02",
@@ -36,11 +36,11 @@
                     "descripcion": "Mundial 2026"
                 }
             ],
-            "puntos_totales": 113,
-            "puntos_partidos": 104,
+            "puntos_totales": 114,
+            "puntos_partidos": 105,
             "bonus_rendimiento": 2,
             "puntos_ganador_perdedor": 7,
-            "aciertos_1x2": 83,
+            "aciertos_1x2": 84,
             "aciertos_exactos": 21,
             "partidos_pronosticados": 162,
             "jornadas_jugadas": 17,
@@ -169,8 +169,8 @@
                     "perdedor": false
                 },
                 "J16": {
-                    "puntos": 4,
-                    "aciertos_1x2": 3,
+                    "puntos": 5,
+                    "aciertos_1x2": 4,
                     "aciertos_exactos": 0,
                     "bonus": 0,
                     "ganador": true,
@@ -196,16 +196,16 @@
                     "descripcion": "Liga 2023/24"
                 }
             ],
-            "puntos_totales": 99,
-            "puntos_partidos": 96,
+            "puntos_totales": 101,
+            "puntos_partidos": 97,
             "bonus_rendimiento": 0,
-            "puntos_ganador_perdedor": 3,
-            "aciertos_1x2": 78,
+            "puntos_ganador_perdedor": 4,
+            "aciertos_1x2": 79,
             "aciertos_exactos": 18,
             "partidos_pronosticados": 162,
             "jornadas_jugadas": 17,
             "jornadas_ganadas": 6,
-            "jornadas_perdidas": 3,
+            "jornadas_perdidas": 2,
             "punto_partida": 0,
             "por_jornada": {
                 "J01": {
@@ -329,12 +329,12 @@
                     "perdedor": false
                 },
                 "J16": {
-                    "puntos": 1,
-                    "aciertos_1x2": 2,
+                    "puntos": 3,
+                    "aciertos_1x2": 3,
                     "aciertos_exactos": 0,
                     "bonus": 0,
                     "ganador": false,
-                    "perdedor": true
+                    "perdedor": false
                 },
                 "J23": {
                     "puntos": 2,
