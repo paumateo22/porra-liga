@@ -7,11 +7,11 @@
             "descripcion": "Mundial 2026"
         }
     ],
-    "puntos_totales": 113,
-    "puntos_partidos": 104,
+    "puntos_totales": 112,
+    "puntos_partidos": 103,
     "bonus_rendimiento": 2,
     "puntos_ganador_perdedor": 7,
-    "aciertos_1x2": 83,
+    "aciertos_1x2": 82,
     "aciertos_exactos": 21,
     "partidos_pronosticados": 162,
     "jornadas_jugadas": 17,
@@ -814,8 +814,8 @@
             }
         },
         "J10": {
-            "puntos": 8,
-            "aciertos_1x2": 6,
+            "puntos": 7,
+            "aciertos_1x2": 5,
             "aciertos_exactos": 2,
             "bonus": 0,
             "ganador": false,
@@ -884,14 +884,6 @@
                     "acierto_1x2": true,
                     "acierto_exacto": true,
                     "puntos": 2
-                },
-                "Sevilla_vs_Osasuna": {
-                    "id": 16421085,
-                    "pronostico": "2-1",
-                    "real": "2-0",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
                 }
             }
         },
@@ -1397,6 +1389,14 @@
                     "id": 16462517,
                     "pronostico": "2-1",
                     "real": "2-2",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "Deportivo de A Coruña_vs_Athletic": {
+                    "id": 16462523,
+                    "pronostico": "2-1",
+                    "real": "0-0",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0

@@ -2,11 +2,11 @@
     "participante": "aitor",
     "nombre": "Aitor",
     "insignias": [],
-    "puntos_totales": 79,
-    "puntos_partidos": 80,
+    "puntos_totales": 78,
+    "puntos_partidos": 79,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": -1,
-    "aciertos_1x2": 70,
+    "aciertos_1x2": 69,
     "aciertos_exactos": 10,
     "partidos_pronosticados": 140,
     "jornadas_jugadas": 15,
@@ -809,8 +809,8 @@
             }
         },
         "J10": {
-            "puntos": 5,
-            "aciertos_1x2": 5,
+            "puntos": 4,
+            "aciertos_1x2": 4,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
@@ -876,14 +876,6 @@
                     "id": 16421086,
                     "pronostico": "4-1",
                     "real": "2-1",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
-                },
-                "Sevilla_vs_Osasuna": {
-                    "id": 16421085,
-                    "pronostico": "2-1",
-                    "real": "2-0",
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1

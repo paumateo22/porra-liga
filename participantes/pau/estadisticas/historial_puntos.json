@@ -884,14 +884,6 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
-                },
-                "Sevilla_vs_Osasuna": {
-                    "id": 16421085,
-                    "pronostico": "0-0",
-                    "real": "2-0",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
                 }
             }
         },
@@ -1397,6 +1389,14 @@
                     "id": 16462517,
                     "pronostico": "2-1",
                     "real": "2-2",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "Deportivo de A Coruña_vs_Athletic": {
+                    "id": 16462523,
+                    "pronostico": "1-0",
+                    "real": "0-0",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
