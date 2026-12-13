@@ -2,16 +2,16 @@
     "participante": "adrián",
     "nombre": "Adrián",
     "insignias": [],
-    "puntos_totales": 88,
+    "puntos_totales": 86,
     "puntos_partidos": 86,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": 2,
+    "puntos_ganador_perdedor": 0,
     "aciertos_1x2": 75,
     "aciertos_exactos": 11,
     "partidos_pronosticados": 160,
     "jornadas_jugadas": 17,
-    "jornadas_ganadas": 6,
-    "jornadas_perdidas": 4,
+    "jornadas_ganadas": 5,
+    "jornadas_perdidas": 5,
     "punto_partida": 0,
     "por_jornada": {
         "J01": {
@@ -1317,12 +1317,12 @@
             }
         },
         "J16": {
-            "puntos": 5,
+            "puntos": 3,
             "aciertos_1x2": 3,
             "aciertos_exactos": 1,
             "bonus": 0,
-            "ganador": true,
-            "perdedor": false,
+            "ganador": false,
+            "perdedor": true,
             "detalle": {
                 "Elche_vs_Sevilla": {
                     "id": 16462526,
@@ -1375,7 +1375,7 @@
                 "Deportivo de A Coruña_vs_Athletic": {
                     "id": 16462523,
                     "pronostico": "1-3",
-                    "real": "0-0",
+                    "real": "1-0",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
