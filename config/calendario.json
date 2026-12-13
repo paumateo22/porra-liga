@@ -797,14 +797,6 @@
     ],
     "J11": [
         {
-            "id": 16421099,
-            "local": "Villarreal",
-            "visitante": "Espanyol",
-            "id_escudo_local": 2819,
-            "id_escudo_visitante": 2814,
-            "fecha": "2026-10-30T21:00:00"
-        },
-        {
             "id": 16421096,
             "local": "Levante UD",
             "visitante": "Atlético",
