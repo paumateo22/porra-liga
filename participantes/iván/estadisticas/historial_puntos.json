@@ -7,15 +7,15 @@
             "descripcion": "Mundial 2026"
         }
     ],
-    "puntos_totales": 110,
+    "puntos_totales": 109,
     "puntos_partidos": 102,
     "bonus_rendimiento": 2,
-    "puntos_ganador_perdedor": 6,
+    "puntos_ganador_perdedor": 5,
     "aciertos_1x2": 81,
     "aciertos_exactos": 21,
     "partidos_pronosticados": 162,
     "jornadas_jugadas": 17,
-    "jornadas_ganadas": 7,
+    "jornadas_ganadas": 6,
     "jornadas_perdidas": 1,
     "punto_partida": 0,
     "por_jornada": {
@@ -903,14 +903,6 @@
             "ganador": false,
             "perdedor": false,
             "detalle": {
-                "Villarreal_vs_Espanyol": {
-                    "id": 16421099,
-                    "pronostico": "3-1",
-                    "real": "0-1",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
                 "Levante UD_vs_Atlético": {
                     "id": 16421096,
                     "pronostico": "0-2",
@@ -1346,11 +1338,11 @@
             }
         },
         "J16": {
-            "puntos": 4,
+            "puntos": 3,
             "aciertos_1x2": 3,
             "aciertos_exactos": 0,
             "bonus": 0,
-            "ganador": true,
+            "ganador": false,
             "perdedor": false,
             "detalle": {
                 "Elche_vs_Sevilla": {
@@ -1405,6 +1397,14 @@
                     "id": 16462523,
                     "pronostico": "2-1",
                     "real": "1-1",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "Real Sociedad_vs_Getafe": {
+                    "id": 16462541,
+                    "pronostico": "2-0",
+                    "real": "0-0",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0

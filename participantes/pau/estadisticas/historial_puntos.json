@@ -7,16 +7,16 @@
             "descripcion": "Liga 2023/24"
         }
     ],
-    "puntos_totales": 99,
-    "puntos_partidos": 96,
+    "puntos_totales": 102,
+    "puntos_partidos": 98,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": 3,
-    "aciertos_1x2": 78,
-    "aciertos_exactos": 18,
+    "puntos_ganador_perdedor": 4,
+    "aciertos_1x2": 79,
+    "aciertos_exactos": 19,
     "partidos_pronosticados": 162,
     "jornadas_jugadas": 17,
     "jornadas_ganadas": 6,
-    "jornadas_perdidas": 3,
+    "jornadas_perdidas": 2,
     "punto_partida": 0,
     "por_jornada": {
         "J01": {
@@ -903,14 +903,6 @@
             "ganador": false,
             "perdedor": false,
             "detalle": {
-                "Villarreal_vs_Espanyol": {
-                    "id": 16421099,
-                    "pronostico": "2-0",
-                    "real": "0-1",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
                 "Levante UD_vs_Atlético": {
                     "id": 16421096,
                     "pronostico": "1-2",
@@ -1346,12 +1338,12 @@
             }
         },
         "J16": {
-            "puntos": 1,
-            "aciertos_1x2": 2,
-            "aciertos_exactos": 0,
+            "puntos": 4,
+            "aciertos_1x2": 3,
+            "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": false,
-            "perdedor": true,
+            "perdedor": false,
             "detalle": {
                 "Elche_vs_Sevilla": {
                     "id": 16462526,
@@ -1408,6 +1400,14 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
+                },
+                "Real Sociedad_vs_Getafe": {
+                    "id": 16462541,
+                    "pronostico": "0-0",
+                    "real": "0-0",
+                    "acierto_1x2": true,
+                    "acierto_exacto": true,
+                    "puntos": 2
                 }
             }
         },
