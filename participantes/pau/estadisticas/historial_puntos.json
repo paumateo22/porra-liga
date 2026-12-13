@@ -7,12 +7,12 @@
             "descripcion": "Liga 2023/24"
         }
     ],
-    "puntos_totales": 99,
-    "puntos_partidos": 96,
+    "puntos_totales": 96,
+    "puntos_partidos": 93,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 3,
-    "aciertos_1x2": 78,
-    "aciertos_exactos": 18,
+    "aciertos_1x2": 76,
+    "aciertos_exactos": 17,
     "partidos_pronosticados": 162,
     "jornadas_jugadas": 17,
     "jornadas_ganadas": 6,
@@ -110,45 +110,13 @@
             }
         },
         "J02": {
-            "puntos": 6,
-            "aciertos_1x2": 4,
-            "aciertos_exactos": 2,
+            "puntos": 3,
+            "aciertos_1x2": 2,
+            "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": false,
             "perdedor": false,
             "detalle": {
-                "Rayo_vs_Alavés": {
-                    "id": 16416292,
-                    "pronostico": "1-1",
-                    "real": "1-1",
-                    "acierto_1x2": true,
-                    "acierto_exacto": true,
-                    "puntos": 2
-                },
-                "Betis_vs_Real Sociedad": {
-                    "id": 16416293,
-                    "pronostico": "2-1",
-                    "real": "1-0",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
-                },
-                "Athletic_vs_Sevilla": {
-                    "id": 16416301,
-                    "pronostico": "1-0",
-                    "real": "1-3",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
-                "Valencia_vs_Celta": {
-                    "id": 16416298,
-                    "pronostico": "1-2",
-                    "real": "0-0",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
                 "Espanyol_vs_Real Madrid": {
                     "id": 16416306,
                     "pronostico": "1-2",
@@ -336,6 +304,22 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
+                },
+                "Alavés_vs_Osasuna": {
+                    "id": 16416318,
+                    "pronostico": "1-1",
+                    "real": "5-2",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "Málaga CF_vs_Levante UD": {
+                    "id": 16416320,
+                    "pronostico": "2-1",
+                    "real": "0-0",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
                 },
                 "Espanyol_vs_Sevilla": {
                     "id": 16416323,
