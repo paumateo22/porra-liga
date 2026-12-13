@@ -3,14 +3,14 @@
     "nombre": "Álvaro",
     "insignias": [],
     "puntos_totales": 78,
-    "puntos_partidos": 77,
+    "puntos_partidos": 76,
     "bonus_rendimiento": 2,
-    "puntos_ganador_perdedor": -1,
-    "aciertos_1x2": 58,
+    "puntos_ganador_perdedor": 0,
+    "aciertos_1x2": 57,
     "aciertos_exactos": 19,
     "partidos_pronosticados": 125,
     "jornadas_jugadas": 13,
-    "jornadas_ganadas": 2,
+    "jornadas_ganadas": 3,
     "jornadas_perdidas": 3,
     "punto_partida": 0,
     "por_jornada": {
@@ -277,11 +277,11 @@
             }
         },
         "J04": {
-            "puntos": 5,
+            "puntos": 6,
             "aciertos_1x2": 3,
             "aciertos_exactos": 2,
             "bonus": 0,
-            "ganador": false,
+            "ganador": true,
             "perdedor": false,
             "detalle": {
                 "Betis_vs_Real Madrid": {
@@ -355,33 +355,17 @@
                     "acierto_1x2": true,
                     "acierto_exacto": true,
                     "puntos": 2
-                },
-                "Elche_vs_Real Sociedad": {
-                    "id": 16416319,
-                    "pronostico": "1-0",
-                    "real": "2-3",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
                 }
             }
         },
         "J05": {
-            "puntos": 6,
-            "aciertos_1x2": 5,
+            "puntos": 5,
+            "aciertos_1x2": 4,
             "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": false,
             "perdedor": false,
             "detalle": {
-                "Sevilla_vs_Valencia": {
-                    "id": 16416330,
-                    "pronostico": "2-1",
-                    "real": "1-0",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
-                },
                 "Real Racing Club_vs_Alavés": {
                     "id": 16416328,
                     "pronostico": "1-1",

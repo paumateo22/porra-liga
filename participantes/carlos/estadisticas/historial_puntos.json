@@ -2,11 +2,11 @@
     "participante": "carlos",
     "nombre": "Carlos",
     "insignias": [],
-    "puntos_totales": 63,
-    "puntos_partidos": 66,
+    "puntos_totales": 62,
+    "puntos_partidos": 65,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": -3,
-    "aciertos_1x2": 58,
+    "aciertos_1x2": 57,
     "aciertos_exactos": 8,
     "partidos_pronosticados": 131,
     "jornadas_jugadas": 14,
@@ -355,33 +355,17 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
-                },
-                "Elche_vs_Real Sociedad": {
-                    "id": 16416319,
-                    "pronostico": "1-1",
-                    "real": "2-3",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
                 }
             }
         },
         "J05": {
-            "puntos": 7,
-            "aciertos_1x2": 6,
+            "puntos": 6,
+            "aciertos_1x2": 5,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": true,
             "perdedor": false,
             "detalle": {
-                "Sevilla_vs_Valencia": {
-                    "id": 16416330,
-                    "pronostico": "2-1",
-                    "real": "1-0",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
-                },
                 "Real Racing Club_vs_Alavés": {
                     "id": 16416328,
                     "pronostico": "3-2",
