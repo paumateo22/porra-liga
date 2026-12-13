@@ -2,11 +2,11 @@
     "participante": "adrián",
     "nombre": "Adrián",
     "insignias": [],
-    "puntos_totales": 84,
-    "puntos_partidos": 82,
+    "puntos_totales": 85,
+    "puntos_partidos": 83,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 2,
-    "aciertos_1x2": 72,
+    "aciertos_1x2": 73,
     "aciertos_exactos": 10,
     "partidos_pronosticados": 160,
     "jornadas_jugadas": 17,
@@ -1293,8 +1293,8 @@
             }
         },
         "J16": {
-            "puntos": 6,
-            "aciertos_1x2": 4,
+            "puntos": 7,
+            "aciertos_1x2": 5,
             "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": true,
@@ -1367,10 +1367,10 @@
                 "Real Madrid_vs_Osasuna": {
                     "id": 16462538,
                     "pronostico": "2-0",
-                    "real": "0-0",
-                    "acierto_1x2": false,
+                    "real": "1-0",
+                    "acierto_1x2": true,
                     "acierto_exacto": false,
-                    "puntos": 0
+                    "puntos": 1
                 }
             }
         },
