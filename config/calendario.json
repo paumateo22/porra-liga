@@ -83,38 +83,6 @@
     ],
     "J02": [
         {
-            "id": 16416292,
-            "local": "Rayo",
-            "visitante": "Alavés",
-            "id_escudo_local": 2818,
-            "id_escudo_visitante": 2885,
-            "fecha": "2026-08-20T21:00:00"
-        },
-        {
-            "id": 16416293,
-            "local": "Betis",
-            "visitante": "Real Sociedad",
-            "id_escudo_local": 2816,
-            "id_escudo_visitante": 2824,
-            "fecha": "2026-08-21T21:00:00"
-        },
-        {
-            "id": 16416301,
-            "local": "Athletic",
-            "visitante": "Sevilla",
-            "id_escudo_local": 2825,
-            "id_escudo_visitante": 2833,
-            "fecha": "2026-08-22T17:00:00"
-        },
-        {
-            "id": 16416298,
-            "local": "Valencia",
-            "visitante": "Celta",
-            "id_escudo_local": 2828,
-            "id_escudo_visitante": 2821,
-            "fecha": "2026-08-22T19:30:00"
-        },
-        {
             "id": 16416306,
             "local": "Espanyol",
             "visitante": "Real Madrid",
@@ -285,6 +253,22 @@
             "id_escudo_local": 2828,
             "id_escudo_visitante": 2817,
             "fecha": "2026-09-06T16:15:00"
+        },
+        {
+            "id": 16416318,
+            "local": "Alavés",
+            "visitante": "Osasuna",
+            "id_escudo_local": 2885,
+            "id_escudo_visitante": 2820,
+            "fecha": "2026-09-06T18:30:00"
+        },
+        {
+            "id": 16416320,
+            "local": "Málaga CF",
+            "visitante": "Levante UD",
+            "id_escudo_local": 2830,
+            "id_escudo_visitante": 2849,
+            "fecha": "2026-09-06T18:30:00"
         },
         {
             "id": 16416323,
