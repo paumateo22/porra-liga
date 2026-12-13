@@ -3317,28 +3317,6 @@
             "estado": "notstarted"
         },
         {
-            "id": 16462474,
-            "local": "Celta",
-            "visitante": "Elche",
-            "id_escudo_local": 2821,
-            "id_escudo_visitante": 2846,
-            "fecha": "2027-04-11T21:00:00",
-            "goles_local": null,
-            "goles_visitante": null,
-            "estado": "notstarted"
-        },
-        {
-            "id": 16462475,
-            "local": "Espanyol",
-            "visitante": "Málaga CF",
-            "id_escudo_local": 2814,
-            "id_escudo_visitante": 2830,
-            "fecha": "2027-04-11T21:00:00",
-            "goles_local": null,
-            "goles_visitante": null,
-            "estado": "notstarted"
-        },
-        {
             "id": 16462476,
             "local": "Osasuna",
             "visitante": "Real Madrid",
@@ -3366,17 +3344,6 @@
             "visitante": "FC Barcelona",
             "id_escudo_local": 2835,
             "id_escudo_visitante": 2817,
-            "fecha": "2027-04-11T21:00:00",
-            "goles_local": null,
-            "goles_visitante": null,
-            "estado": "notstarted"
-        },
-        {
-            "id": 16462484,
-            "local": "Sevilla",
-            "visitante": "Deportivo de A Coruña",
-            "id_escudo_local": 2833,
-            "id_escudo_visitante": 2832,
             "fecha": "2027-04-11T21:00:00",
             "goles_local": null,
             "goles_visitante": null,
@@ -3467,17 +3434,6 @@
             "visitante": "Espanyol",
             "id_escudo_local": 2817,
             "id_escudo_visitante": 2814,
-            "fecha": "2027-04-18T21:00:00",
-            "goles_local": null,
-            "goles_visitante": null,
-            "estado": "notstarted"
-        },
-        {
-            "id": 16462512,
-            "local": "Getafe",
-            "visitante": "Real Madrid",
-            "id_escudo_local": 2859,
-            "id_escudo_visitante": 2829,
             "fecha": "2027-04-18T21:00:00",
             "goles_local": null,
             "goles_visitante": null,
@@ -3669,6 +3625,17 @@
             "visitante": "Real Racing Club",
             "id_escudo_local": 2832,
             "id_escudo_visitante": 2835,
+            "fecha": "2027-05-02T21:00:00",
+            "goles_local": null,
+            "goles_visitante": null,
+            "estado": "notstarted"
+        },
+        {
+            "id": 16462566,
+            "local": "Elche",
+            "visitante": "Espanyol",
+            "id_escudo_local": 2846,
+            "id_escudo_visitante": 2814,
             "fecha": "2027-05-02T21:00:00",
             "goles_local": null,
             "goles_visitante": null,
