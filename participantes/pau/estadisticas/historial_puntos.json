@@ -7,11 +7,11 @@
             "descripcion": "Liga 2023/24"
         }
     ],
-    "puntos_totales": 97,
-    "puntos_partidos": 94,
+    "puntos_totales": 99,
+    "puntos_partidos": 96,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 3,
-    "aciertos_1x2": 76,
+    "aciertos_1x2": 78,
     "aciertos_exactos": 18,
     "partidos_pronosticados": 162,
     "jornadas_jugadas": 17,
@@ -814,8 +814,8 @@
             }
         },
         "J10": {
-            "puntos": 1,
-            "aciertos_1x2": 1,
+            "puntos": 3,
+            "aciertos_1x2": 3,
             "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": false,
@@ -852,6 +852,38 @@
                     "acierto_1x2": true,
                     "acierto_exacto": true,
                     "puntos": 2
+                },
+                "Atlético_vs_Deportivo de A Coruña": {
+                    "id": 16421082,
+                    "pronostico": "2-1",
+                    "real": "1-0",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
+                },
+                "Athletic_vs_Getafe": {
+                    "id": 16421081,
+                    "pronostico": "2-0",
+                    "real": "4-0",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
+                },
+                "Celta_vs_Betis": {
+                    "id": 16421079,
+                    "pronostico": "1-2",
+                    "real": "0-0",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "Real Sociedad_vs_Levante UD": {
+                    "id": 16421086,
+                    "pronostico": "2-2",
+                    "real": "2-1",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
                 },
                 "FC Barcelona_vs_Real Madrid": {
                     "id": 16421080,

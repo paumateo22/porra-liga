@@ -7,15 +7,15 @@
             "descripcion": "Mundial 2026"
         }
     ],
-    "puntos_totales": 110,
-    "puntos_partidos": 100,
+    "puntos_totales": 113,
+    "puntos_partidos": 104,
     "bonus_rendimiento": 2,
-    "puntos_ganador_perdedor": 8,
-    "aciertos_1x2": 80,
-    "aciertos_exactos": 20,
+    "puntos_ganador_perdedor": 7,
+    "aciertos_1x2": 83,
+    "aciertos_exactos": 21,
     "partidos_pronosticados": 162,
     "jornadas_jugadas": 17,
-    "jornadas_ganadas": 8,
+    "jornadas_ganadas": 7,
     "jornadas_perdidas": 0,
     "punto_partida": 0,
     "por_jornada": {
@@ -814,11 +814,11 @@
             }
         },
         "J10": {
-            "puntos": 5,
-            "aciertos_1x2": 3,
-            "aciertos_exactos": 1,
+            "puntos": 8,
+            "aciertos_1x2": 6,
+            "aciertos_exactos": 2,
             "bonus": 0,
-            "ganador": true,
+            "ganador": false,
             "perdedor": false,
             "detalle": {
                 "Alavés_vs_Málaga CF": {
@@ -849,6 +849,38 @@
                     "id": 16421089,
                     "pronostico": "1-2",
                     "real": "1-2",
+                    "acierto_1x2": true,
+                    "acierto_exacto": true,
+                    "puntos": 2
+                },
+                "Atlético_vs_Deportivo de A Coruña": {
+                    "id": 16421082,
+                    "pronostico": "3-1",
+                    "real": "1-0",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
+                },
+                "Athletic_vs_Getafe": {
+                    "id": 16421081,
+                    "pronostico": "3-0",
+                    "real": "4-0",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
+                },
+                "Celta_vs_Betis": {
+                    "id": 16421079,
+                    "pronostico": "1-2",
+                    "real": "0-0",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "Real Sociedad_vs_Levante UD": {
+                    "id": 16421086,
+                    "pronostico": "2-1",
+                    "real": "2-1",
                     "acierto_1x2": true,
                     "acierto_exacto": true,
                     "puntos": 2
