@@ -2,16 +2,16 @@
     "participante": "adrián",
     "nombre": "Adrián",
     "insignias": [],
-    "puntos_totales": 85,
-    "puntos_partidos": 85,
+    "puntos_totales": 89,
+    "puntos_partidos": 87,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": 0,
-    "aciertos_1x2": 75,
-    "aciertos_exactos": 10,
+    "puntos_ganador_perdedor": 2,
+    "aciertos_1x2": 76,
+    "aciertos_exactos": 11,
     "partidos_pronosticados": 160,
     "jornadas_jugadas": 17,
-    "jornadas_ganadas": 5,
-    "jornadas_perdidas": 5,
+    "jornadas_ganadas": 6,
+    "jornadas_perdidas": 4,
     "punto_partida": 0,
     "por_jornada": {
         "J01": {
@@ -1325,12 +1325,12 @@
             }
         },
         "J16": {
-            "puntos": 1,
-            "aciertos_1x2": 2,
-            "aciertos_exactos": 0,
+            "puntos": 5,
+            "aciertos_1x2": 3,
+            "aciertos_exactos": 1,
             "bonus": 0,
-            "ganador": false,
-            "perdedor": true,
+            "ganador": true,
+            "perdedor": false,
             "detalle": {
                 "Elche_vs_Sevilla": {
                     "id": 16462526,
@@ -1375,10 +1375,10 @@
                 "Atlético_vs_Valencia": {
                     "id": 16462517,
                     "pronostico": "2-2",
-                    "real": "2-1",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
+                    "real": "2-2",
+                    "acierto_1x2": true,
+                    "acierto_exacto": true,
+                    "puntos": 2
                 }
             }
         },

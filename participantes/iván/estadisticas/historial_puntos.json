@@ -7,12 +7,12 @@
             "descripcion": "Mundial 2026"
         }
     ],
-    "puntos_totales": 115,
-    "puntos_partidos": 106,
+    "puntos_totales": 113,
+    "puntos_partidos": 104,
     "bonus_rendimiento": 2,
     "puntos_ganador_perdedor": 7,
-    "aciertos_1x2": 84,
-    "aciertos_exactos": 22,
+    "aciertos_1x2": 83,
+    "aciertos_exactos": 21,
     "partidos_pronosticados": 162,
     "jornadas_jugadas": 17,
     "jornadas_ganadas": 7,
@@ -1346,9 +1346,9 @@
             }
         },
         "J16": {
-            "puntos": 6,
-            "aciertos_1x2": 4,
-            "aciertos_exactos": 1,
+            "puntos": 4,
+            "aciertos_1x2": 3,
+            "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": true,
             "perdedor": false,
@@ -1396,10 +1396,10 @@
                 "Atlético_vs_Valencia": {
                     "id": 16462517,
                     "pronostico": "2-1",
-                    "real": "2-1",
-                    "acierto_1x2": true,
-                    "acierto_exacto": true,
-                    "puntos": 2
+                    "real": "2-2",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
                 }
             }
         },
