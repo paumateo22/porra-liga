@@ -2,11 +2,11 @@
     "participante": "aitor",
     "nombre": "Aitor",
     "insignias": [],
-    "puntos_totales": 79,
-    "puntos_partidos": 79,
+    "puntos_totales": 78,
+    "puntos_partidos": 78,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 0,
-    "aciertos_1x2": 69,
+    "aciertos_1x2": 68,
     "aciertos_exactos": 10,
     "partidos_pronosticados": 140,
     "jornadas_jugadas": 15,
@@ -891,21 +891,13 @@
             }
         },
         "J11": {
-            "puntos": 9,
-            "aciertos_1x2": 7,
+            "puntos": 8,
+            "aciertos_1x2": 6,
             "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": true,
             "perdedor": false,
             "detalle": {
-                "Levante UD_vs_Atlético": {
-                    "id": 16421096,
-                    "pronostico": "1-2",
-                    "real": "0-2",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
-                },
                 "Rayo_vs_Celta": {
                     "id": 16421100,
                     "pronostico": "1-1",
