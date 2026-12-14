@@ -943,14 +943,6 @@
                     "acierto_exacto": false,
                     "puntos": 1
                 },
-                "Rayo_vs_Celta": {
-                    "id": 16421100,
-                    "pronostico": "1-1",
-                    "real": "3-0",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
                 "Betis_vs_Málaga CF": {
                     "id": 16421087,
                     "pronostico": "2-0",
@@ -1448,6 +1440,14 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
+                },
+                "Espanyol_vs_Celta": {
+                    "id": 16462529,
+                    "pronostico": "1-0",
+                    "real": "0-0",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
                 }
             }
         },

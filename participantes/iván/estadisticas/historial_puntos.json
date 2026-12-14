@@ -7,11 +7,11 @@
             "descripcion": "Mundial 2026"
         }
     ],
-    "puntos_totales": 115,
-    "puntos_partidos": 107,
+    "puntos_totales": 116,
+    "puntos_partidos": 108,
     "bonus_rendimiento": 2,
     "puntos_ganador_perdedor": 6,
-    "aciertos_1x2": 85,
+    "aciertos_1x2": 86,
     "aciertos_exactos": 22,
     "partidos_pronosticados": 162,
     "jornadas_jugadas": 17,
@@ -943,14 +943,6 @@
                     "acierto_exacto": true,
                     "puntos": 2
                 },
-                "Rayo_vs_Celta": {
-                    "id": 16421100,
-                    "pronostico": "0-1",
-                    "real": "3-0",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
                 "Betis_vs_Málaga CF": {
                     "id": 16421087,
                     "pronostico": "2-0",
@@ -1370,8 +1362,8 @@
             }
         },
         "J16": {
-            "puntos": 7,
-            "aciertos_1x2": 5,
+            "puntos": 8,
+            "aciertos_1x2": 6,
             "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": true,
@@ -1445,6 +1437,14 @@
                     "id": 16462538,
                     "pronostico": "3-1",
                     "real": "5-0",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
+                },
+                "Espanyol_vs_Celta": {
+                    "id": 16462529,
+                    "pronostico": "1-1",
+                    "real": "0-0",
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1

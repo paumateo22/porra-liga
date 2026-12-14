@@ -36,14 +36,6 @@
             "fecha": "2026-10-31T14:00:00"
         },
         {
-            "id": 16421100,
-            "local": "Rayo",
-            "visitante": "Celta",
-            "id_escudo_local": 2818,
-            "id_escudo_visitante": 2821,
-            "fecha": "2026-10-31T16:15:00"
-        },
-        {
             "id": 16421087,
             "local": "Betis",
             "visitante": "Málaga CF",
@@ -111,11 +103,6 @@
             "goles_visitante": 2,
             "estado": "finished"
         },
-        "16421100": {
-            "goles_local": 3,
-            "goles_visitante": 0,
-            "estado": "finished"
-        },
         "16421087": {
             "goles_local": 2,
             "goles_visitante": 1,
@@ -177,12 +164,6 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
-                },
-                "16421100": {
-                    "pronostico": "1-1",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
                 },
                 "16421087": {
                     "pronostico": "2-0",
@@ -252,12 +233,6 @@
                     "acierto_1x2": true,
                     "acierto_exacto": true,
                     "puntos": 2
-                },
-                "16421100": {
-                    "pronostico": "1-1",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
                 },
                 "16421087": {
                     "pronostico": "2-1",
@@ -333,12 +308,6 @@
                     "acierto_exacto": false,
                     "puntos": 1
                 },
-                "16421100": {
-                    "pronostico": "1-1",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
                 "16421087": {
                     "pronostico": "2-0",
                     "acierto_1x2": true,
@@ -407,12 +376,6 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
-                },
-                "16421100": {
-                    "pronostico": "2-2",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
                 },
                 "16421087": {
                     "pronostico": "3-0",
@@ -488,12 +451,6 @@
                     "acierto_exacto": true,
                     "puntos": 2
                 },
-                "16421100": {
-                    "pronostico": "0-1",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
                 "16421087": {
                     "pronostico": "2-0",
                     "acierto_1x2": true,
@@ -558,12 +515,6 @@
                     "puntos": 0
                 },
                 "16421096": {
-                    "pronostico": "1-1",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
-                "16421100": {
                     "pronostico": "1-1",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
