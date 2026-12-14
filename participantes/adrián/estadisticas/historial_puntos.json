@@ -2,11 +2,11 @@
     "participante": "adrián",
     "nombre": "Adrián",
     "insignias": [],
-    "puntos_totales": 88,
-    "puntos_partidos": 86,
+    "puntos_totales": 89,
+    "puntos_partidos": 87,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 2,
-    "aciertos_1x2": 75,
+    "aciertos_1x2": 76,
     "aciertos_exactos": 11,
     "partidos_pronosticados": 160,
     "jornadas_jugadas": 17,
@@ -105,8 +105,8 @@
             }
         },
         "J02": {
-            "puntos": 5,
-            "aciertos_1x2": 4,
+            "puntos": 6,
+            "aciertos_1x2": 5,
             "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": false,
@@ -135,6 +135,14 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
+                },
+                "Valencia_vs_Celta": {
+                    "id": 16416298,
+                    "pronostico": "2-2",
+                    "real": "0-0",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
                 },
                 "Espanyol_vs_Real Madrid": {
                     "id": 16416306,
