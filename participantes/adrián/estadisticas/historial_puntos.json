@@ -2,12 +2,12 @@
     "participante": "adrián",
     "nombre": "Adrián",
     "insignias": [],
-    "puntos_totales": 91,
-    "puntos_partidos": 89,
+    "puntos_totales": 93,
+    "puntos_partidos": 91,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 2,
-    "aciertos_1x2": 78,
-    "aciertos_exactos": 11,
+    "aciertos_1x2": 79,
+    "aciertos_exactos": 12,
     "partidos_pronosticados": 160,
     "jornadas_jugadas": 17,
     "jornadas_ganadas": 6,
@@ -1333,9 +1333,9 @@
             }
         },
         "J16": {
-            "puntos": 7,
-            "aciertos_1x2": 5,
-            "aciertos_exactos": 1,
+            "puntos": 9,
+            "aciertos_1x2": 6,
+            "aciertos_exactos": 2,
             "bonus": 0,
             "ganador": true,
             "perdedor": false,
@@ -1415,10 +1415,10 @@
                 "Espanyol_vs_Celta": {
                     "id": 16462529,
                     "pronostico": "1-1",
-                    "real": "1-0",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
+                    "real": "1-1",
+                    "acierto_1x2": true,
+                    "acierto_exacto": true,
+                    "puntos": 2
                 }
             }
         },

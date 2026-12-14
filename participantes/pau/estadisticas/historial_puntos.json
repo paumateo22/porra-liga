@@ -7,12 +7,12 @@
             "descripcion": "Liga 2023/24"
         }
     ],
-    "puntos_totales": 102,
-    "puntos_partidos": 99,
+    "puntos_totales": 100,
+    "puntos_partidos": 97,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 3,
-    "aciertos_1x2": 80,
-    "aciertos_exactos": 19,
+    "aciertos_1x2": 79,
+    "aciertos_exactos": 18,
     "partidos_pronosticados": 162,
     "jornadas_jugadas": 17,
     "jornadas_ganadas": 6,
@@ -1354,9 +1354,9 @@
             }
         },
         "J16": {
-            "puntos": 4,
-            "aciertos_1x2": 4,
-            "aciertos_exactos": 1,
+            "puntos": 2,
+            "aciertos_1x2": 3,
+            "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
             "perdedor": true,
@@ -1436,10 +1436,10 @@
                 "Espanyol_vs_Celta": {
                     "id": 16462529,
                     "pronostico": "1-0",
-                    "real": "1-0",
-                    "acierto_1x2": true,
-                    "acierto_exacto": true,
-                    "puntos": 2
+                    "real": "1-1",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
                 }
             }
         },
