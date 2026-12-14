@@ -2,11 +2,11 @@
     "participante": "adrián",
     "nombre": "Adrián",
     "insignias": [],
-    "puntos_totales": 92,
-    "puntos_partidos": 90,
+    "puntos_totales": 91,
+    "puntos_partidos": 89,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 2,
-    "aciertos_1x2": 79,
+    "aciertos_1x2": 78,
     "aciertos_exactos": 11,
     "partidos_pronosticados": 160,
     "jornadas_jugadas": 17,
@@ -389,14 +389,6 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
-                },
-                "Real Racing Club_vs_Alavés": {
-                    "id": 16416328,
-                    "pronostico": "0-1",
-                    "real": "2-1",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
                 },
                 "Osasuna_vs_Espanyol": {
                     "id": 16416327,
@@ -1341,8 +1333,8 @@
             }
         },
         "J16": {
-            "puntos": 8,
-            "aciertos_1x2": 6,
+            "puntos": 7,
+            "aciertos_1x2": 5,
             "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": true,
@@ -1423,10 +1415,10 @@
                 "Espanyol_vs_Celta": {
                     "id": 16462529,
                     "pronostico": "1-1",
-                    "real": "0-0",
-                    "acierto_1x2": true,
+                    "real": "1-0",
+                    "acierto_1x2": false,
                     "acierto_exacto": false,
-                    "puntos": 1
+                    "puntos": 0
                 }
             }
         },

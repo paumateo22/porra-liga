@@ -1,6 +1,6 @@
 {
     "competicion": "LaLiga 2026-27",
-    "generado": "2026-12-14T21:07:11",
+    "generado": "2026-12-14T21:19:13",
     "jornadas_calculadas": [
         "J01",
         "J02",
@@ -36,11 +36,11 @@
                     "descripcion": "Mundial 2026"
                 }
             ],
-            "puntos_totales": 116,
-            "puntos_partidos": 108,
+            "puntos_totales": 115,
+            "puntos_partidos": 107,
             "bonus_rendimiento": 2,
             "puntos_ganador_perdedor": 6,
-            "aciertos_1x2": 86,
+            "aciertos_1x2": 85,
             "aciertos_exactos": 22,
             "partidos_pronosticados": 162,
             "jornadas_jugadas": 17,
@@ -169,8 +169,8 @@
                     "perdedor": false
                 },
                 "J16": {
-                    "puntos": 8,
-                    "aciertos_1x2": 6,
+                    "puntos": 7,
+                    "aciertos_1x2": 5,
                     "aciertos_exactos": 1,
                     "bonus": 0,
                     "ganador": true,
@@ -196,12 +196,12 @@
                     "descripcion": "Liga 2023/24"
                 }
             ],
-            "puntos_totales": 100,
-            "puntos_partidos": 97,
+            "puntos_totales": 102,
+            "puntos_partidos": 99,
             "bonus_rendimiento": 0,
             "puntos_ganador_perdedor": 3,
-            "aciertos_1x2": 79,
-            "aciertos_exactos": 18,
+            "aciertos_1x2": 80,
+            "aciertos_exactos": 19,
             "partidos_pronosticados": 162,
             "jornadas_jugadas": 17,
             "jornadas_ganadas": 6,
@@ -329,9 +329,9 @@
                     "perdedor": false
                 },
                 "J16": {
-                    "puntos": 2,
-                    "aciertos_1x2": 3,
-                    "aciertos_exactos": 0,
+                    "puntos": 4,
+                    "aciertos_1x2": 4,
+                    "aciertos_exactos": 1,
                     "bonus": 0,
                     "ganador": false,
                     "perdedor": true
@@ -351,11 +351,11 @@
             "slug": "adrián",
             "nombre": "Adrián",
             "insignias": [],
-            "puntos_totales": 92,
-            "puntos_partidos": 90,
+            "puntos_totales": 91,
+            "puntos_partidos": 89,
             "bonus_rendimiento": 0,
             "puntos_ganador_perdedor": 2,
-            "aciertos_1x2": 79,
+            "aciertos_1x2": 78,
             "aciertos_exactos": 11,
             "partidos_pronosticados": 160,
             "jornadas_jugadas": 17,
@@ -484,8 +484,8 @@
                     "perdedor": true
                 },
                 "J16": {
-                    "puntos": 8,
-                    "aciertos_1x2": 6,
+                    "puntos": 7,
+                    "aciertos_1x2": 5,
                     "aciertos_exactos": 1,
                     "bonus": 0,
                     "ganador": true,
@@ -768,15 +768,15 @@
             "slug": "carlos",
             "nombre": "Carlos",
             "insignias": [],
-            "puntos_totales": 69,
-            "puntos_partidos": 70,
+            "puntos_totales": 67,
+            "puntos_partidos": 69,
             "bonus_rendimiento": 0,
-            "puntos_ganador_perdedor": -1,
-            "aciertos_1x2": 61,
+            "puntos_ganador_perdedor": -2,
+            "aciertos_1x2": 60,
             "aciertos_exactos": 9,
             "partidos_pronosticados": 131,
             "jornadas_jugadas": 14,
-            "jornadas_ganadas": 3,
+            "jornadas_ganadas": 2,
             "jornadas_perdidas": 4,
             "punto_partida": 0,
             "por_jornada": {
@@ -813,11 +813,11 @@
                     "perdedor": true
                 },
                 "J05": {
-                    "puntos": 7,
-                    "aciertos_1x2": 6,
+                    "puntos": 5,
+                    "aciertos_1x2": 5,
                     "aciertos_exactos": 0,
                     "bonus": 0,
-                    "ganador": true,
+                    "ganador": false,
                     "perdedor": false
                 },
                 "J06": {
