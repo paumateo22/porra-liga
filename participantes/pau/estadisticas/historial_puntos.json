@@ -7,11 +7,11 @@
             "descripcion": "Liga 2023/24"
         }
     ],
-    "puntos_totales": 98,
-    "puntos_partidos": 95,
+    "puntos_totales": 100,
+    "puntos_partidos": 97,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 3,
-    "aciertos_1x2": 77,
+    "aciertos_1x2": 79,
     "aciertos_exactos": 18,
     "partidos_pronosticados": 162,
     "jornadas_jugadas": 17,
@@ -290,8 +290,8 @@
             }
         },
         "J04": {
-            "puntos": 5,
-            "aciertos_1x2": 3,
+            "puntos": 6,
+            "aciertos_1x2": 4,
             "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": true,
@@ -368,17 +368,33 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
+                },
+                "Elche_vs_Real Sociedad": {
+                    "id": 16416319,
+                    "pronostico": "1-2",
+                    "real": "2-3",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
                 }
             }
         },
         "J05": {
-            "puntos": 3,
-            "aciertos_1x2": 3,
+            "puntos": 4,
+            "aciertos_1x2": 4,
             "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": false,
             "perdedor": true,
             "detalle": {
+                "Sevilla_vs_Valencia": {
+                    "id": 16416330,
+                    "pronostico": "2-0",
+                    "real": "1-0",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
+                },
                 "Real Racing Club_vs_Alavés": {
                     "id": 16416328,
                     "pronostico": "2-2",
