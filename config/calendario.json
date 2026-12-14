@@ -107,6 +107,14 @@
             "fecha": "2026-08-22T17:00:00"
         },
         {
+            "id": 16416298,
+            "local": "Valencia",
+            "visitante": "Celta",
+            "id_escudo_local": 2828,
+            "id_escudo_visitante": 2821,
+            "fecha": "2026-08-22T19:30:00"
+        },
+        {
             "id": 16416306,
             "local": "Espanyol",
             "visitante": "Real Madrid",
