@@ -165,6 +165,14 @@
                     "acierto_exacto": false,
                     "puntos": 0
                 },
+                "Getafe_vs_Real Racing Club": {
+                    "id": 16416300,
+                    "pronostico": "1-1",
+                    "real": "1-0",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
                 "Elche_vs_FC Barcelona": {
                     "id": 16416311,
                     "pronostico": "1-3",
