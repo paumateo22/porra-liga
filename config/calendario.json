@@ -131,14 +131,6 @@
             "fecha": "2026-08-23T17:00:00"
         },
         {
-            "id": 16416300,
-            "local": "Getafe",
-            "visitante": "Real Racing Club",
-            "id_escudo_local": 2859,
-            "id_escudo_visitante": 2835,
-            "fecha": "2026-08-23T19:30:00"
-        },
-        {
             "id": 16416311,
             "local": "Elche",
             "visitante": "FC Barcelona",
@@ -335,6 +327,14 @@
             "id_escudo_local": 2833,
             "id_escudo_visitante": 2828,
             "fecha": "2026-09-11T21:00:00"
+        },
+        {
+            "id": 16416328,
+            "local": "Real Racing Club",
+            "visitante": "Alavés",
+            "id_escudo_local": 2835,
+            "id_escudo_visitante": 2885,
+            "fecha": "2026-09-12T14:00:00"
         },
         {
             "id": 16416327,
@@ -827,6 +827,14 @@
             "id_escudo_local": 2849,
             "id_escudo_visitante": 2836,
             "fecha": "2026-10-31T14:00:00"
+        },
+        {
+            "id": 16421100,
+            "local": "Rayo",
+            "visitante": "Celta",
+            "id_escudo_local": 2818,
+            "id_escudo_visitante": 2821,
+            "fecha": "2026-10-31T16:15:00"
         },
         {
             "id": 16421087,
