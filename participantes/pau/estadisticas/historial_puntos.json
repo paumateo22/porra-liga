@@ -165,14 +165,6 @@
                     "acierto_exacto": false,
                     "puntos": 0
                 },
-                "Getafe_vs_Real Racing Club": {
-                    "id": 16416300,
-                    "pronostico": "1-1",
-                    "real": "1-0",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
                 "Elche_vs_FC Barcelona": {
                     "id": 16416311,
                     "pronostico": "1-3",
@@ -394,6 +386,14 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
+                },
+                "Real Racing Club_vs_Alavés": {
+                    "id": 16416328,
+                    "pronostico": "2-2",
+                    "real": "2-1",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
                 },
                 "Osasuna_vs_Espanyol": {
                     "id": 16416327,
@@ -934,6 +934,14 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
+                },
+                "Rayo_vs_Celta": {
+                    "id": 16421100,
+                    "pronostico": "1-1",
+                    "real": "3-0",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
                 },
                 "Betis_vs_Málaga CF": {
                     "id": 16421087,
