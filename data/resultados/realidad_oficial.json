@@ -2028,6 +2028,17 @@
     ],
     "J19": [
         {
+            "id": 16462618,
+            "local": "Elche",
+            "visitante": "Getafe",
+            "id_escudo_local": 2846,
+            "id_escudo_visitante": 2859,
+            "fecha": "2027-01-08T21:00:00",
+            "goles_local": null,
+            "goles_visitante": null,
+            "estado": "notstarted"
+        },
+        {
             "id": 16462612,
             "local": "Atlético",
             "visitante": "Real Racing Club",
@@ -2100,17 +2111,6 @@
             "id_escudo_local": 2825,
             "id_escudo_visitante": 2819,
             "fecha": "2027-01-10T18:30:00",
-            "goles_local": null,
-            "goles_visitante": null,
-            "estado": "notstarted"
-        },
-        {
-            "id": 16462618,
-            "local": "Elche",
-            "visitante": "Getafe",
-            "id_escudo_local": 2846,
-            "id_escudo_visitante": 2859,
-            "fecha": "2027-01-10T20:00:00",
             "goles_local": null,
             "goles_visitante": null,
             "estado": "notstarted"
