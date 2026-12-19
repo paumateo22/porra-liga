@@ -1,0 +1,215 @@
+{
+    "clave": "J17",
+    "jornada": 17,
+    "cerrada": false,
+    "resultado_jornada": null,
+    "partidos": [
+        {
+            "id": 16462570,
+            "local": "Sevilla",
+            "visitante": "Real Racing Club",
+            "id_escudo_local": 2833,
+            "id_escudo_visitante": 2835,
+            "fecha": "2026-12-19T14:00:00"
+        },
+        {
+            "id": 16462573,
+            "local": "Valencia",
+            "visitante": "Espanyol",
+            "id_escudo_local": 2828,
+            "id_escudo_visitante": 2814,
+            "fecha": "2026-12-19T16:15:00"
+        },
+        {
+            "id": 16462565,
+            "local": "Osasuna",
+            "visitante": "Villarreal",
+            "id_escudo_local": 2820,
+            "id_escudo_visitante": 2819,
+            "fecha": "2026-12-19T18:30:00"
+        },
+        {
+            "id": 16462559,
+            "local": "FC Barcelona",
+            "visitante": "Real Sociedad",
+            "id_escudo_local": 2817,
+            "id_escudo_visitante": 2824,
+            "fecha": "2026-12-19T21:00:00"
+        },
+        {
+            "id": 16462568,
+            "local": "Rayo",
+            "visitante": "Málaga CF",
+            "id_escudo_local": 2818,
+            "id_escudo_visitante": 2830,
+            "fecha": "2026-12-20T14:00:00"
+        },
+        {
+            "id": 16462553,
+            "local": "Celta",
+            "visitante": "Atlético",
+            "id_escudo_local": 2821,
+            "id_escudo_visitante": 2836,
+            "fecha": "2026-12-20T16:15:00"
+        },
+        {
+            "id": 16462547,
+            "local": "Alavés",
+            "visitante": "Elche",
+            "id_escudo_local": 2885,
+            "id_escudo_visitante": 2846,
+            "fecha": "2026-12-20T18:30:00"
+        },
+        {
+            "id": 16462562,
+            "local": "Getafe",
+            "visitante": "Levante UD",
+            "id_escudo_local": 2859,
+            "id_escudo_visitante": 2849,
+            "fecha": "2026-12-20T18:30:00"
+        },
+        {
+            "id": 16462556,
+            "local": "Deportivo de A Coruña",
+            "visitante": "Real Madrid",
+            "id_escudo_local": 2832,
+            "id_escudo_visitante": 2829,
+            "fecha": "2026-12-20T21:00:00"
+        },
+        {
+            "id": 16462550,
+            "local": "Athletic",
+            "visitante": "Betis",
+            "id_escudo_local": 2825,
+            "id_escudo_visitante": 2816,
+            "fecha": "2026-12-21T21:00:00"
+        }
+    ],
+    "resultados": {
+        "16462570": {
+            "goles_local": 0,
+            "goles_visitante": 0,
+            "estado": "inprogress"
+        },
+        "16462573": {
+            "goles_local": null,
+            "goles_visitante": null,
+            "estado": "notstarted"
+        },
+        "16462565": {
+            "goles_local": null,
+            "goles_visitante": null,
+            "estado": "notstarted"
+        },
+        "16462559": {
+            "goles_local": null,
+            "goles_visitante": null,
+            "estado": "notstarted"
+        },
+        "16462568": {
+            "goles_local": null,
+            "goles_visitante": null,
+            "estado": "notstarted"
+        },
+        "16462553": {
+            "goles_local": null,
+            "goles_visitante": null,
+            "estado": "notstarted"
+        },
+        "16462547": {
+            "goles_local": null,
+            "goles_visitante": null,
+            "estado": "notstarted"
+        },
+        "16462562": {
+            "goles_local": null,
+            "goles_visitante": null,
+            "estado": "notstarted"
+        },
+        "16462556": {
+            "goles_local": null,
+            "goles_visitante": null,
+            "estado": "notstarted"
+        },
+        "16462550": {
+            "goles_local": null,
+            "goles_visitante": null,
+            "estado": "notstarted"
+        }
+    },
+    "jugadores": [
+        {
+            "slug": "adrián",
+            "nombre": "Adrián",
+            "insignias": [],
+            "aciertos_1x2": 0,
+            "aciertos_exactos": 0,
+            "bonus": 0,
+            "elegible": true,
+            "ganador": false,
+            "perdedor": false,
+            "puntos": 0,
+            "pronosticados": 10,
+            "predicciones": {
+                "16462570": {
+                    "pronostico": "3-1",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                }
+            }
+        },
+        {
+            "slug": "iván",
+            "nombre": "Iván",
+            "insignias": [
+                {
+                    "emoji": "⭐",
+                    "descripcion": "Mundial 2026"
+                }
+            ],
+            "aciertos_1x2": 0,
+            "aciertos_exactos": 0,
+            "bonus": 0,
+            "elegible": true,
+            "ganador": false,
+            "perdedor": false,
+            "puntos": 0,
+            "pronosticados": 10,
+            "predicciones": {
+                "16462570": {
+                    "pronostico": "2-1",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                }
+            }
+        },
+        {
+            "slug": "pau",
+            "nombre": "Pau",
+            "insignias": [
+                {
+                    "emoji": "🏆",
+                    "descripcion": "Liga 2023/24"
+                }
+            ],
+            "aciertos_1x2": 0,
+            "aciertos_exactos": 0,
+            "bonus": 0,
+            "elegible": true,
+            "ganador": false,
+            "perdedor": false,
+            "puntos": 0,
+            "pronosticados": 10,
+            "predicciones": {
+                "16462570": {
+                    "pronostico": "2-1",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                }
+            }
+        }
+    ]
+}

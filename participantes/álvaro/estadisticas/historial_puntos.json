@@ -2,12 +2,12 @@
     "participante": "álvaro",
     "nombre": "Álvaro",
     "insignias": [],
-    "puntos_totales": 78,
-    "puntos_partidos": 77,
+    "puntos_totales": 76,
+    "puntos_partidos": 75,
     "bonus_rendimiento": 2,
     "puntos_ganador_perdedor": -1,
-    "aciertos_1x2": 58,
-    "aciertos_exactos": 19,
+    "aciertos_1x2": 57,
+    "aciertos_exactos": 18,
     "partidos_pronosticados": 125,
     "jornadas_jugadas": 13,
     "jornadas_ganadas": 2,
@@ -817,9 +817,9 @@
             }
         },
         "J11": {
-            "puntos": 3,
-            "aciertos_1x2": 3,
-            "aciertos_exactos": 1,
+            "puntos": 1,
+            "aciertos_1x2": 2,
+            "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
             "perdedor": true,
@@ -847,14 +847,6 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
-                },
-                "Betis_vs_Málaga CF": {
-                    "id": 16421087,
-                    "pronostico": "2-1",
-                    "real": "2-1",
-                    "acierto_1x2": true,
-                    "acierto_exacto": true,
-                    "puntos": 2
                 },
                 "FC Barcelona_vs_Alavés": {
                     "id": 16421091,

@@ -2,14 +2,14 @@
     "participante": "adrián",
     "nombre": "Adrián",
     "insignias": [],
-    "puntos_totales": 93,
-    "puntos_partidos": 91,
+    "puntos_totales": 91,
+    "puntos_partidos": 89,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 2,
-    "aciertos_1x2": 79,
-    "aciertos_exactos": 12,
-    "partidos_pronosticados": 160,
-    "jornadas_jugadas": 17,
+    "aciertos_1x2": 78,
+    "aciertos_exactos": 11,
+    "partidos_pronosticados": 170,
+    "jornadas_jugadas": 18,
     "jornadas_ganadas": 6,
     "jornadas_perdidas": 4,
     "punto_partida": 0,
@@ -899,9 +899,9 @@
             }
         },
         "J11": {
-            "puntos": 7,
-            "aciertos_1x2": 5,
-            "aciertos_exactos": 2,
+            "puntos": 5,
+            "aciertos_1x2": 4,
+            "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": false,
             "perdedor": false,
@@ -929,14 +929,6 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
-                },
-                "Betis_vs_Málaga CF": {
-                    "id": 16421087,
-                    "pronostico": "2-1",
-                    "real": "2-1",
-                    "acierto_1x2": true,
-                    "acierto_exacto": true,
-                    "puntos": 2
                 },
                 "FC Barcelona_vs_Alavés": {
                     "id": 16421091,
@@ -1435,6 +1427,24 @@
                     "acierto_1x2": true,
                     "acierto_exacto": true,
                     "puntos": 2
+                }
+            }
+        },
+        "J17": {
+            "puntos": 0,
+            "aciertos_1x2": 0,
+            "aciertos_exactos": 0,
+            "bonus": 0,
+            "ganador": false,
+            "perdedor": false,
+            "detalle": {
+                "Sevilla_vs_Real Racing Club": {
+                    "id": 16462570,
+                    "pronostico": "3-1",
+                    "real": "0-0",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
                 }
             }
         },
