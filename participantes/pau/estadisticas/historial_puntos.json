@@ -7,15 +7,15 @@
             "descripcion": "Liga 2023/24"
         }
     ],
-    "puntos_totales": 99,
-    "puntos_partidos": 96,
+    "puntos_totales": 101,
+    "puntos_partidos": 97,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": 3,
-    "aciertos_1x2": 78,
+    "puntos_ganador_perdedor": 4,
+    "aciertos_1x2": 79,
     "aciertos_exactos": 18,
     "partidos_pronosticados": 172,
     "jornadas_jugadas": 18,
-    "jornadas_ganadas": 6,
+    "jornadas_ganadas": 7,
     "jornadas_perdidas": 3,
     "punto_partida": 0,
     "por_jornada": {
@@ -951,14 +951,6 @@
                     "acierto_exacto": false,
                     "puntos": 0
                 },
-                "Getafe_vs_Sevilla": {
-                    "id": 16421093,
-                    "pronostico": "1-1",
-                    "real": "3-1",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
                 "Real Racing Club_vs_Real Madrid": {
                     "id": 16421098,
                     "pronostico": "1-3",
@@ -1444,11 +1436,11 @@
             }
         },
         "J17": {
-            "puntos": 1,
-            "aciertos_1x2": 1,
+            "puntos": 3,
+            "aciertos_1x2": 2,
             "aciertos_exactos": 0,
             "bonus": 0,
-            "ganador": false,
+            "ganador": true,
             "perdedor": false,
             "detalle": {
                 "Sevilla_vs_Real Racing Club": {
@@ -1466,6 +1458,14 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
+                },
+                "Osasuna_vs_Villarreal": {
+                    "id": 16462565,
+                    "pronostico": "1-1",
+                    "real": "0-0",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
                 }
             }
         },
