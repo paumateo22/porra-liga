@@ -2,15 +2,15 @@
     "participante": "adrián",
     "nombre": "Adrián",
     "insignias": [],
-    "puntos_totales": 93,
-    "puntos_partidos": 90,
+    "puntos_totales": 91,
+    "puntos_partidos": 89,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": 3,
-    "aciertos_1x2": 79,
+    "puntos_ganador_perdedor": 2,
+    "aciertos_1x2": 78,
     "aciertos_exactos": 11,
     "partidos_pronosticados": 170,
     "jornadas_jugadas": 18,
-    "jornadas_ganadas": 7,
+    "jornadas_ganadas": 6,
     "jornadas_perdidas": 4,
     "punto_partida": 0,
     "por_jornada": {
@@ -1415,11 +1415,11 @@
             }
         },
         "J17": {
-            "puntos": 3,
-            "aciertos_1x2": 2,
+            "puntos": 1,
+            "aciertos_1x2": 1,
             "aciertos_exactos": 0,
             "bonus": 0,
-            "ganador": true,
+            "ganador": false,
             "perdedor": false,
             "detalle": {
                 "Sevilla_vs_Real Racing Club": {
@@ -1441,10 +1441,10 @@
                 "Osasuna_vs_Villarreal": {
                     "id": 16462565,
                     "pronostico": "1-1",
-                    "real": "0-0",
-                    "acierto_1x2": true,
+                    "real": "1-0",
+                    "acierto_1x2": false,
                     "acierto_exacto": false,
-                    "puntos": 1
+                    "puntos": 0
                 }
             }
         },
