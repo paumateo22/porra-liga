@@ -8,14 +8,14 @@
         }
     ],
     "puntos_totales": 118,
-    "puntos_partidos": 109,
+    "puntos_partidos": 108,
     "bonus_rendimiento": 2,
-    "puntos_ganador_perdedor": 7,
-    "aciertos_1x2": 86,
+    "puntos_ganador_perdedor": 8,
+    "aciertos_1x2": 85,
     "aciertos_exactos": 23,
     "partidos_pronosticados": 172,
     "jornadas_jugadas": 18,
-    "jornadas_ganadas": 8,
+    "jornadas_ganadas": 9,
     "jornadas_perdidas": 1,
     "punto_partida": 0,
     "por_jornada": {
@@ -381,10 +381,10 @@
         },
         "J05": {
             "puntos": 6,
-            "aciertos_1x2": 5,
+            "aciertos_1x2": 4,
             "aciertos_exactos": 1,
             "bonus": 0,
-            "ganador": false,
+            "ganador": true,
             "perdedor": false,
             "detalle": {
                 "Sevilla_vs_Valencia": {
@@ -399,38 +399,6 @@
                     "id": 16416328,
                     "pronostico": "1-1",
                     "real": "2-1",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
-                "Osasuna_vs_Espanyol": {
-                    "id": 16416327,
-                    "pronostico": "2-1",
-                    "real": "0-2",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
-                "Athletic_vs_Elche": {
-                    "id": 16416322,
-                    "pronostico": "3-1",
-                    "real": "1-1",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
-                "Real Madrid_vs_Rayo": {
-                    "id": 16416331,
-                    "pronostico": "2-0",
-                    "real": "4-1",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
-                },
-                "Celta_vs_Málaga CF": {
-                    "id": 16416347,
-                    "pronostico": "2-1",
-                    "real": "1-1",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0

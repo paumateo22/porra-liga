@@ -2,11 +2,11 @@
     "participante": "carlos",
     "nombre": "Carlos",
     "insignias": [],
-    "puntos_totales": 65,
-    "puntos_partidos": 66,
+    "puntos_totales": 63,
+    "puntos_partidos": 64,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": -1,
-    "aciertos_1x2": 58,
+    "aciertos_1x2": 56,
     "aciertos_exactos": 8,
     "partidos_pronosticados": 131,
     "jornadas_jugadas": 14,
@@ -375,8 +375,8 @@
             }
         },
         "J05": {
-            "puntos": 7,
-            "aciertos_1x2": 6,
+            "puntos": 5,
+            "aciertos_1x2": 4,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": true,
@@ -397,38 +397,6 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
-                },
-                "Osasuna_vs_Espanyol": {
-                    "id": 16416327,
-                    "pronostico": "1-1",
-                    "real": "0-2",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
-                "Athletic_vs_Elche": {
-                    "id": 16416322,
-                    "pronostico": "2-2",
-                    "real": "1-1",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
-                },
-                "Real Madrid_vs_Rayo": {
-                    "id": 16416331,
-                    "pronostico": "3-1",
-                    "real": "4-1",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
-                },
-                "Celta_vs_Málaga CF": {
-                    "id": 16416347,
-                    "pronostico": "3-0",
-                    "real": "1-1",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
                 },
                 "Levante UD_vs_FC Barcelona": {
                     "id": 16416329,
