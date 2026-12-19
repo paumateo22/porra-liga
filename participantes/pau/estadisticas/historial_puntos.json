@@ -7,11 +7,11 @@
             "descripcion": "Liga 2023/24"
         }
     ],
-    "puntos_totales": 99,
-    "puntos_partidos": 96,
+    "puntos_totales": 100,
+    "puntos_partidos": 97,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 3,
-    "aciertos_1x2": 78,
+    "aciertos_1x2": 79,
     "aciertos_exactos": 18,
     "partidos_pronosticados": 172,
     "jornadas_jugadas": 18,
@@ -1452,8 +1452,8 @@
             }
         },
         "J17": {
-            "puntos": 0,
-            "aciertos_1x2": 0,
+            "puntos": 1,
+            "aciertos_1x2": 1,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
@@ -1462,10 +1462,10 @@
                 "Sevilla_vs_Real Racing Club": {
                     "id": 16462570,
                     "pronostico": "2-1",
-                    "real": "0-0",
-                    "acierto_1x2": false,
+                    "real": "1-0",
+                    "acierto_1x2": true,
                     "acierto_exacto": false,
-                    "puntos": 0
+                    "puntos": 1
                 }
             }
         },
