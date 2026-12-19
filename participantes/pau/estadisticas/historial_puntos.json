@@ -7,15 +7,15 @@
             "descripcion": "Liga 2023/24"
         }
     ],
-    "puntos_totales": 101,
-    "puntos_partidos": 97,
+    "puntos_totales": 99,
+    "puntos_partidos": 96,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": 4,
-    "aciertos_1x2": 79,
+    "puntos_ganador_perdedor": 3,
+    "aciertos_1x2": 78,
     "aciertos_exactos": 18,
     "partidos_pronosticados": 172,
     "jornadas_jugadas": 18,
-    "jornadas_ganadas": 7,
+    "jornadas_ganadas": 6,
     "jornadas_perdidas": 3,
     "punto_partida": 0,
     "por_jornada": {
@@ -1444,11 +1444,11 @@
             }
         },
         "J17": {
-            "puntos": 3,
-            "aciertos_1x2": 2,
+            "puntos": 1,
+            "aciertos_1x2": 1,
             "aciertos_exactos": 0,
             "bonus": 0,
-            "ganador": true,
+            "ganador": false,
             "perdedor": false,
             "detalle": {
                 "Sevilla_vs_Real Racing Club": {
@@ -1462,10 +1462,10 @@
                 "Valencia_vs_Espanyol": {
                     "id": 16462573,
                     "pronostico": "1-1",
-                    "real": "0-0",
-                    "acierto_1x2": true,
+                    "real": "0-1",
+                    "acierto_1x2": false,
                     "acierto_exacto": false,
-                    "puntos": 1
+                    "puntos": 0
                 }
             }
         },
