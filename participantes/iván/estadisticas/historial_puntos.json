@@ -7,16 +7,16 @@
             "descripcion": "Mundial 2026"
         }
     ],
-    "puntos_totales": 115,
-    "puntos_partidos": 108,
+    "puntos_totales": 118,
+    "puntos_partidos": 109,
     "bonus_rendimiento": 2,
-    "puntos_ganador_perdedor": 5,
-    "aciertos_1x2": 85,
+    "puntos_ganador_perdedor": 7,
+    "aciertos_1x2": 86,
     "aciertos_exactos": 23,
     "partidos_pronosticados": 172,
     "jornadas_jugadas": 18,
-    "jornadas_ganadas": 7,
-    "jornadas_perdidas": 2,
+    "jornadas_ganadas": 8,
+    "jornadas_perdidas": 1,
     "punto_partida": 0,
     "por_jornada": {
         "J01": {
@@ -1436,12 +1436,12 @@
             }
         },
         "J17": {
-            "puntos": 0,
-            "aciertos_1x2": 1,
+            "puntos": 3,
+            "aciertos_1x2": 2,
             "aciertos_exactos": 0,
             "bonus": 0,
-            "ganador": false,
-            "perdedor": true,
+            "ganador": true,
+            "perdedor": false,
             "detalle": {
                 "Sevilla_vs_Real Racing Club": {
                     "id": 16462570,
@@ -1462,10 +1462,10 @@
                 "Osasuna_vs_Villarreal": {
                     "id": 16462565,
                     "pronostico": "0-2",
-                    "real": "1-1",
-                    "acierto_1x2": false,
+                    "real": "1-2",
+                    "acierto_1x2": true,
                     "acierto_exacto": false,
-                    "puntos": 0
+                    "puntos": 1
                 }
             }
         },
