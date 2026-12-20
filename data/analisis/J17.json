@@ -147,8 +147,8 @@
         },
         "16462556": {
             "goles_local": 0,
-            "goles_visitante": 2,
-            "estado": "inprogress"
+            "goles_visitante": 3,
+            "estado": "finished"
         },
         "16462550": {
             "goles_local": null,
@@ -379,12 +379,12 @@
             "nombre": "Carlos",
             "insignias": [],
             "aciertos_1x2": 2,
-            "aciertos_exactos": 0,
+            "aciertos_exactos": 1,
             "bonus": 0,
             "elegible": false,
             "ganador": false,
             "perdedor": false,
-            "puntos": 2,
+            "puntos": 3,
             "pronosticados": 5,
             "predicciones": {
                 "16462553": {
@@ -408,8 +408,8 @@
                 "16462556": {
                     "pronostico": "0-3",
                     "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
+                    "acierto_exacto": true,
+                    "puntos": 2
                 }
             }
         }

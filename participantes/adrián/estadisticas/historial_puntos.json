@@ -2,11 +2,11 @@
     "participante": "adrián",
     "nombre": "Adrián",
     "insignias": [],
-    "puntos_totales": 97,
-    "puntos_partidos": 95,
+    "puntos_totales": 95,
+    "puntos_partidos": 93,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 2,
-    "aciertos_1x2": 83,
+    "aciertos_1x2": 81,
     "aciertos_exactos": 12,
     "partidos_pronosticados": 170,
     "jornadas_jugadas": 18,
@@ -375,8 +375,8 @@
             }
         },
         "J05": {
-            "puntos": 6,
-            "aciertos_1x2": 5,
+            "puntos": 4,
+            "aciertos_1x2": 3,
             "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": false,
@@ -429,38 +429,6 @@
                     "acierto_1x2": true,
                     "acierto_exacto": true,
                     "puntos": 2
-                },
-                "Levante UD_vs_FC Barcelona": {
-                    "id": 16416329,
-                    "pronostico": "1-4",
-                    "real": "2-4",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
-                },
-                "Getafe_vs_Deportivo de A Coruña": {
-                    "id": 16416326,
-                    "pronostico": "2-2",
-                    "real": "1-1",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
-                },
-                "Real Sociedad_vs_Atlético": {
-                    "id": 16416332,
-                    "pronostico": "1-1",
-                    "real": "0-3",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
-                "Villarreal_vs_Betis": {
-                    "id": 16416333,
-                    "pronostico": "2-1",
-                    "real": "1-2",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
                 }
             }
         },
@@ -1473,7 +1441,7 @@
                 "Deportivo de A Coruña_vs_Real Madrid": {
                     "id": 16462556,
                     "pronostico": "2-3",
-                    "real": "0-2",
+                    "real": "0-3",
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1

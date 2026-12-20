@@ -7,16 +7,16 @@
             "descripcion": "Mundial 2026"
         }
     ],
-    "puntos_totales": 126,
-    "puntos_partidos": 115,
+    "puntos_totales": 121,
+    "puntos_partidos": 111,
     "bonus_rendimiento": 2,
-    "puntos_ganador_perdedor": 9,
-    "aciertos_1x2": 92,
-    "aciertos_exactos": 23,
+    "puntos_ganador_perdedor": 8,
+    "aciertos_1x2": 89,
+    "aciertos_exactos": 22,
     "partidos_pronosticados": 172,
     "jornadas_jugadas": 18,
     "jornadas_ganadas": 10,
-    "jornadas_perdidas": 1,
+    "jornadas_perdidas": 2,
     "punto_partida": 0,
     "por_jornada": {
         "J01": {
@@ -380,12 +380,12 @@
             }
         },
         "J05": {
-            "puntos": 6,
-            "aciertos_1x2": 5,
-            "aciertos_exactos": 1,
+            "puntos": 1,
+            "aciertos_1x2": 2,
+            "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
-            "perdedor": false,
+            "perdedor": true,
             "detalle": {
                 "Sevilla_vs_Valencia": {
                     "id": 16416330,
@@ -434,38 +434,6 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
-                },
-                "Levante UD_vs_FC Barcelona": {
-                    "id": 16416329,
-                    "pronostico": "1-4",
-                    "real": "2-4",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
-                },
-                "Getafe_vs_Deportivo de A Coruña": {
-                    "id": 16416326,
-                    "pronostico": "1-1",
-                    "real": "1-1",
-                    "acierto_1x2": true,
-                    "acierto_exacto": true,
-                    "puntos": 2
-                },
-                "Real Sociedad_vs_Atlético": {
-                    "id": 16416332,
-                    "pronostico": "1-2",
-                    "real": "0-3",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
-                },
-                "Villarreal_vs_Betis": {
-                    "id": 16416333,
-                    "pronostico": "2-2",
-                    "real": "1-2",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
                 }
             }
         },
@@ -481,14 +449,6 @@
                     "id": 16416340,
                     "pronostico": "2-1",
                     "real": "0-0",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
-                "Rayo_vs_Espanyol": {
-                    "id": 16416345,
-                    "pronostico": "1-1",
-                    "real": "2-1",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
@@ -1494,7 +1454,7 @@
                 "Deportivo de A Coruña_vs_Real Madrid": {
                     "id": 16462556,
                     "pronostico": "1-2",
-                    "real": "0-2",
+                    "real": "0-3",
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
