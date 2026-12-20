@@ -7,11 +7,11 @@
             "descripcion": "Mundial 2026"
         }
     ],
-    "puntos_totales": 128,
-    "puntos_partidos": 117,
+    "puntos_totales": 127,
+    "puntos_partidos": 116,
     "bonus_rendimiento": 2,
     "puntos_ganador_perdedor": 9,
-    "aciertos_1x2": 93,
+    "aciertos_1x2": 92,
     "aciertos_exactos": 24,
     "partidos_pronosticados": 172,
     "jornadas_jugadas": 18,
@@ -1428,8 +1428,8 @@
             }
         },
         "J17": {
-            "puntos": 9,
-            "aciertos_1x2": 7,
+            "puntos": 8,
+            "aciertos_1x2": 6,
             "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": true,
@@ -1486,10 +1486,10 @@
                 "Alavés_vs_Elche": {
                     "id": 16462547,
                     "pronostico": "1-1",
-                    "real": "0-0",
-                    "acierto_1x2": true,
+                    "real": "1-0",
+                    "acierto_1x2": false,
                     "acierto_exacto": false,
-                    "puntos": 1
+                    "puntos": 0
                 },
                 "Getafe_vs_Levante UD": {
                     "id": 16462562,
