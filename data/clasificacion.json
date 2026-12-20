@@ -1,6 +1,6 @@
 {
     "competicion": "LaLiga 2026-27",
-    "generado": "2026-12-20T16:19:13",
+    "generado": "2026-12-20T17:04:23",
     "jornadas_calculadas": [
         "J01",
         "J02",
@@ -37,11 +37,11 @@
                     "descripcion": "Mundial 2026"
                 }
             ],
-            "puntos_totales": 122,
-            "puntos_partidos": 113,
+            "puntos_totales": 123,
+            "puntos_partidos": 114,
             "bonus_rendimiento": 2,
             "puntos_ganador_perdedor": 7,
-            "aciertos_1x2": 90,
+            "aciertos_1x2": 91,
             "aciertos_exactos": 23,
             "partidos_pronosticados": 172,
             "jornadas_jugadas": 18,
@@ -178,8 +178,8 @@
                     "perdedor": false
                 },
                 "J17": {
-                    "puntos": 5,
-                    "aciertos_1x2": 4,
+                    "puntos": 6,
+                    "aciertos_1x2": 5,
                     "aciertos_exactos": 0,
                     "bonus": 0,
                     "ganador": true,
@@ -205,11 +205,11 @@
                     "descripcion": "Liga 2023/24"
                 }
             ],
-            "puntos_totales": 103,
-            "puntos_partidos": 100,
+            "puntos_totales": 104,
+            "puntos_partidos": 101,
             "bonus_rendimiento": 0,
             "puntos_ganador_perdedor": 3,
-            "aciertos_1x2": 82,
+            "aciertos_1x2": 83,
             "aciertos_exactos": 18,
             "partidos_pronosticados": 172,
             "jornadas_jugadas": 18,
@@ -346,8 +346,8 @@
                     "perdedor": true
                 },
                 "J17": {
-                    "puntos": 2,
-                    "aciertos_1x2": 3,
+                    "puntos": 3,
+                    "aciertos_1x2": 4,
                     "aciertos_exactos": 0,
                     "bonus": 0,
                     "ganador": false,
@@ -368,11 +368,11 @@
             "slug": "adrián",
             "nombre": "Adrián",
             "insignias": [],
-            "puntos_totales": 96,
-            "puntos_partidos": 94,
+            "puntos_totales": 97,
+            "puntos_partidos": 95,
             "bonus_rendimiento": 0,
             "puntos_ganador_perdedor": 2,
-            "aciertos_1x2": 82,
+            "aciertos_1x2": 83,
             "aciertos_exactos": 12,
             "partidos_pronosticados": 170,
             "jornadas_jugadas": 18,
@@ -509,8 +509,8 @@
                     "perdedor": false
                 },
                 "J17": {
-                    "puntos": 2,
-                    "aciertos_1x2": 3,
+                    "puntos": 3,
+                    "aciertos_1x2": 4,
                     "aciertos_exactos": 0,
                     "bonus": 0,
                     "ganador": false,
@@ -793,11 +793,11 @@
             "slug": "carlos",
             "nombre": "Carlos",
             "insignias": [],
-            "puntos_totales": 69,
-            "puntos_partidos": 70,
+            "puntos_totales": 70,
+            "puntos_partidos": 71,
             "bonus_rendimiento": 0,
             "puntos_ganador_perdedor": -1,
-            "aciertos_1x2": 61,
+            "aciertos_1x2": 62,
             "aciertos_exactos": 9,
             "partidos_pronosticados": 136,
             "jornadas_jugadas": 15,
@@ -910,8 +910,8 @@
                     "perdedor": true
                 },
                 "J17": {
-                    "puntos": 0,
-                    "aciertos_1x2": 0,
+                    "puntos": 1,
+                    "aciertos_1x2": 1,
                     "aciertos_exactos": 0,
                     "bonus": 0,
                     "ganador": false,
