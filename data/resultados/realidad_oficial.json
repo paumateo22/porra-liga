@@ -1854,8 +1854,8 @@
             "id_escudo_local": 2832,
             "id_escudo_visitante": 2829,
             "fecha": "2026-12-20T21:00:00",
-            "goles_local": null,
-            "goles_visitante": null,
+            "goles_local": 0,
+            "goles_visitante": 0,
             "estado": "notstarted"
         },
         {
