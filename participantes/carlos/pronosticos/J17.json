@@ -1,0 +1,49 @@
+{
+    "participante": "carlos",
+    "nombre": "Carlos",
+    "jornada": 17,
+    "generado": "2026-12-20T13:51:32",
+    "ingerido": "2026-12-20T15:04:18",
+    "predicciones": [
+        {
+            "id": 16462553,
+            "local": "Celta",
+            "visitante": "Atlético",
+            "fecha": "2026-12-20T16:15:00",
+            "goles_local": 1,
+            "goles_visitante": 3
+        },
+        {
+            "id": 16462547,
+            "local": "Alavés",
+            "visitante": "Elche",
+            "fecha": "2026-12-20T18:30:00",
+            "goles_local": 0,
+            "goles_visitante": 2
+        },
+        {
+            "id": 16462562,
+            "local": "Getafe",
+            "visitante": "Levante UD",
+            "fecha": "2026-12-20T18:30:00",
+            "goles_local": 1,
+            "goles_visitante": 1
+        },
+        {
+            "id": 16462556,
+            "local": "Deportivo de A Coruña",
+            "visitante": "Real Madrid",
+            "fecha": "2026-12-20T21:00:00",
+            "goles_local": 0,
+            "goles_visitante": 3
+        },
+        {
+            "id": 16462550,
+            "local": "Athletic",
+            "visitante": "Betis",
+            "fecha": "2026-12-21T21:00:00",
+            "goles_local": 1,
+            "goles_visitante": 2
+        }
+    ]
+}

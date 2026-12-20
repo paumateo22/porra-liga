@@ -8,8 +8,8 @@
     "puntos_ganador_perdedor": -1,
     "aciertos_1x2": 61,
     "aciertos_exactos": 9,
-    "partidos_pronosticados": 131,
-    "jornadas_jugadas": 14,
+    "partidos_pronosticados": 136,
+    "jornadas_jugadas": 15,
     "jornadas_ganadas": 3,
     "jornadas_perdidas": 4,
     "punto_partida": 0,
@@ -1167,6 +1167,15 @@
                     "puntos": 0
                 }
             }
+        },
+        "J17": {
+            "puntos": 0,
+            "aciertos_1x2": 0,
+            "aciertos_exactos": 0,
+            "bonus": 0,
+            "ganador": false,
+            "perdedor": false,
+            "detalle": {}
         },
         "J23": {
             "puntos": 2,
