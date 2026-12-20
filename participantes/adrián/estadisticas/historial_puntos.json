@@ -2,12 +2,12 @@
     "participante": "adrián",
     "nombre": "Adrián",
     "insignias": [],
-    "puntos_totales": 98,
-    "puntos_partidos": 96,
+    "puntos_totales": 96,
+    "puntos_partidos": 94,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 2,
-    "aciertos_1x2": 83,
-    "aciertos_exactos": 13,
+    "aciertos_1x2": 82,
+    "aciertos_exactos": 12,
     "partidos_pronosticados": 170,
     "jornadas_jugadas": 18,
     "jornadas_ganadas": 7,
@@ -1407,9 +1407,9 @@
             }
         },
         "J17": {
-            "puntos": 5,
-            "aciertos_1x2": 5,
-            "aciertos_exactos": 1,
+            "puntos": 3,
+            "aciertos_1x2": 4,
+            "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
             "perdedor": true,
@@ -1473,10 +1473,10 @@
                 "Getafe_vs_Levante UD": {
                     "id": 16462562,
                     "pronostico": "0-0",
-                    "real": "0-0",
-                    "acierto_1x2": true,
-                    "acierto_exacto": true,
-                    "puntos": 2
+                    "real": "1-0",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
                 }
             }
         },

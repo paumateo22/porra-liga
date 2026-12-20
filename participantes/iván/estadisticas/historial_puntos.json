@@ -7,12 +7,12 @@
             "descripcion": "Mundial 2026"
         }
     ],
-    "puntos_totales": 127,
-    "puntos_partidos": 116,
+    "puntos_totales": 125,
+    "puntos_partidos": 114,
     "bonus_rendimiento": 2,
     "puntos_ganador_perdedor": 9,
-    "aciertos_1x2": 92,
-    "aciertos_exactos": 24,
+    "aciertos_1x2": 91,
+    "aciertos_exactos": 23,
     "partidos_pronosticados": 172,
     "jornadas_jugadas": 18,
     "jornadas_ganadas": 10,
@@ -1428,9 +1428,9 @@
             }
         },
         "J17": {
-            "puntos": 8,
-            "aciertos_1x2": 6,
-            "aciertos_exactos": 1,
+            "puntos": 6,
+            "aciertos_1x2": 5,
+            "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": true,
             "perdedor": false,
@@ -1494,10 +1494,10 @@
                 "Getafe_vs_Levante UD": {
                     "id": 16462562,
                     "pronostico": "0-0",
-                    "real": "0-0",
-                    "acierto_1x2": true,
-                    "acierto_exacto": true,
-                    "puntos": 2
+                    "real": "1-0",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
                 }
             }
         },
