@@ -1834,7 +1834,7 @@
             "fecha": "2026-12-20T18:30:00",
             "goles_local": 2,
             "goles_visitante": 0,
-            "estado": "inprogress"
+            "estado": "finished"
         },
         {
             "id": 16462562,
@@ -1843,7 +1843,7 @@
             "id_escudo_local": 2859,
             "id_escudo_visitante": 2849,
             "fecha": "2026-12-20T18:30:00",
-            "goles_local": 0,
+            "goles_local": 1,
             "goles_visitante": 0,
             "estado": "inprogress"
         },
