@@ -136,7 +136,7 @@
             "estado": "finished"
         },
         "16462547": {
-            "goles_local": 1,
+            "goles_local": 2,
             "goles_visitante": 0,
             "estado": "inprogress"
         },
@@ -235,12 +235,12 @@
                 }
             ],
             "aciertos_1x2": 6,
-            "aciertos_exactos": 0,
+            "aciertos_exactos": 1,
             "bonus": 0,
             "elegible": true,
             "ganador": true,
             "perdedor": false,
-            "puntos": 7,
+            "puntos": 8,
             "pronosticados": 10,
             "predicciones": {
                 "16462570": {
@@ -282,8 +282,8 @@
                 "16462547": {
                     "pronostico": "2-0",
                     "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
+                    "acierto_exacto": true,
+                    "puntos": 2
                 },
                 "16462562": {
                     "pronostico": "1-1",
