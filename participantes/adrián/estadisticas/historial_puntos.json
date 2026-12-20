@@ -2,16 +2,16 @@
     "participante": "adrián",
     "nombre": "Adrián",
     "insignias": [],
-    "puntos_totales": 97,
-    "puntos_partidos": 95,
+    "puntos_totales": 100,
+    "puntos_partidos": 97,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": 2,
-    "aciertos_1x2": 83,
-    "aciertos_exactos": 12,
+    "puntos_ganador_perdedor": 3,
+    "aciertos_1x2": 84,
+    "aciertos_exactos": 13,
     "partidos_pronosticados": 170,
     "jornadas_jugadas": 18,
     "jornadas_ganadas": 7,
-    "jornadas_perdidas": 5,
+    "jornadas_perdidas": 4,
     "punto_partida": 0,
     "por_jornada": {
         "J01": {
@@ -899,8 +899,8 @@
             }
         },
         "J11": {
-            "puntos": 8,
-            "aciertos_1x2": 5,
+            "puntos": 7,
+            "aciertos_1x2": 4,
             "aciertos_exactos": 2,
             "bonus": 0,
             "ganador": true,
@@ -961,14 +961,6 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
-                },
-                "Deportivo de A Coruña_vs_Osasuna": {
-                    "id": 16421095,
-                    "pronostico": "1-0",
-                    "real": "2-1",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
                 }
             }
         },
@@ -980,14 +972,6 @@
             "ganador": false,
             "perdedor": true,
             "detalle": {
-                "Sevilla_vs_Alavés": {
-                    "id": 16421109,
-                    "pronostico": "2-1",
-                    "real": "0-0",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
                 "Málaga CF_vs_Real Racing Club": {
                     "id": 16421103,
                     "pronostico": "1-0",
@@ -1423,12 +1407,12 @@
             }
         },
         "J17": {
-            "puntos": 3,
-            "aciertos_1x2": 4,
-            "aciertos_exactos": 0,
+            "puntos": 7,
+            "aciertos_1x2": 6,
+            "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": false,
-            "perdedor": true,
+            "perdedor": false,
             "detalle": {
                 "Sevilla_vs_Real Racing Club": {
                     "id": 16462570,
@@ -1477,6 +1461,22 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
+                },
+                "Alavés_vs_Elche": {
+                    "id": 16462547,
+                    "pronostico": "1-1",
+                    "real": "0-0",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
+                },
+                "Getafe_vs_Levante UD": {
+                    "id": 16462562,
+                    "pronostico": "0-0",
+                    "real": "0-0",
+                    "acierto_1x2": true,
+                    "acierto_exacto": true,
+                    "puntos": 2
                 }
             }
         },

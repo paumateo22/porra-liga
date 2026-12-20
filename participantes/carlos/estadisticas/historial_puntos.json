@@ -2,15 +2,15 @@
     "participante": "carlos",
     "nombre": "Carlos",
     "insignias": [],
-    "puntos_totales": 70,
-    "puntos_partidos": 71,
+    "puntos_totales": 73,
+    "puntos_partidos": 72,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": -1,
-    "aciertos_1x2": 62,
+    "puntos_ganador_perdedor": 1,
+    "aciertos_1x2": 63,
     "aciertos_exactos": 9,
     "partidos_pronosticados": 136,
     "jornadas_jugadas": 15,
-    "jornadas_ganadas": 3,
+    "jornadas_ganadas": 5,
     "jornadas_perdidas": 4,
     "punto_partida": 0,
     "por_jornada": {
@@ -915,11 +915,11 @@
             }
         },
         "J11": {
-            "puntos": 5,
+            "puntos": 6,
             "aciertos_1x2": 4,
             "aciertos_exactos": 1,
             "bonus": 0,
-            "ganador": false,
+            "ganador": true,
             "perdedor": false,
             "detalle": {
                 "Villarreal_vs_Espanyol": {
@@ -977,23 +977,15 @@
                     "acierto_1x2": true,
                     "acierto_exacto": true,
                     "puntos": 2
-                },
-                "Deportivo de A Coruña_vs_Osasuna": {
-                    "id": 16421095,
-                    "pronostico": "2-2",
-                    "real": "2-1",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
                 }
             }
         },
         "J12": {
-            "puntos": 8,
+            "puntos": 9,
             "aciertos_1x2": 6,
             "aciertos_exactos": 2,
             "bonus": 0,
-            "ganador": false,
+            "ganador": true,
             "perdedor": false,
             "detalle": {
                 "Málaga CF_vs_Real Racing Club": {
@@ -1161,8 +1153,8 @@
             }
         },
         "J17": {
-            "puntos": 1,
-            "aciertos_1x2": 1,
+            "puntos": 2,
+            "aciertos_1x2": 2,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
@@ -1172,6 +1164,22 @@
                     "id": 16462553,
                     "pronostico": "1-3",
                     "real": "0-2",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
+                },
+                "Alavés_vs_Elche": {
+                    "id": 16462547,
+                    "pronostico": "0-2",
+                    "real": "0-0",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "Getafe_vs_Levante UD": {
+                    "id": 16462562,
+                    "pronostico": "1-1",
+                    "real": "0-0",
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1

@@ -2,11 +2,11 @@
     "participante": "aitor",
     "nombre": "Aitor",
     "insignias": [],
-    "puntos_totales": 78,
-    "puntos_partidos": 78,
+    "puntos_totales": 77,
+    "puntos_partidos": 77,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 0,
-    "aciertos_1x2": 69,
+    "aciertos_1x2": 68,
     "aciertos_exactos": 9,
     "partidos_pronosticados": 140,
     "jornadas_jugadas": 15,
@@ -915,8 +915,8 @@
             }
         },
         "J11": {
-            "puntos": 6,
-            "aciertos_1x2": 5,
+            "puntos": 5,
+            "aciertos_1x2": 4,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": true,
@@ -974,14 +974,6 @@
                     "id": 16421098,
                     "pronostico": "0-4",
                     "real": "0-3",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
-                },
-                "Deportivo de A Coruña_vs_Osasuna": {
-                    "id": 16421095,
-                    "pronostico": "1-0",
-                    "real": "2-1",
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1

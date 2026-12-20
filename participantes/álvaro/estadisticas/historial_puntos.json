@@ -2,11 +2,11 @@
     "participante": "álvaro",
     "nombre": "Álvaro",
     "insignias": [],
-    "puntos_totales": 78,
-    "puntos_partidos": 77,
+    "puntos_totales": 77,
+    "puntos_partidos": 76,
     "bonus_rendimiento": 2,
     "puntos_ganador_perdedor": -1,
-    "aciertos_1x2": 58,
+    "aciertos_1x2": 57,
     "aciertos_exactos": 19,
     "partidos_pronosticados": 125,
     "jornadas_jugadas": 13,
@@ -879,33 +879,17 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
-                },
-                "Deportivo de A Coruña_vs_Osasuna": {
-                    "id": 16421095,
-                    "pronostico": "0-0",
-                    "real": "2-1",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
                 }
             }
         },
         "J12": {
-            "puntos": 12,
-            "aciertos_1x2": 7,
+            "puntos": 11,
+            "aciertos_1x2": 6,
             "aciertos_exactos": 4,
             "bonus": 0,
             "ganador": true,
             "perdedor": false,
             "detalle": {
-                "Sevilla_vs_Alavés": {
-                    "id": 16421109,
-                    "pronostico": "1-1",
-                    "real": "0-0",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
-                },
                 "Málaga CF_vs_Real Racing Club": {
                     "id": 16421103,
                     "pronostico": "1-1",
