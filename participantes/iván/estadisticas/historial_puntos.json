@@ -983,14 +983,6 @@
                     "acierto_exacto": false,
                     "puntos": 1
                 },
-                "Elche_vs_Valencia": {
-                    "id": 16421092,
-                    "pronostico": "2-1",
-                    "real": "0-1",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
                 "Athletic_vs_Real Sociedad": {
                     "id": 16421088,
                     "pronostico": "2-2",
@@ -1498,6 +1490,14 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
+                },
+                "Rayo_vs_Málaga CF": {
+                    "id": 16462568,
+                    "pronostico": "1-0",
+                    "real": "0-0",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
                 }
             }
         },

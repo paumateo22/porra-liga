@@ -1,6 +1,6 @@
 {
     "competicion": "LaLiga 2026-27",
-    "generado": "2026-12-20T12:02:04",
+    "generado": "2026-12-20T14:04:11",
     "jornadas_calculadas": [
         "J01",
         "J02",
@@ -531,11 +531,11 @@
             "slug": "aitor",
             "nombre": "Aitor",
             "insignias": [],
-            "puntos_totales": 81,
-            "puntos_partidos": 81,
+            "puntos_totales": 80,
+            "puntos_partidos": 80,
             "bonus_rendimiento": 0,
             "puntos_ganador_perdedor": 0,
-            "aciertos_1x2": 71,
+            "aciertos_1x2": 70,
             "aciertos_exactos": 10,
             "partidos_pronosticados": 140,
             "jornadas_jugadas": 15,
@@ -624,8 +624,8 @@
                     "perdedor": false
                 },
                 "J11": {
-                    "puntos": 9,
-                    "aciertos_1x2": 7,
+                    "puntos": 8,
+                    "aciertos_1x2": 6,
                     "aciertos_exactos": 1,
                     "bonus": 0,
                     "ganador": true,
