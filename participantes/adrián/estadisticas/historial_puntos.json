@@ -2,12 +2,12 @@
     "participante": "adrián",
     "nombre": "Adrián",
     "insignias": [],
-    "puntos_totales": 96,
-    "puntos_partidos": 95,
+    "puntos_totales": 95,
+    "puntos_partidos": 94,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 1,
     "aciertos_1x2": 82,
-    "aciertos_exactos": 13,
+    "aciertos_exactos": 12,
     "partidos_pronosticados": 170,
     "jornadas_jugadas": 18,
     "jornadas_ganadas": 6,
@@ -1431,9 +1431,9 @@
             }
         },
         "J17": {
-            "puntos": 3,
+            "puntos": 2,
             "aciertos_1x2": 3,
-            "aciertos_exactos": 1,
+            "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
             "perdedor": true,
@@ -1473,10 +1473,10 @@
                 "Rayo_vs_Málaga CF": {
                     "id": 16462568,
                     "pronostico": "3-1",
-                    "real": "3-1",
+                    "real": "3-2",
                     "acierto_1x2": true,
-                    "acierto_exacto": true,
-                    "puntos": 2
+                    "acierto_exacto": false,
+                    "puntos": 1
                 }
             }
         },

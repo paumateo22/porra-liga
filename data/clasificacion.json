@@ -1,6 +1,6 @@
 {
     "competicion": "LaLiga 2026-27",
-    "generado": "2026-12-20T15:13:30",
+    "generado": "2026-12-20T15:46:11",
     "jornadas_calculadas": [
         "J01",
         "J02",
@@ -368,12 +368,12 @@
             "slug": "adrián",
             "nombre": "Adrián",
             "insignias": [],
-            "puntos_totales": 96,
-            "puntos_partidos": 95,
+            "puntos_totales": 95,
+            "puntos_partidos": 94,
             "bonus_rendimiento": 0,
             "puntos_ganador_perdedor": 1,
             "aciertos_1x2": 82,
-            "aciertos_exactos": 13,
+            "aciertos_exactos": 12,
             "partidos_pronosticados": 170,
             "jornadas_jugadas": 18,
             "jornadas_ganadas": 6,
@@ -509,9 +509,9 @@
                     "perdedor": false
                 },
                 "J17": {
-                    "puntos": 3,
+                    "puntos": 2,
                     "aciertos_1x2": 3,
-                    "aciertos_exactos": 1,
+                    "aciertos_exactos": 0,
                     "bonus": 0,
                     "ganador": false,
                     "perdedor": true
