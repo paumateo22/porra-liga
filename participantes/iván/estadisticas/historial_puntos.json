@@ -7,11 +7,11 @@
             "descripcion": "Mundial 2026"
         }
     ],
-    "puntos_totales": 121,
-    "puntos_partidos": 112,
+    "puntos_totales": 122,
+    "puntos_partidos": 113,
     "bonus_rendimiento": 2,
     "puntos_ganador_perdedor": 7,
-    "aciertos_1x2": 89,
+    "aciertos_1x2": 90,
     "aciertos_exactos": 23,
     "partidos_pronosticados": 172,
     "jornadas_jugadas": 18,
@@ -1452,8 +1452,8 @@
             }
         },
         "J17": {
-            "puntos": 4,
-            "aciertos_1x2": 3,
+            "puntos": 5,
+            "aciertos_1x2": 4,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": true,
@@ -1494,10 +1494,10 @@
                 "Rayo_vs_Málaga CF": {
                     "id": 16462568,
                     "pronostico": "1-0",
-                    "real": "1-1",
-                    "acierto_1x2": false,
+                    "real": "3-1",
+                    "acierto_1x2": true,
                     "acierto_exacto": false,
-                    "puntos": 0
+                    "puntos": 1
                 }
             }
         },
