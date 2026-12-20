@@ -993,14 +993,6 @@
             "ganador": false,
             "perdedor": true,
             "detalle": {
-                "Málaga CF_vs_Real Racing Club": {
-                    "id": 16421103,
-                    "pronostico": "0-0",
-                    "real": "1-2",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
                 "Espanyol_vs_Deportivo de A Coruña": {
                     "id": 16421108,
                     "pronostico": "2-2",
@@ -1495,6 +1487,14 @@
                     "id": 16462562,
                     "pronostico": "1-1",
                     "real": "1-0",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "Deportivo de A Coruña_vs_Real Madrid": {
+                    "id": 16462556,
+                    "pronostico": "1-2",
+                    "real": "0-0",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0

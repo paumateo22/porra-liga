@@ -879,14 +879,6 @@
     ],
     "J12": [
         {
-            "id": 16421103,
-            "local": "Málaga CF",
-            "visitante": "Real Racing Club",
-            "id_escudo_local": 2830,
-            "id_escudo_visitante": 2835,
-            "fecha": "2026-11-07T14:00:00"
-        },
-        {
             "id": 16421108,
             "local": "Espanyol",
             "visitante": "Deportivo de A Coruña",

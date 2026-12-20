@@ -36,14 +36,6 @@
     },
     "partidos": [
         {
-            "id": 16421103,
-            "local": "Málaga CF",
-            "visitante": "Real Racing Club",
-            "id_escudo_local": 2830,
-            "id_escudo_visitante": 2835,
-            "fecha": "2026-11-07T14:00:00"
-        },
-        {
             "id": 16421108,
             "local": "Espanyol",
             "visitante": "Deportivo de A Coruña",
@@ -109,11 +101,6 @@
         }
     ],
     "resultados": {
-        "16421103": {
-            "goles_local": 1,
-            "goles_visitante": 2,
-            "estado": "finished"
-        },
         "16421108": {
             "goles_local": 0,
             "goles_visitante": 0,
@@ -169,12 +156,6 @@
             "puntos": 11,
             "pronosticados": 10,
             "predicciones": {
-                "16421103": {
-                    "pronostico": "1-1",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
                 "16421108": {
                     "pronostico": "1-1",
                     "acierto_1x2": true,
@@ -238,12 +219,6 @@
             "puntos": 9,
             "pronosticados": 9,
             "predicciones": {
-                "16421103": {
-                    "pronostico": "2-1",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
                 "16421108": {
                     "pronostico": "1-1",
                     "acierto_1x2": true,
@@ -312,12 +287,6 @@
             "puntos": 9,
             "pronosticados": 10,
             "predicciones": {
-                "16421103": {
-                    "pronostico": "1-1",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
                 "16421108": {
                     "pronostico": "2-2",
                     "acierto_1x2": true,
@@ -381,12 +350,6 @@
             "puntos": 6,
             "pronosticados": 9,
             "predicciones": {
-                "16421103": {
-                    "pronostico": "1-1",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
                 "16421108": {
                     "pronostico": "1-0",
                     "acierto_1x2": false,
@@ -455,12 +418,6 @@
             "puntos": 5,
             "pronosticados": 10,
             "predicciones": {
-                "16421103": {
-                    "pronostico": "0-0",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
                 "16421108": {
                     "pronostico": "2-2",
                     "acierto_1x2": true,
@@ -524,12 +481,6 @@
             "puntos": 4,
             "pronosticados": 10,
             "predicciones": {
-                "16421103": {
-                    "pronostico": "1-0",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
-                },
                 "16421108": {
                     "pronostico": "1-1",
                     "acierto_1x2": true,
