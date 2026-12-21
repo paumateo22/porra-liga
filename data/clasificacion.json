@@ -1,6 +1,6 @@
 {
     "competicion": "LaLiga 2026-27",
-    "generado": "2026-12-21T21:04:10",
+    "generado": "2026-12-21T21:15:53",
     "jornadas_calculadas": [
         "J01",
         "J02",
@@ -37,15 +37,15 @@
                     "descripcion": "Mundial 2026"
                 }
             ],
-            "puntos_totales": 124,
-            "puntos_partidos": 115,
+            "puntos_totales": 122,
+            "puntos_partidos": 114,
             "bonus_rendimiento": 2,
-            "puntos_ganador_perdedor": 7,
-            "aciertos_1x2": 92,
+            "puntos_ganador_perdedor": 6,
+            "aciertos_1x2": 91,
             "aciertos_exactos": 23,
             "partidos_pronosticados": 172,
             "jornadas_jugadas": 18,
-            "jornadas_ganadas": 8,
+            "jornadas_ganadas": 7,
             "jornadas_perdidas": 1,
             "punto_partida": 0,
             "por_jornada": {
@@ -178,11 +178,11 @@
                     "perdedor": false
                 },
                 "J17": {
-                    "puntos": 8,
-                    "aciertos_1x2": 7,
+                    "puntos": 6,
+                    "aciertos_1x2": 6,
                     "aciertos_exactos": 0,
                     "bonus": 0,
-                    "ganador": true,
+                    "ganador": false,
                     "perdedor": false
                 },
                 "J23": {
@@ -205,15 +205,15 @@
                     "descripcion": "Liga 2023/24"
                 }
             ],
-            "puntos_totales": 108,
-            "puntos_partidos": 104,
+            "puntos_totales": 106,
+            "puntos_partidos": 103,
             "bonus_rendimiento": 0,
-            "puntos_ganador_perdedor": 4,
-            "aciertos_1x2": 85,
+            "puntos_ganador_perdedor": 3,
+            "aciertos_1x2": 84,
             "aciertos_exactos": 19,
             "partidos_pronosticados": 172,
             "jornadas_jugadas": 18,
-            "jornadas_ganadas": 7,
+            "jornadas_ganadas": 6,
             "jornadas_perdidas": 3,
             "punto_partida": 0,
             "por_jornada": {
@@ -346,11 +346,11 @@
                     "perdedor": true
                 },
                 "J17": {
-                    "puntos": 9,
-                    "aciertos_1x2": 7,
+                    "puntos": 7,
+                    "aciertos_1x2": 6,
                     "aciertos_exactos": 1,
                     "bonus": 0,
-                    "ganador": true,
+                    "ganador": false,
                     "perdedor": false
                 },
                 "J23": {
@@ -368,16 +368,16 @@
             "slug": "adrián",
             "nombre": "Adrián",
             "insignias": [],
-            "puntos_totales": 96,
-            "puntos_partidos": 95,
+            "puntos_totales": 98,
+            "puntos_partidos": 96,
             "bonus_rendimiento": 0,
-            "puntos_ganador_perdedor": 1,
-            "aciertos_1x2": 83,
+            "puntos_ganador_perdedor": 2,
+            "aciertos_1x2": 84,
             "aciertos_exactos": 12,
             "partidos_pronosticados": 170,
             "jornadas_jugadas": 18,
             "jornadas_ganadas": 6,
-            "jornadas_perdidas": 5,
+            "jornadas_perdidas": 4,
             "punto_partida": 0,
             "por_jornada": {
                 "J01": {
@@ -509,12 +509,12 @@
                     "perdedor": false
                 },
                 "J17": {
-                    "puntos": 4,
-                    "aciertos_1x2": 5,
+                    "puntos": 6,
+                    "aciertos_1x2": 6,
                     "aciertos_exactos": 0,
                     "bonus": 0,
                     "ganador": false,
-                    "perdedor": true
+                    "perdedor": false
                 },
                 "J23": {
                     "puntos": 2,
@@ -793,11 +793,11 @@
             "slug": "carlos",
             "nombre": "Carlos",
             "insignias": [],
-            "puntos_totales": 71,
-            "puntos_partidos": 72,
+            "puntos_totales": 72,
+            "puntos_partidos": 73,
             "bonus_rendimiento": 0,
             "puntos_ganador_perdedor": -1,
-            "aciertos_1x2": 62,
+            "aciertos_1x2": 63,
             "aciertos_exactos": 10,
             "partidos_pronosticados": 136,
             "jornadas_jugadas": 15,
@@ -910,8 +910,8 @@
                     "perdedor": true
                 },
                 "J17": {
-                    "puntos": 3,
-                    "aciertos_1x2": 2,
+                    "puntos": 4,
+                    "aciertos_1x2": 3,
                     "aciertos_exactos": 1,
                     "bonus": 0,
                     "ganador": false,

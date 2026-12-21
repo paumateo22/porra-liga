@@ -7,15 +7,15 @@
             "descripcion": "Liga 2023/24"
         }
     ],
-    "puntos_totales": 108,
-    "puntos_partidos": 104,
+    "puntos_totales": 106,
+    "puntos_partidos": 103,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": 4,
-    "aciertos_1x2": 85,
+    "puntos_ganador_perdedor": 3,
+    "aciertos_1x2": 84,
     "aciertos_exactos": 19,
     "partidos_pronosticados": 172,
     "jornadas_jugadas": 18,
-    "jornadas_ganadas": 7,
+    "jornadas_ganadas": 6,
     "jornadas_perdidas": 3,
     "punto_partida": 0,
     "por_jornada": {
@@ -1452,11 +1452,11 @@
             }
         },
         "J17": {
-            "puntos": 9,
-            "aciertos_1x2": 7,
+            "puntos": 7,
+            "aciertos_1x2": 6,
             "aciertos_exactos": 1,
             "bonus": 0,
-            "ganador": true,
+            "ganador": false,
             "perdedor": false,
             "detalle": {
                 "Sevilla_vs_Real Racing Club": {
@@ -1534,10 +1534,10 @@
                 "Athletic_vs_Betis": {
                     "id": 16462550,
                     "pronostico": "1-1",
-                    "real": "0-0",
-                    "acierto_1x2": true,
+                    "real": "0-1",
+                    "acierto_1x2": false,
                     "acierto_exacto": false,
-                    "puntos": 1
+                    "puntos": 0
                 }
             }
         },

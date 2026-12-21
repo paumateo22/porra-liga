@@ -7,15 +7,15 @@
             "descripcion": "Mundial 2026"
         }
     ],
-    "puntos_totales": 124,
-    "puntos_partidos": 115,
+    "puntos_totales": 122,
+    "puntos_partidos": 114,
     "bonus_rendimiento": 2,
-    "puntos_ganador_perdedor": 7,
-    "aciertos_1x2": 92,
+    "puntos_ganador_perdedor": 6,
+    "aciertos_1x2": 91,
     "aciertos_exactos": 23,
     "partidos_pronosticados": 172,
     "jornadas_jugadas": 18,
-    "jornadas_ganadas": 8,
+    "jornadas_ganadas": 7,
     "jornadas_perdidas": 1,
     "punto_partida": 0,
     "por_jornada": {
@@ -1452,11 +1452,11 @@
             }
         },
         "J17": {
-            "puntos": 8,
-            "aciertos_1x2": 7,
+            "puntos": 6,
+            "aciertos_1x2": 6,
             "aciertos_exactos": 0,
             "bonus": 0,
-            "ganador": true,
+            "ganador": false,
             "perdedor": false,
             "detalle": {
                 "Sevilla_vs_Real Racing Club": {
@@ -1534,10 +1534,10 @@
                 "Athletic_vs_Betis": {
                     "id": 16462550,
                     "pronostico": "2-2",
-                    "real": "0-0",
-                    "acierto_1x2": true,
+                    "real": "0-1",
+                    "acierto_1x2": false,
                     "acierto_exacto": false,
-                    "puntos": 1
+                    "puntos": 0
                 }
             }
         },
