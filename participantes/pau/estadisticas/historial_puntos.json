@@ -7,12 +7,12 @@
             "descripcion": "Liga 2023/24"
         }
     ],
-    "puntos_totales": 109,
-    "puntos_partidos": 105,
+    "puntos_totales": 107,
+    "puntos_partidos": 103,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 4,
-    "aciertos_1x2": 85,
-    "aciertos_exactos": 20,
+    "aciertos_1x2": 84,
+    "aciertos_exactos": 19,
     "partidos_pronosticados": 172,
     "jornadas_jugadas": 18,
     "jornadas_ganadas": 7,
@@ -1452,9 +1452,9 @@
             }
         },
         "J17": {
-            "puntos": 10,
-            "aciertos_1x2": 7,
-            "aciertos_exactos": 2,
+            "puntos": 8,
+            "aciertos_1x2": 6,
+            "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": true,
             "perdedor": false,
@@ -1534,10 +1534,10 @@
                 "Athletic_vs_Betis": {
                     "id": 16462550,
                     "pronostico": "1-1",
-                    "real": "1-1",
-                    "acierto_1x2": true,
-                    "acierto_exacto": true,
-                    "puntos": 2
+                    "real": "2-1",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
                 }
             }
         },

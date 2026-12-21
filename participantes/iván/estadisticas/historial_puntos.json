@@ -7,11 +7,11 @@
             "descripcion": "Mundial 2026"
         }
     ],
-    "puntos_totales": 124,
-    "puntos_partidos": 115,
+    "puntos_totales": 123,
+    "puntos_partidos": 114,
     "bonus_rendimiento": 2,
     "puntos_ganador_perdedor": 7,
-    "aciertos_1x2": 92,
+    "aciertos_1x2": 91,
     "aciertos_exactos": 23,
     "partidos_pronosticados": 172,
     "jornadas_jugadas": 18,
@@ -1452,8 +1452,8 @@
             }
         },
         "J17": {
-            "puntos": 8,
-            "aciertos_1x2": 7,
+            "puntos": 7,
+            "aciertos_1x2": 6,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": true,
@@ -1534,10 +1534,10 @@
                 "Athletic_vs_Betis": {
                     "id": 16462550,
                     "pronostico": "2-2",
-                    "real": "1-1",
-                    "acierto_1x2": true,
+                    "real": "2-1",
+                    "acierto_1x2": false,
                     "acierto_exacto": false,
-                    "puntos": 1
+                    "puntos": 0
                 }
             }
         },
