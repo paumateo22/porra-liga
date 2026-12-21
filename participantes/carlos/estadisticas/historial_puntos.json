@@ -3,14 +3,14 @@
     "nombre": "Carlos",
     "insignias": [],
     "puntos_totales": 72,
-    "puntos_partidos": 71,
+    "puntos_partidos": 73,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": 1,
-    "aciertos_1x2": 61,
+    "puntos_ganador_perdedor": -1,
+    "aciertos_1x2": 63,
     "aciertos_exactos": 10,
     "partidos_pronosticados": 136,
     "jornadas_jugadas": 15,
-    "jornadas_ganadas": 5,
+    "jornadas_ganadas": 3,
     "jornadas_perdidas": 4,
     "punto_partida": 0,
     "por_jornada": {
@@ -375,8 +375,8 @@
             }
         },
         "J05": {
-            "puntos": 5,
-            "aciertos_1x2": 4,
+            "puntos": 7,
+            "aciertos_1x2": 6,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": true,
@@ -429,6 +429,38 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
+                },
+                "Levante UD_vs_FC Barcelona": {
+                    "id": 16416329,
+                    "pronostico": "0-3",
+                    "real": "2-4",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
+                },
+                "Getafe_vs_Deportivo de A Coruña": {
+                    "id": 16416326,
+                    "pronostico": "1-0",
+                    "real": "1-1",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "Real Sociedad_vs_Atlético": {
+                    "id": 16416332,
+                    "pronostico": "1-2",
+                    "real": "0-3",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
+                },
+                "Villarreal_vs_Betis": {
+                    "id": 16416333,
+                    "pronostico": "2-2",
+                    "real": "1-2",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
                 }
             }
         },
@@ -444,6 +476,14 @@
                     "id": 16416340,
                     "pronostico": "3-1",
                     "real": "0-0",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "Rayo_vs_Espanyol": {
+                    "id": 16416345,
+                    "pronostico": "1-2",
+                    "real": "2-1",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
@@ -875,11 +915,11 @@
             }
         },
         "J11": {
-            "puntos": 6,
+            "puntos": 5,
             "aciertos_1x2": 4,
             "aciertos_exactos": 1,
             "bonus": 0,
-            "ganador": true,
+            "ganador": false,
             "perdedor": false,
             "detalle": {
                 "Villarreal_vs_Espanyol": {
@@ -937,17 +977,49 @@
                     "acierto_1x2": true,
                     "acierto_exacto": true,
                     "puntos": 2
+                },
+                "Elche_vs_Valencia": {
+                    "id": 16421092,
+                    "pronostico": "2-1",
+                    "real": "0-1",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "Athletic_vs_Real Sociedad": {
+                    "id": 16421088,
+                    "pronostico": "1-2",
+                    "real": "2-1",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "Deportivo de A Coruña_vs_Osasuna": {
+                    "id": 16421095,
+                    "pronostico": "2-2",
+                    "real": "2-1",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
                 }
             }
         },
         "J12": {
-            "puntos": 9,
+            "puntos": 8,
             "aciertos_1x2": 6,
             "aciertos_exactos": 2,
             "bonus": 0,
-            "ganador": true,
+            "ganador": false,
             "perdedor": false,
             "detalle": {
+                "Málaga CF_vs_Real Racing Club": {
+                    "id": 16421103,
+                    "pronostico": "2-1",
+                    "real": "1-2",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
                 "Espanyol_vs_Deportivo de A Coruña": {
                     "id": 16421108,
                     "pronostico": "1-1",
