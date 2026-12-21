@@ -2,11 +2,11 @@
     "participante": "adrián",
     "nombre": "Adrián",
     "insignias": [],
-    "puntos_totales": 97,
-    "puntos_partidos": 96,
+    "puntos_totales": 96,
+    "puntos_partidos": 95,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 1,
-    "aciertos_1x2": 84,
+    "aciertos_1x2": 83,
     "aciertos_exactos": 12,
     "partidos_pronosticados": 170,
     "jornadas_jugadas": 18,
@@ -989,8 +989,8 @@
             }
         },
         "J12": {
-            "puntos": 4,
-            "aciertos_1x2": 5,
+            "puntos": 3,
+            "aciertos_1x2": 4,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
@@ -1011,14 +1011,6 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
-                },
-                "Espanyol_vs_Deportivo de A Coruña": {
-                    "id": 16421108,
-                    "pronostico": "1-1",
-                    "real": "0-0",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
                 },
                 "Osasuna_vs_Athletic": {
                     "id": 16421106,
@@ -1517,6 +1509,14 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
+                },
+                "Athletic_vs_Betis": {
+                    "id": 16462550,
+                    "pronostico": "2-3",
+                    "real": "0-0",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
                 }
             }
         },

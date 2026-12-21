@@ -1010,8 +1010,8 @@
             }
         },
         "J12": {
-            "puntos": 8,
-            "aciertos_1x2": 6,
+            "puntos": 7,
+            "aciertos_1x2": 5,
             "aciertos_exactos": 2,
             "bonus": 0,
             "ganador": false,
@@ -1032,14 +1032,6 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
-                },
-                "Espanyol_vs_Deportivo de A Coruña": {
-                    "id": 16421108,
-                    "pronostico": "2-2",
-                    "real": "0-0",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
                 },
                 "Osasuna_vs_Athletic": {
                     "id": 16421106,
@@ -1460,8 +1452,8 @@
             }
         },
         "J17": {
-            "puntos": 7,
-            "aciertos_1x2": 6,
+            "puntos": 8,
+            "aciertos_1x2": 7,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": true,
@@ -1535,6 +1527,14 @@
                     "id": 16462556,
                     "pronostico": "1-2",
                     "real": "0-3",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
+                },
+                "Athletic_vs_Betis": {
+                    "id": 16462550,
+                    "pronostico": "2-2",
+                    "real": "0-0",
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
