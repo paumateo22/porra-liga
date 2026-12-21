@@ -1,7 +1,7 @@
 {
     "clave": "J17",
     "jornada": 17,
-    "cerrada": false,
+    "cerrada": true,
     "resultado_jornada": {
         "ganadores": [
             {
@@ -19,7 +19,7 @@
                 "nombre": "Adrián"
             }
         ],
-        "ganador_seguro": false,
+        "ganador_seguro": true,
         "perdedor_seguro": true
     },
     "partidos": [
@@ -153,7 +153,7 @@
         "16462550": {
             "goles_local": 2,
             "goles_visitante": 1,
-            "estado": "inprogress"
+            "estado": "finished"
         }
     },
     "jugadores": [
