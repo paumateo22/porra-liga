@@ -2,11 +2,11 @@
     "participante": "álvaro",
     "nombre": "Álvaro",
     "insignias": [],
-    "puntos_totales": 77,
-    "puntos_partidos": 76,
+    "puntos_totales": 78,
+    "puntos_partidos": 77,
     "bonus_rendimiento": 2,
     "puntos_ganador_perdedor": -1,
-    "aciertos_1x2": 57,
+    "aciertos_1x2": 58,
     "aciertos_exactos": 19,
     "partidos_pronosticados": 125,
     "jornadas_jugadas": 13,
@@ -488,6 +488,14 @@
                     "acierto_exacto": false,
                     "puntos": 0
                 },
+                "Alavés_vs_Valencia": {
+                    "id": 16416334,
+                    "pronostico": "1-1",
+                    "real": "0-1",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
                 "Elche_vs_Real Madrid": {
                     "id": 16416342,
                     "pronostico": "3-0",
@@ -899,8 +907,8 @@
             }
         },
         "J12": {
-            "puntos": 11,
-            "aciertos_1x2": 6,
+            "puntos": 12,
+            "aciertos_1x2": 7,
             "aciertos_exactos": 4,
             "bonus": 0,
             "ganador": true,
@@ -921,6 +929,14 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
+                },
+                "Espanyol_vs_Deportivo de A Coruña": {
+                    "id": 16421108,
+                    "pronostico": "1-1",
+                    "real": "0-0",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
                 },
                 "Osasuna_vs_Athletic": {
                     "id": 16421106,

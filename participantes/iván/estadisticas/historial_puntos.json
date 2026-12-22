@@ -7,11 +7,11 @@
             "descripcion": "Mundial 2026"
         }
     ],
-    "puntos_totales": 123,
-    "puntos_partidos": 114,
+    "puntos_totales": 124,
+    "puntos_partidos": 115,
     "bonus_rendimiento": 2,
     "puntos_ganador_perdedor": 7,
-    "aciertos_1x2": 91,
+    "aciertos_1x2": 92,
     "aciertos_exactos": 23,
     "partidos_pronosticados": 172,
     "jornadas_jugadas": 18,
@@ -489,6 +489,14 @@
                     "id": 16416345,
                     "pronostico": "1-1",
                     "real": "2-1",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "Alavés_vs_Valencia": {
+                    "id": 16416334,
+                    "pronostico": "2-1",
+                    "real": "0-1",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
@@ -1002,8 +1010,8 @@
             }
         },
         "J12": {
-            "puntos": 7,
-            "aciertos_1x2": 5,
+            "puntos": 8,
+            "aciertos_1x2": 6,
             "aciertos_exactos": 2,
             "bonus": 0,
             "ganador": false,
@@ -1024,6 +1032,14 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
+                },
+                "Espanyol_vs_Deportivo de A Coruña": {
+                    "id": 16421108,
+                    "pronostico": "2-2",
+                    "real": "0-0",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
                 },
                 "Osasuna_vs_Athletic": {
                     "id": 16421106,
