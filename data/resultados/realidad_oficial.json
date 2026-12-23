@@ -2061,17 +2061,6 @@
             "estado": "notstarted"
         },
         {
-            "id": 16462634,
-            "local": "Valencia",
-            "visitante": "Málaga CF",
-            "id_escudo_local": 2828,
-            "id_escudo_visitante": 2830,
-            "fecha": "2027-01-09T18:30:00",
-            "goles_local": null,
-            "goles_visitante": null,
-            "estado": "notstarted"
-        },
-        {
             "id": 16462627,
             "local": "Real Madrid",
             "visitante": "Levante UD",
@@ -2099,6 +2088,17 @@
             "visitante": "Betis",
             "id_escudo_local": 2814,
             "id_escudo_visitante": 2816,
+            "fecha": "2027-01-10T16:15:00",
+            "goles_local": null,
+            "goles_visitante": null,
+            "estado": "notstarted"
+        },
+        {
+            "id": 16462634,
+            "local": "Valencia",
+            "visitante": "Málaga CF",
+            "id_escudo_local": 2828,
+            "id_escudo_visitante": 2830,
             "fecha": "2027-01-10T16:15:00",
             "goles_local": null,
             "goles_visitante": null,
