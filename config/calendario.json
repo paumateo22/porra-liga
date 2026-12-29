@@ -1559,12 +1559,20 @@
     ],
     "J20": [
         {
+            "id": 16462664,
+            "local": "Villarreal",
+            "visitante": "Alavés",
+            "id_escudo_local": 2819,
+            "id_escudo_visitante": 2885,
+            "fecha": "2027-01-16T14:00:00"
+        },
+        {
             "id": 16462637,
             "local": "Atlético",
             "visitante": "Real Sociedad",
             "id_escudo_local": 2836,
             "id_escudo_visitante": 2824,
-            "fecha": "2027-01-17T20:00:00"
+            "fecha": "2027-01-16T16:15:00"
         },
         {
             "id": 16462640,
@@ -1572,23 +1580,15 @@
             "visitante": "Deportivo de A Coruña",
             "id_escudo_local": 2816,
             "id_escudo_visitante": 2832,
-            "fecha": "2027-01-17T20:00:00"
+            "fecha": "2027-01-16T18:30:00"
         },
         {
-            "id": 16462643,
-            "local": "Celta",
-            "visitante": "Valencia",
-            "id_escudo_local": 2821,
-            "id_escudo_visitante": 2828,
-            "fecha": "2027-01-17T20:00:00"
-        },
-        {
-            "id": 16462646,
-            "local": "FC Barcelona",
-            "visitante": "Elche",
-            "id_escudo_local": 2817,
-            "id_escudo_visitante": 2846,
-            "fecha": "2027-01-17T20:00:00"
+            "id": 16462655,
+            "local": "Málaga CF",
+            "visitante": "Real Madrid",
+            "id_escudo_local": 2830,
+            "id_escudo_visitante": 2829,
+            "fecha": "2027-01-16T21:00:00"
         },
         {
             "id": 16462649,
@@ -1596,7 +1596,23 @@
             "visitante": "Athletic",
             "id_escudo_local": 2859,
             "id_escudo_visitante": 2825,
-            "fecha": "2027-01-17T20:00:00"
+            "fecha": "2027-01-17T14:00:00"
+        },
+        {
+            "id": 16462646,
+            "local": "FC Barcelona",
+            "visitante": "Elche",
+            "id_escudo_local": 2817,
+            "id_escudo_visitante": 2846,
+            "fecha": "2027-01-17T16:15:00"
+        },
+        {
+            "id": 16462661,
+            "local": "Rayo",
+            "visitante": "Sevilla",
+            "id_escudo_local": 2818,
+            "id_escudo_visitante": 2833,
+            "fecha": "2027-01-17T18:30:00"
         },
         {
             "id": 16462652,
@@ -1607,20 +1623,12 @@
             "fecha": "2027-01-17T20:00:00"
         },
         {
-            "id": 16462655,
-            "local": "Málaga CF",
-            "visitante": "Real Madrid",
-            "id_escudo_local": 2830,
-            "id_escudo_visitante": 2829,
-            "fecha": "2027-01-17T20:00:00"
-        },
-        {
-            "id": 16462661,
-            "local": "Rayo",
-            "visitante": "Sevilla",
-            "id_escudo_local": 2818,
-            "id_escudo_visitante": 2833,
-            "fecha": "2027-01-17T20:00:00"
+            "id": 16462643,
+            "local": "Celta",
+            "visitante": "Valencia",
+            "id_escudo_local": 2821,
+            "id_escudo_visitante": 2828,
+            "fecha": "2027-01-17T21:00:00"
         },
         {
             "id": 16462658,
@@ -1628,15 +1636,7 @@
             "visitante": "Osasuna",
             "id_escudo_local": 2835,
             "id_escudo_visitante": 2820,
-            "fecha": "2027-01-17T20:00:00"
-        },
-        {
-            "id": 16462664,
-            "local": "Villarreal",
-            "visitante": "Alavés",
-            "id_escudo_local": 2819,
-            "id_escudo_visitante": 2885,
-            "fecha": "2027-01-17T20:00:00"
+            "fecha": "2027-01-18T21:00:00"
         }
     ],
     "J21": [
