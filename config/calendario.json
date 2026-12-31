@@ -1559,6 +1559,14 @@
     ],
     "J20": [
         {
+            "id": 16462652,
+            "local": "Levante UD",
+            "visitante": "Espanyol",
+            "id_escudo_local": 2849,
+            "id_escudo_visitante": 2814,
+            "fecha": "2027-01-15T21:00:00"
+        },
+        {
             "id": 16462664,
             "local": "Villarreal",
             "visitante": "Alavés",
@@ -1613,14 +1621,6 @@
             "id_escudo_local": 2818,
             "id_escudo_visitante": 2833,
             "fecha": "2027-01-17T18:30:00"
-        },
-        {
-            "id": 16462652,
-            "local": "Levante UD",
-            "visitante": "Espanyol",
-            "id_escudo_local": 2849,
-            "id_escudo_visitante": 2814,
-            "fecha": "2027-01-17T20:00:00"
         },
         {
             "id": 16462643,
