@@ -1922,8 +1922,8 @@
             "id_escudo_local": 2849,
             "id_escudo_visitante": 2828,
             "fecha": "2027-01-02T16:15:00",
-            "goles_local": null,
-            "goles_visitante": null,
+            "goles_local": 0,
+            "goles_visitante": 0,
             "estado": "notstarted"
         },
         {
