@@ -2,12 +2,12 @@
     "participante": "carlos",
     "nombre": "Carlos",
     "insignias": [],
-    "puntos_totales": 75,
-    "puntos_partidos": 74,
+    "puntos_totales": 74,
+    "puntos_partidos": 73,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 1,
     "aciertos_1x2": 64,
-    "aciertos_exactos": 10,
+    "aciertos_exactos": 9,
     "partidos_pronosticados": 146,
     "jornadas_jugadas": 16,
     "jornadas_ganadas": 5,
@@ -1005,9 +1005,9 @@
             }
         },
         "J12": {
-            "puntos": 9,
-            "aciertos_1x2": 6,
-            "aciertos_exactos": 2,
+            "puntos": 7,
+            "aciertos_1x2": 5,
+            "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": true,
             "perdedor": false,
@@ -1027,14 +1027,6 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
-                },
-                "Valencia_vs_Real Madrid": {
-                    "id": 16421105,
-                    "pronostico": "0-3",
-                    "real": "0-3",
-                    "acierto_1x2": true,
-                    "acierto_exacto": true,
-                    "puntos": 2
                 },
                 "Elche_vs_Betis": {
                     "id": 16421102,
@@ -1219,8 +1211,8 @@
             }
         },
         "J18": {
-            "puntos": 2,
-            "aciertos_1x2": 1,
+            "puntos": 3,
+            "aciertos_1x2": 2,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": true,
@@ -1230,6 +1222,14 @@
                     "id": 16462594,
                     "pronostico": "0-2",
                     "real": "1-2",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
+                },
+                "Levante UD_vs_Valencia": {
+                    "id": 16462585,
+                    "pronostico": "2-2",
+                    "real": "0-0",
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1

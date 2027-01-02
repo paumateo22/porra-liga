@@ -7,15 +7,15 @@
             "descripcion": "Mundial 2026"
         }
     ],
-    "puntos_totales": 127,
-    "puntos_partidos": 116,
+    "puntos_totales": 124,
+    "puntos_partidos": 114,
     "bonus_rendimiento": 2,
-    "puntos_ganador_perdedor": 9,
-    "aciertos_1x2": 93,
-    "aciertos_exactos": 23,
+    "puntos_ganador_perdedor": 8,
+    "aciertos_1x2": 92,
+    "aciertos_exactos": 22,
     "partidos_pronosticados": 182,
     "jornadas_jugadas": 19,
-    "jornadas_ganadas": 10,
+    "jornadas_ganadas": 9,
     "jornadas_perdidas": 1,
     "punto_partida": 0,
     "por_jornada": {
@@ -1010,9 +1010,9 @@
             }
         },
         "J12": {
-            "puntos": 9,
-            "aciertos_1x2": 6,
-            "aciertos_exactos": 2,
+            "puntos": 7,
+            "aciertos_1x2": 5,
+            "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": true,
             "perdedor": false,
@@ -1040,14 +1040,6 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
-                },
-                "Valencia_vs_Real Madrid": {
-                    "id": 16421105,
-                    "pronostico": "0-3",
-                    "real": "0-3",
-                    "acierto_1x2": true,
-                    "acierto_exacto": true,
-                    "puntos": 2
                 },
                 "Elche_vs_Betis": {
                     "id": 16421102,
@@ -1542,11 +1534,11 @@
             }
         },
         "J18": {
-            "puntos": 2,
+            "puntos": 1,
             "aciertos_1x2": 1,
             "aciertos_exactos": 0,
             "bonus": 0,
-            "ganador": true,
+            "ganador": false,
             "perdedor": false,
             "detalle": {
                 "Rayo_vs_Atlético": {
@@ -1556,6 +1548,14 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
+                },
+                "Levante UD_vs_Valencia": {
+                    "id": 16462585,
+                    "pronostico": "1-2",
+                    "real": "0-0",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
                 }
             }
         },

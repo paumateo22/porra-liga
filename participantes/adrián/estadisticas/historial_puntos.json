@@ -989,8 +989,8 @@
             }
         },
         "J12": {
-            "puntos": 4,
-            "aciertos_1x2": 5,
+            "puntos": 3,
+            "aciertos_1x2": 4,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
@@ -1016,14 +1016,6 @@
                     "id": 16421108,
                     "pronostico": "1-1",
                     "real": "0-0",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
-                },
-                "Valencia_vs_Real Madrid": {
-                    "id": 16421105,
-                    "pronostico": "2-4",
-                    "real": "0-3",
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
@@ -1521,8 +1513,8 @@
             }
         },
         "J18": {
-            "puntos": 3,
-            "aciertos_1x2": 1,
+            "puntos": 4,
+            "aciertos_1x2": 2,
             "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": true,
@@ -1535,6 +1527,14 @@
                     "acierto_1x2": true,
                     "acierto_exacto": true,
                     "puntos": 2
+                },
+                "Levante UD_vs_Valencia": {
+                    "id": 16462585,
+                    "pronostico": "1-1",
+                    "real": "0-0",
+                    "acierto_1x2": true,
+                    "acierto_exacto": false,
+                    "puntos": 1
                 }
             }
         },

@@ -2,11 +2,11 @@
     "participante": "aitor",
     "nombre": "Aitor",
     "insignias": [],
-    "puntos_totales": 81,
-    "puntos_partidos": 81,
+    "puntos_totales": 80,
+    "puntos_partidos": 80,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 0,
-    "aciertos_1x2": 71,
+    "aciertos_1x2": 70,
     "aciertos_exactos": 10,
     "partidos_pronosticados": 140,
     "jornadas_jugadas": 15,
@@ -1005,8 +1005,8 @@
             }
         },
         "J12": {
-            "puntos": 6,
-            "aciertos_1x2": 5,
+            "puntos": 5,
+            "aciertos_1x2": 4,
             "aciertos_exactos": 2,
             "bonus": 0,
             "ganador": false,
@@ -1027,14 +1027,6 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
-                },
-                "Valencia_vs_Real Madrid": {
-                    "id": 16421105,
-                    "pronostico": "0-2",
-                    "real": "0-3",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
                 },
                 "Elche_vs_Betis": {
                     "id": 16421102,

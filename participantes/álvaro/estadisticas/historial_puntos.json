@@ -2,11 +2,11 @@
     "participante": "álvaro",
     "nombre": "Álvaro",
     "insignias": [],
-    "puntos_totales": 75,
-    "puntos_partidos": 75,
+    "puntos_totales": 74,
+    "puntos_partidos": 74,
     "bonus_rendimiento": 2,
     "puntos_ganador_perdedor": -2,
-    "aciertos_1x2": 57,
+    "aciertos_1x2": 56,
     "aciertos_exactos": 18,
     "partidos_pronosticados": 134,
     "jornadas_jugadas": 14,
@@ -907,8 +907,8 @@
             }
         },
         "J12": {
-            "puntos": 10,
-            "aciertos_1x2": 6,
+            "puntos": 9,
+            "aciertos_1x2": 5,
             "aciertos_exactos": 3,
             "bonus": 0,
             "ganador": true,
@@ -934,14 +934,6 @@
                     "id": 16421108,
                     "pronostico": "1-1",
                     "real": "0-0",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
-                },
-                "Valencia_vs_Real Madrid": {
-                    "id": 16421105,
-                    "pronostico": "0-2",
-                    "real": "0-3",
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
@@ -1143,7 +1135,16 @@
             "bonus": 0,
             "ganador": false,
             "perdedor": true,
-            "detalle": {}
+            "detalle": {
+                "Levante UD_vs_Valencia": {
+                    "id": 16462585,
+                    "pronostico": "2-3",
+                    "real": "0-0",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                }
+            }
         }
     }
 }
