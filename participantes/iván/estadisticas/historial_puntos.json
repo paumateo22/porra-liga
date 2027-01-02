@@ -7,16 +7,16 @@
             "descripcion": "Mundial 2026"
         }
     ],
-    "puntos_totales": 119,
+    "puntos_totales": 118,
     "puntos_partidos": 110,
     "bonus_rendimiento": 2,
-    "puntos_ganador_perdedor": 7,
+    "puntos_ganador_perdedor": 6,
     "aciertos_1x2": 89,
     "aciertos_exactos": 21,
     "partidos_pronosticados": 182,
     "jornadas_jugadas": 19,
     "jornadas_ganadas": 8,
-    "jornadas_perdidas": 1,
+    "jornadas_perdidas": 2,
     "punto_partida": 0,
     "por_jornada": {
         "J01": {
@@ -1510,12 +1510,12 @@
             }
         },
         "J18": {
-            "puntos": 1,
+            "puntos": 0,
             "aciertos_1x2": 1,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
-            "perdedor": false,
+            "perdedor": true,
             "detalle": {
                 "Rayo_vs_Atlético": {
                     "id": 16462594,
@@ -1536,7 +1536,7 @@
                 "Real Sociedad_vs_Osasuna": {
                     "id": 16462600,
                     "pronostico": "3-1",
-                    "real": "0-1",
+                    "real": "1-1",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
