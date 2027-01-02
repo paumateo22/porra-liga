@@ -2,15 +2,15 @@
     "participante": "carlos",
     "nombre": "Carlos",
     "insignias": [],
-    "puntos_totales": 72,
+    "puntos_totales": 73,
     "puntos_partidos": 73,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": -1,
+    "puntos_ganador_perdedor": 0,
     "aciertos_1x2": 63,
     "aciertos_exactos": 10,
-    "partidos_pronosticados": 136,
-    "jornadas_jugadas": 15,
-    "jornadas_ganadas": 3,
+    "partidos_pronosticados": 146,
+    "jornadas_jugadas": 16,
+    "jornadas_ganadas": 4,
     "jornadas_perdidas": 4,
     "punto_partida": 0,
     "por_jornada": {
@@ -1005,11 +1005,11 @@
             }
         },
         "J12": {
-            "puntos": 8,
+            "puntos": 9,
             "aciertos_1x2": 6,
             "aciertos_exactos": 2,
             "bonus": 0,
-            "ganador": false,
+            "ganador": true,
             "perdedor": false,
             "detalle": {
                 "Málaga CF_vs_Real Racing Club": {
@@ -1027,14 +1027,6 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
-                },
-                "Osasuna_vs_Athletic": {
-                    "id": 16421106,
-                    "pronostico": "1-2",
-                    "real": "1-1",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
                 },
                 "Valencia_vs_Real Madrid": {
                     "id": 16421105,
@@ -1220,6 +1212,24 @@
                     "id": 16462550,
                     "pronostico": "1-2",
                     "real": "2-1",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                }
+            }
+        },
+        "J18": {
+            "puntos": 0,
+            "aciertos_1x2": 0,
+            "aciertos_exactos": 0,
+            "bonus": 0,
+            "ganador": false,
+            "perdedor": false,
+            "detalle": {
+                "Rayo_vs_Atlético": {
+                    "id": 16462594,
+                    "pronostico": "0-2",
+                    "real": "0-0",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0

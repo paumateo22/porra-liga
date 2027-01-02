@@ -7,15 +7,15 @@
             "descripcion": "Liga 2023/24"
         }
     ],
-    "puntos_totales": 108,
+    "puntos_totales": 109,
     "puntos_partidos": 104,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": 4,
+    "puntos_ganador_perdedor": 5,
     "aciertos_1x2": 85,
     "aciertos_exactos": 19,
-    "partidos_pronosticados": 172,
-    "jornadas_jugadas": 18,
-    "jornadas_ganadas": 7,
+    "partidos_pronosticados": 182,
+    "jornadas_jugadas": 19,
+    "jornadas_ganadas": 8,
     "jornadas_perdidas": 3,
     "punto_partida": 0,
     "por_jornada": {
@@ -1010,11 +1010,11 @@
             }
         },
         "J12": {
-            "puntos": 7,
+            "puntos": 8,
             "aciertos_1x2": 6,
             "aciertos_exactos": 1,
             "bonus": 0,
-            "ganador": false,
+            "ganador": true,
             "perdedor": false,
             "detalle": {
                 "Sevilla_vs_Alavés": {
@@ -1040,14 +1040,6 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
-                },
-                "Osasuna_vs_Athletic": {
-                    "id": 16421106,
-                    "pronostico": "1-2",
-                    "real": "1-1",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
                 },
                 "Valencia_vs_Real Madrid": {
                     "id": 16421105,
@@ -1543,6 +1535,24 @@
                     "id": 16462550,
                     "pronostico": "1-1",
                     "real": "2-1",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                }
+            }
+        },
+        "J18": {
+            "puntos": 0,
+            "aciertos_1x2": 0,
+            "aciertos_exactos": 0,
+            "bonus": 0,
+            "ganador": false,
+            "perdedor": false,
+            "detalle": {
+                "Rayo_vs_Atlético": {
+                    "id": 16462594,
+                    "pronostico": "0-2",
+                    "real": "0-0",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
