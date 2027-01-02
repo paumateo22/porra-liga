@@ -2,11 +2,11 @@
     "participante": "adrián",
     "nombre": "Adrián",
     "insignias": [],
-    "puntos_totales": 97,
-    "puntos_partidos": 96,
+    "puntos_totales": 98,
+    "puntos_partidos": 97,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 1,
-    "aciertos_1x2": 84,
+    "aciertos_1x2": 85,
     "aciertos_exactos": 12,
     "partidos_pronosticados": 180,
     "jornadas_jugadas": 19,
@@ -1521,8 +1521,8 @@
             }
         },
         "J18": {
-            "puntos": 0,
-            "aciertos_1x2": 0,
+            "puntos": 1,
+            "aciertos_1x2": 1,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
@@ -1531,10 +1531,10 @@
                 "Rayo_vs_Atlético": {
                     "id": 16462594,
                     "pronostico": "1-2",
-                    "real": "0-0",
-                    "acierto_1x2": false,
+                    "real": "0-1",
+                    "acierto_1x2": true,
                     "acierto_exacto": false,
-                    "puntos": 0
+                    "puntos": 1
                 }
             }
         },
