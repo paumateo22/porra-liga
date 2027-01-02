@@ -1913,7 +1913,7 @@
             "fecha": "2027-01-02T14:00:00",
             "goles_local": 1,
             "goles_visitante": 2,
-            "estado": "inprogress"
+            "estado": "finished"
         },
         {
             "id": 16462585,
