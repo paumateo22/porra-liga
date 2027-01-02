@@ -2,16 +2,16 @@
     "participante": "adrián",
     "nombre": "Adrián",
     "insignias": [],
-    "puntos_totales": 98,
+    "puntos_totales": 99,
     "puntos_partidos": 96,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": 2,
+    "puntos_ganador_perdedor": 3,
     "aciertos_1x2": 83,
     "aciertos_exactos": 13,
     "partidos_pronosticados": 180,
     "jornadas_jugadas": 19,
     "jornadas_ganadas": 7,
-    "jornadas_perdidas": 5,
+    "jornadas_perdidas": 4,
     "punto_partida": 0,
     "por_jornada": {
         "J01": {
@@ -973,12 +973,12 @@
             }
         },
         "J12": {
-            "puntos": 3,
+            "puntos": 4,
             "aciertos_1x2": 4,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
-            "perdedor": true,
+            "perdedor": false,
             "detalle": {
                 "Sevilla_vs_Alavés": {
                     "id": 16421109,
@@ -1003,14 +1003,6 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
-                },
-                "Elche_vs_Betis": {
-                    "id": 16421102,
-                    "pronostico": "2-2",
-                    "real": "0-2",
-                    "acierto_1x2": false,
-                    "acierto_exacto": false,
-                    "puntos": 0
                 },
                 "Real Sociedad_vs_Rayo": {
                     "id": 16421107,
@@ -1519,6 +1511,14 @@
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
+                },
+                "Real Sociedad_vs_Osasuna": {
+                    "id": 16462600,
+                    "pronostico": "2-0",
+                    "real": "0-0",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
                 }
             }
         },

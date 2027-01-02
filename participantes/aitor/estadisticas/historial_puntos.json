@@ -2,12 +2,12 @@
     "participante": "aitor",
     "nombre": "Aitor",
     "insignias": [],
-    "puntos_totales": 78,
-    "puntos_partidos": 78,
+    "puntos_totales": 76,
+    "puntos_partidos": 76,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 0,
-    "aciertos_1x2": 69,
-    "aciertos_exactos": 9,
+    "aciertos_1x2": 68,
+    "aciertos_exactos": 8,
     "partidos_pronosticados": 140,
     "jornadas_jugadas": 15,
     "jornadas_ganadas": 5,
@@ -989,9 +989,9 @@
             }
         },
         "J12": {
-            "puntos": 5,
-            "aciertos_1x2": 4,
-            "aciertos_exactos": 2,
+            "puntos": 3,
+            "aciertos_1x2": 3,
+            "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": false,
             "perdedor": true,
@@ -1011,14 +1011,6 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
-                },
-                "Elche_vs_Betis": {
-                    "id": 16421102,
-                    "pronostico": "0-2",
-                    "real": "0-2",
-                    "acierto_1x2": true,
-                    "acierto_exacto": true,
-                    "puntos": 2
                 },
                 "Real Sociedad_vs_Rayo": {
                     "id": 16421107,

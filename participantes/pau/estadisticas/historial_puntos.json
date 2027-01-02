@@ -7,16 +7,16 @@
             "descripcion": "Liga 2023/24"
         }
     ],
-    "puntos_totales": 108,
-    "puntos_partidos": 103,
+    "puntos_totales": 105,
+    "puntos_partidos": 102,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": 5,
-    "aciertos_1x2": 84,
+    "puntos_ganador_perdedor": 3,
+    "aciertos_1x2": 83,
     "aciertos_exactos": 19,
     "partidos_pronosticados": 182,
     "jornadas_jugadas": 19,
-    "jornadas_ganadas": 8,
-    "jornadas_perdidas": 3,
+    "jornadas_ganadas": 7,
+    "jornadas_perdidas": 4,
     "punto_partida": 0,
     "por_jornada": {
         "J01": {
@@ -994,11 +994,11 @@
             }
         },
         "J12": {
-            "puntos": 7,
-            "aciertos_1x2": 5,
+            "puntos": 5,
+            "aciertos_1x2": 4,
             "aciertos_exactos": 1,
             "bonus": 0,
-            "ganador": true,
+            "ganador": false,
             "perdedor": false,
             "detalle": {
                 "Sevilla_vs_Alavés": {
@@ -1021,14 +1021,6 @@
                     "id": 16421108,
                     "pronostico": "2-2",
                     "real": "0-0",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
-                },
-                "Elche_vs_Betis": {
-                    "id": 16421102,
-                    "pronostico": "1-2",
-                    "real": "0-2",
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
@@ -1518,12 +1510,12 @@
             }
         },
         "J18": {
-            "puntos": 1,
+            "puntos": 0,
             "aciertos_1x2": 1,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
-            "perdedor": false,
+            "perdedor": true,
             "detalle": {
                 "Rayo_vs_Atlético": {
                     "id": 16462594,
@@ -1536,6 +1528,14 @@
                 "Levante UD_vs_Valencia": {
                     "id": 16462585,
                     "pronostico": "1-2",
+                    "real": "0-0",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "Real Sociedad_vs_Osasuna": {
+                    "id": 16462600,
+                    "pronostico": "2-1",
                     "real": "0-0",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
