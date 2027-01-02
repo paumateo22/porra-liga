@@ -2,16 +2,16 @@
     "participante": "álvaro",
     "nombre": "Álvaro",
     "insignias": [],
-    "puntos_totales": 76,
+    "puntos_totales": 75,
     "puntos_partidos": 75,
     "bonus_rendimiento": 2,
-    "puntos_ganador_perdedor": -1,
+    "puntos_ganador_perdedor": -2,
     "aciertos_1x2": 57,
     "aciertos_exactos": 18,
-    "partidos_pronosticados": 125,
-    "jornadas_jugadas": 13,
+    "partidos_pronosticados": 134,
+    "jornadas_jugadas": 14,
     "jornadas_ganadas": 2,
-    "jornadas_perdidas": 3,
+    "jornadas_perdidas": 4,
     "punto_partida": 0,
     "por_jornada": {
         "J01": {
@@ -1135,6 +1135,15 @@
                     "puntos": 1
                 }
             }
+        },
+        "J18": {
+            "puntos": -1,
+            "aciertos_1x2": 0,
+            "aciertos_exactos": 0,
+            "bonus": 0,
+            "ganador": false,
+            "perdedor": true,
+            "detalle": {}
         }
     }
 }

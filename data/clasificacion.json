@@ -1,6 +1,6 @@
 {
     "competicion": "LaLiga 2026-27",
-    "generado": "2027-01-02T15:58:08",
+    "generado": "2027-01-02T16:01:16",
     "jornadas_calculadas": [
         "J01",
         "J02",
@@ -38,15 +38,15 @@
                     "descripcion": "Mundial 2026"
                 }
             ],
-            "puntos_totales": 126,
+            "puntos_totales": 127,
             "puntos_partidos": 116,
             "bonus_rendimiento": 2,
-            "puntos_ganador_perdedor": 8,
+            "puntos_ganador_perdedor": 9,
             "aciertos_1x2": 93,
             "aciertos_exactos": 23,
             "partidos_pronosticados": 182,
             "jornadas_jugadas": 19,
-            "jornadas_ganadas": 9,
+            "jornadas_ganadas": 10,
             "jornadas_perdidas": 1,
             "punto_partida": 0,
             "por_jornada": {
@@ -187,11 +187,11 @@
                     "perdedor": false
                 },
                 "J18": {
-                    "puntos": 1,
+                    "puntos": 2,
                     "aciertos_1x2": 1,
                     "aciertos_exactos": 0,
                     "bonus": 0,
-                    "ganador": false,
+                    "ganador": true,
                     "perdedor": false
                 },
                 "J23": {
@@ -214,15 +214,15 @@
                     "descripcion": "Liga 2023/24"
                 }
             ],
-            "puntos_totales": 110,
+            "puntos_totales": 111,
             "puntos_partidos": 105,
             "bonus_rendimiento": 0,
-            "puntos_ganador_perdedor": 5,
+            "puntos_ganador_perdedor": 6,
             "aciertos_1x2": 86,
             "aciertos_exactos": 19,
             "partidos_pronosticados": 182,
             "jornadas_jugadas": 19,
-            "jornadas_ganadas": 8,
+            "jornadas_ganadas": 9,
             "jornadas_perdidas": 3,
             "punto_partida": 0,
             "por_jornada": {
@@ -363,11 +363,11 @@
                     "perdedor": false
                 },
                 "J18": {
-                    "puntos": 1,
+                    "puntos": 2,
                     "aciertos_1x2": 1,
                     "aciertos_exactos": 0,
                     "bonus": 0,
-                    "ganador": false,
+                    "ganador": true,
                     "perdedor": false
                 },
                 "J23": {
@@ -385,15 +385,15 @@
             "slug": "adrián",
             "nombre": "Adrián",
             "insignias": [],
-            "puntos_totales": 99,
+            "puntos_totales": 100,
             "puntos_partidos": 98,
             "bonus_rendimiento": 0,
-            "puntos_ganador_perdedor": 1,
+            "puntos_ganador_perdedor": 2,
             "aciertos_1x2": 85,
             "aciertos_exactos": 13,
             "partidos_pronosticados": 180,
             "jornadas_jugadas": 19,
-            "jornadas_ganadas": 6,
+            "jornadas_ganadas": 7,
             "jornadas_perdidas": 5,
             "punto_partida": 0,
             "por_jornada": {
@@ -534,11 +534,11 @@
                     "perdedor": true
                 },
                 "J18": {
-                    "puntos": 2,
+                    "puntos": 3,
                     "aciertos_1x2": 1,
                     "aciertos_exactos": 1,
                     "bonus": 0,
-                    "ganador": false,
+                    "ganador": true,
                     "perdedor": false
                 },
                 "J23": {
@@ -692,141 +692,18 @@
         },
         {
             "puesto": 5,
-            "slug": "álvaro",
-            "nombre": "Álvaro",
-            "insignias": [],
-            "puntos_totales": 76,
-            "puntos_partidos": 75,
-            "bonus_rendimiento": 2,
-            "puntos_ganador_perdedor": -1,
-            "aciertos_1x2": 57,
-            "aciertos_exactos": 18,
-            "partidos_pronosticados": 125,
-            "jornadas_jugadas": 13,
-            "jornadas_ganadas": 2,
-            "jornadas_perdidas": 3,
-            "punto_partida": 0,
-            "por_jornada": {
-                "J01": {
-                    "puntos": 6,
-                    "aciertos_1x2": 5,
-                    "aciertos_exactos": 1,
-                    "bonus": 0,
-                    "ganador": false,
-                    "perdedor": false
-                },
-                "J02": {
-                    "puntos": 5,
-                    "aciertos_1x2": 4,
-                    "aciertos_exactos": 1,
-                    "bonus": 0,
-                    "ganador": false,
-                    "perdedor": false
-                },
-                "J03": {
-                    "puntos": 2,
-                    "aciertos_1x2": 3,
-                    "aciertos_exactos": 0,
-                    "bonus": 0,
-                    "ganador": false,
-                    "perdedor": true
-                },
-                "J04": {
-                    "puntos": 5,
-                    "aciertos_1x2": 3,
-                    "aciertos_exactos": 2,
-                    "bonus": 0,
-                    "ganador": false,
-                    "perdedor": false
-                },
-                "J05": {
-                    "puntos": 6,
-                    "aciertos_1x2": 5,
-                    "aciertos_exactos": 1,
-                    "bonus": 0,
-                    "ganador": false,
-                    "perdedor": false
-                },
-                "J06": {
-                    "puntos": 5,
-                    "aciertos_1x2": 4,
-                    "aciertos_exactos": 1,
-                    "bonus": 0,
-                    "ganador": false,
-                    "perdedor": false
-                },
-                "J07": {
-                    "puntos": 7,
-                    "aciertos_1x2": 4,
-                    "aciertos_exactos": 3,
-                    "bonus": 0,
-                    "ganador": false,
-                    "perdedor": false
-                },
-                "J08": {
-                    "puntos": 7,
-                    "aciertos_1x2": 6,
-                    "aciertos_exactos": 1,
-                    "bonus": 0,
-                    "ganador": false,
-                    "perdedor": false
-                },
-                "J09": {
-                    "puntos": 13,
-                    "aciertos_1x2": 8,
-                    "aciertos_exactos": 2,
-                    "bonus": 2,
-                    "ganador": true,
-                    "perdedor": false
-                },
-                "J11": {
-                    "puntos": 3,
-                    "aciertos_1x2": 3,
-                    "aciertos_exactos": 1,
-                    "bonus": 0,
-                    "ganador": false,
-                    "perdedor": true
-                },
-                "J12": {
-                    "puntos": 10,
-                    "aciertos_1x2": 6,
-                    "aciertos_exactos": 3,
-                    "bonus": 0,
-                    "ganador": true,
-                    "perdedor": false
-                },
-                "J13": {
-                    "puntos": 3,
-                    "aciertos_1x2": 3,
-                    "aciertos_exactos": 1,
-                    "bonus": 0,
-                    "ganador": false,
-                    "perdedor": true
-                },
-                "J14": {
-                    "puntos": 4,
-                    "aciertos_1x2": 3,
-                    "aciertos_exactos": 1,
-                    "bonus": 0,
-                    "ganador": false,
-                    "perdedor": false
-                }
-            }
-        },
-        {
-            "puesto": 6,
             "slug": "carlos",
             "nombre": "Carlos",
             "insignias": [],
-            "puntos_totales": 74,
+            "puntos_totales": 75,
             "puntos_partidos": 74,
             "bonus_rendimiento": 0,
-            "puntos_ganador_perdedor": 0,
+            "puntos_ganador_perdedor": 1,
             "aciertos_1x2": 64,
             "aciertos_exactos": 10,
             "partidos_pronosticados": 146,
             "jornadas_jugadas": 16,
-            "jornadas_ganadas": 4,
+            "jornadas_ganadas": 5,
             "jornadas_perdidas": 4,
             "punto_partida": 0,
             "por_jornada": {
@@ -943,11 +820,11 @@
                     "perdedor": false
                 },
                 "J18": {
-                    "puntos": 1,
+                    "puntos": 2,
                     "aciertos_1x2": 1,
                     "aciertos_exactos": 0,
                     "bonus": 0,
-                    "ganador": false,
+                    "ganador": true,
                     "perdedor": false
                 },
                 "J23": {
@@ -957,6 +834,137 @@
                     "bonus": 0,
                     "ganador": false,
                     "perdedor": false
+                }
+            }
+        },
+        {
+            "puesto": 6,
+            "slug": "álvaro",
+            "nombre": "Álvaro",
+            "insignias": [],
+            "puntos_totales": 75,
+            "puntos_partidos": 75,
+            "bonus_rendimiento": 2,
+            "puntos_ganador_perdedor": -2,
+            "aciertos_1x2": 57,
+            "aciertos_exactos": 18,
+            "partidos_pronosticados": 134,
+            "jornadas_jugadas": 14,
+            "jornadas_ganadas": 2,
+            "jornadas_perdidas": 4,
+            "punto_partida": 0,
+            "por_jornada": {
+                "J01": {
+                    "puntos": 6,
+                    "aciertos_1x2": 5,
+                    "aciertos_exactos": 1,
+                    "bonus": 0,
+                    "ganador": false,
+                    "perdedor": false
+                },
+                "J02": {
+                    "puntos": 5,
+                    "aciertos_1x2": 4,
+                    "aciertos_exactos": 1,
+                    "bonus": 0,
+                    "ganador": false,
+                    "perdedor": false
+                },
+                "J03": {
+                    "puntos": 2,
+                    "aciertos_1x2": 3,
+                    "aciertos_exactos": 0,
+                    "bonus": 0,
+                    "ganador": false,
+                    "perdedor": true
+                },
+                "J04": {
+                    "puntos": 5,
+                    "aciertos_1x2": 3,
+                    "aciertos_exactos": 2,
+                    "bonus": 0,
+                    "ganador": false,
+                    "perdedor": false
+                },
+                "J05": {
+                    "puntos": 6,
+                    "aciertos_1x2": 5,
+                    "aciertos_exactos": 1,
+                    "bonus": 0,
+                    "ganador": false,
+                    "perdedor": false
+                },
+                "J06": {
+                    "puntos": 5,
+                    "aciertos_1x2": 4,
+                    "aciertos_exactos": 1,
+                    "bonus": 0,
+                    "ganador": false,
+                    "perdedor": false
+                },
+                "J07": {
+                    "puntos": 7,
+                    "aciertos_1x2": 4,
+                    "aciertos_exactos": 3,
+                    "bonus": 0,
+                    "ganador": false,
+                    "perdedor": false
+                },
+                "J08": {
+                    "puntos": 7,
+                    "aciertos_1x2": 6,
+                    "aciertos_exactos": 1,
+                    "bonus": 0,
+                    "ganador": false,
+                    "perdedor": false
+                },
+                "J09": {
+                    "puntos": 13,
+                    "aciertos_1x2": 8,
+                    "aciertos_exactos": 2,
+                    "bonus": 2,
+                    "ganador": true,
+                    "perdedor": false
+                },
+                "J11": {
+                    "puntos": 3,
+                    "aciertos_1x2": 3,
+                    "aciertos_exactos": 1,
+                    "bonus": 0,
+                    "ganador": false,
+                    "perdedor": true
+                },
+                "J12": {
+                    "puntos": 10,
+                    "aciertos_1x2": 6,
+                    "aciertos_exactos": 3,
+                    "bonus": 0,
+                    "ganador": true,
+                    "perdedor": false
+                },
+                "J13": {
+                    "puntos": 3,
+                    "aciertos_1x2": 3,
+                    "aciertos_exactos": 1,
+                    "bonus": 0,
+                    "ganador": false,
+                    "perdedor": true
+                },
+                "J14": {
+                    "puntos": 4,
+                    "aciertos_1x2": 3,
+                    "aciertos_exactos": 1,
+                    "bonus": 0,
+                    "ganador": false,
+                    "perdedor": false
+                },
+                "J18": {
+                    "puntos": -1,
+                    "aciertos_1x2": 0,
+                    "aciertos_exactos": 0,
+                    "bonus": 0,
+                    "ganador": false,
+                    "perdedor": true
                 }
             }
         },

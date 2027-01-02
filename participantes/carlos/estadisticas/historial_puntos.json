@@ -2,15 +2,15 @@
     "participante": "carlos",
     "nombre": "Carlos",
     "insignias": [],
-    "puntos_totales": 74,
+    "puntos_totales": 75,
     "puntos_partidos": 74,
     "bonus_rendimiento": 0,
-    "puntos_ganador_perdedor": 0,
+    "puntos_ganador_perdedor": 1,
     "aciertos_1x2": 64,
     "aciertos_exactos": 10,
     "partidos_pronosticados": 146,
     "jornadas_jugadas": 16,
-    "jornadas_ganadas": 4,
+    "jornadas_ganadas": 5,
     "jornadas_perdidas": 4,
     "punto_partida": 0,
     "por_jornada": {
@@ -1219,11 +1219,11 @@
             }
         },
         "J18": {
-            "puntos": 1,
+            "puntos": 2,
             "aciertos_1x2": 1,
             "aciertos_exactos": 0,
             "bonus": 0,
-            "ganador": false,
+            "ganador": true,
             "perdedor": false,
             "detalle": {
                 "Rayo_vs_Atlético": {

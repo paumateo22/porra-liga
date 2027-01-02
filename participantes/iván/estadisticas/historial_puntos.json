@@ -7,15 +7,15 @@
             "descripcion": "Mundial 2026"
         }
     ],
-    "puntos_totales": 126,
+    "puntos_totales": 127,
     "puntos_partidos": 116,
     "bonus_rendimiento": 2,
-    "puntos_ganador_perdedor": 8,
+    "puntos_ganador_perdedor": 9,
     "aciertos_1x2": 93,
     "aciertos_exactos": 23,
     "partidos_pronosticados": 182,
     "jornadas_jugadas": 19,
-    "jornadas_ganadas": 9,
+    "jornadas_ganadas": 10,
     "jornadas_perdidas": 1,
     "punto_partida": 0,
     "por_jornada": {
@@ -1542,11 +1542,11 @@
             }
         },
         "J18": {
-            "puntos": 1,
+            "puntos": 2,
             "aciertos_1x2": 1,
             "aciertos_exactos": 0,
             "bonus": 0,
-            "ganador": false,
+            "ganador": true,
             "perdedor": false,
             "detalle": {
                 "Rayo_vs_Atlético": {
