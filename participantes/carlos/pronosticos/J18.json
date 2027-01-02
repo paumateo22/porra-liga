@@ -1,0 +1,89 @@
+{
+    "participante": "carlos",
+    "nombre": "Carlos",
+    "jornada": 18,
+    "generado": "2027-01-02T10:52:02",
+    "ingerido": "2027-01-02T12:10:42",
+    "predicciones": [
+        {
+            "id": 16462594,
+            "local": "Rayo",
+            "visitante": "Atlético",
+            "fecha": "2027-01-02T14:00:00",
+            "goles_local": 0,
+            "goles_visitante": 2
+        },
+        {
+            "id": 16462585,
+            "local": "Levante UD",
+            "visitante": "Valencia",
+            "fecha": "2027-01-02T16:15:00",
+            "goles_local": 2,
+            "goles_visitante": 2
+        },
+        {
+            "id": 16462600,
+            "local": "Real Sociedad",
+            "visitante": "Osasuna",
+            "fecha": "2027-01-02T18:30:00",
+            "goles_local": 3,
+            "goles_visitante": 1
+        },
+        {
+            "id": 16462582,
+            "local": "Espanyol",
+            "visitante": "FC Barcelona",
+            "fecha": "2027-01-02T21:00:00",
+            "goles_local": 1,
+            "goles_visitante": 3
+        },
+        {
+            "id": 16462603,
+            "local": "Villarreal",
+            "visitante": "Sevilla",
+            "fecha": "2027-01-03T14:00:00",
+            "goles_local": 1,
+            "goles_visitante": 1
+        },
+        {
+            "id": 16462597,
+            "local": "Real Madrid",
+            "visitante": "Getafe",
+            "fecha": "2027-01-03T16:15:00",
+            "goles_local": 3,
+            "goles_visitante": 0
+        },
+        {
+            "id": 16462588,
+            "local": "Málaga CF",
+            "visitante": "Elche",
+            "fecha": "2027-01-03T18:30:00",
+            "goles_local": 1,
+            "goles_visitante": 2
+        },
+        {
+            "id": 16462591,
+            "local": "Real Racing Club",
+            "visitante": "Athletic",
+            "fecha": "2027-01-03T18:30:00",
+            "goles_local": 0,
+            "goles_visitante": 1
+        },
+        {
+            "id": 16462579,
+            "local": "Celta",
+            "visitante": "Deportivo de A Coruña",
+            "fecha": "2027-01-03T21:00:00",
+            "goles_local": 2,
+            "goles_visitante": 2
+        },
+        {
+            "id": 16462576,
+            "local": "Betis",
+            "visitante": "Alavés",
+            "fecha": "2027-01-04T21:00:00",
+            "goles_local": 3,
+            "goles_visitante": 2
+        }
+    ]
+}
