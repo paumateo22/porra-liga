@@ -7,11 +7,11 @@
             "descripcion": "Mundial 2026"
         }
     ],
-    "puntos_totales": 117,
-    "puntos_partidos": 109,
+    "puntos_totales": 118,
+    "puntos_partidos": 110,
     "bonus_rendimiento": 2,
     "puntos_ganador_perdedor": 6,
-    "aciertos_1x2": 88,
+    "aciertos_1x2": 89,
     "aciertos_exactos": 21,
     "partidos_pronosticados": 182,
     "jornadas_jugadas": 19,
@@ -1502,8 +1502,8 @@
             }
         },
         "J18": {
-            "puntos": 0,
-            "aciertos_1x2": 1,
+            "puntos": 1,
+            "aciertos_1x2": 2,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
@@ -1536,10 +1536,10 @@
                 "Espanyol_vs_FC Barcelona": {
                     "id": 16462582,
                     "pronostico": "0-3",
-                    "real": "0-0",
-                    "acierto_1x2": false,
+                    "real": "0-1",
+                    "acierto_1x2": true,
                     "acierto_exacto": false,
-                    "puntos": 0
+                    "puntos": 1
                 }
             }
         },

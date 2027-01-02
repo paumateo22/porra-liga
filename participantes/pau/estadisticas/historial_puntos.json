@@ -7,11 +7,11 @@
             "descripcion": "Liga 2023/24"
         }
     ],
-    "puntos_totales": 105,
-    "puntos_partidos": 102,
+    "puntos_totales": 106,
+    "puntos_partidos": 103,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 3,
-    "aciertos_1x2": 83,
+    "aciertos_1x2": 84,
     "aciertos_exactos": 19,
     "partidos_pronosticados": 182,
     "jornadas_jugadas": 19,
@@ -1502,8 +1502,8 @@
             }
         },
         "J18": {
-            "puntos": 0,
-            "aciertos_1x2": 1,
+            "puntos": 1,
+            "aciertos_1x2": 2,
             "aciertos_exactos": 0,
             "bonus": 0,
             "ganador": false,
@@ -1536,10 +1536,10 @@
                 "Espanyol_vs_FC Barcelona": {
                     "id": 16462582,
                     "pronostico": "0-3",
-                    "real": "0-0",
-                    "acierto_1x2": false,
+                    "real": "0-1",
+                    "acierto_1x2": true,
                     "acierto_exacto": false,
-                    "puntos": 0
+                    "puntos": 1
                 }
             }
         },

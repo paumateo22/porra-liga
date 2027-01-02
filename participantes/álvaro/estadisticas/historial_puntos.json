@@ -2,11 +2,11 @@
     "participante": "álvaro",
     "nombre": "Álvaro",
     "insignias": [],
-    "puntos_totales": 75,
-    "puntos_partidos": 75,
+    "puntos_totales": 76,
+    "puntos_partidos": 76,
     "bonus_rendimiento": 2,
     "puntos_ganador_perdedor": -2,
-    "aciertos_1x2": 56,
+    "aciertos_1x2": 57,
     "aciertos_exactos": 19,
     "partidos_pronosticados": 134,
     "jornadas_jugadas": 14,
@@ -1097,8 +1097,8 @@
             }
         },
         "J18": {
-            "puntos": 1,
-            "aciertos_1x2": 1,
+            "puntos": 2,
+            "aciertos_1x2": 2,
             "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": false,
@@ -1123,10 +1123,10 @@
                 "Espanyol_vs_FC Barcelona": {
                     "id": 16462582,
                     "pronostico": "0-2",
-                    "real": "0-0",
-                    "acierto_1x2": false,
+                    "real": "0-1",
+                    "acierto_1x2": true,
                     "acierto_exacto": false,
-                    "puntos": 0
+                    "puntos": 1
                 }
             }
         }
