@@ -15,14 +15,6 @@
         ],
         "perdedores": [
             {
-                "slug": "iván",
-                "nombre": "Iván"
-            },
-            {
-                "slug": "pau",
-                "nombre": "Pau"
-            },
-            {
                 "slug": "álvaro",
                 "nombre": "Álvaro"
             }
@@ -125,7 +117,7 @@
         },
         "16462600": {
             "goles_local": 0,
-            "goles_visitante": 0,
+            "goles_visitante": 1,
             "estado": "inprogress"
         },
         "16462582": {
@@ -245,8 +237,8 @@
             "bonus": 0,
             "elegible": true,
             "ganador": false,
-            "perdedor": true,
-            "puntos": 0,
+            "perdedor": false,
+            "puntos": 1,
             "pronosticados": 10,
             "predicciones": {
                 "16462594": {
@@ -283,8 +275,8 @@
             "bonus": 0,
             "elegible": true,
             "ganador": false,
-            "perdedor": true,
-            "puntos": 0,
+            "perdedor": false,
+            "puntos": 1,
             "pronosticados": 10,
             "predicciones": {
                 "16462594": {
@@ -311,13 +303,13 @@
             "slug": "álvaro",
             "nombre": "Álvaro",
             "insignias": [],
-            "aciertos_1x2": 1,
+            "aciertos_1x2": 0,
             "aciertos_exactos": 0,
             "bonus": 0,
             "elegible": true,
             "ganador": false,
             "perdedor": true,
-            "puntos": 0,
+            "puntos": -1,
             "pronosticados": 9,
             "predicciones": {
                 "16462585": {
@@ -328,9 +320,9 @@
                 },
                 "16462600": {
                     "pronostico": "1-1",
-                    "acierto_1x2": true,
+                    "acierto_1x2": false,
                     "acierto_exacto": false,
-                    "puntos": 1
+                    "puntos": 0
                 }
             }
         }
