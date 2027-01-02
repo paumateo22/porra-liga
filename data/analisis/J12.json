@@ -1,7 +1,7 @@
 {
     "clave": "J12",
     "jornada": 12,
-    "cerrada": false,
+    "cerrada": true,
     "resultado_jornada": {
         "ganadores": [
             {
@@ -31,8 +31,8 @@
                 "nombre": "Aitor"
             }
         ],
-        "ganador_seguro": false,
-        "perdedor_seguro": false
+        "ganador_seguro": true,
+        "perdedor_seguro": true
     },
     "partidos": [
         {
@@ -58,14 +58,6 @@
             "id_escudo_local": 2814,
             "id_escudo_visitante": 2832,
             "fecha": "2026-11-07T16:15:00"
-        },
-        {
-            "id": 16421105,
-            "local": "Valencia",
-            "visitante": "Real Madrid",
-            "id_escudo_local": 2828,
-            "id_escudo_visitante": 2829,
-            "fecha": "2026-11-07T21:00:00"
         },
         {
             "id": 16421102,
