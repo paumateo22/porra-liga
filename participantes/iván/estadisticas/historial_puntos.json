@@ -7,11 +7,11 @@
             "descripcion": "Mundial 2026"
         }
     ],
-    "puntos_totales": 118,
-    "puntos_partidos": 110,
+    "puntos_totales": 117,
+    "puntos_partidos": 109,
     "bonus_rendimiento": 2,
     "puntos_ganador_perdedor": 6,
-    "aciertos_1x2": 89,
+    "aciertos_1x2": 88,
     "aciertos_exactos": 21,
     "partidos_pronosticados": 182,
     "jornadas_jugadas": 19,
@@ -994,8 +994,8 @@
             }
         },
         "J12": {
-            "puntos": 5,
-            "aciertos_1x2": 4,
+            "puntos": 4,
+            "aciertos_1x2": 3,
             "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": false,
@@ -1021,14 +1021,6 @@
                     "id": 16421108,
                     "pronostico": "2-2",
                     "real": "0-0",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
-                },
-                "Real Sociedad_vs_Rayo": {
-                    "id": 16421107,
-                    "pronostico": "2-0",
-                    "real": "1-0",
                     "acierto_1x2": true,
                     "acierto_exacto": false,
                     "puntos": 1
@@ -1537,6 +1529,14 @@
                     "id": 16462600,
                     "pronostico": "3-1",
                     "real": "1-1",
+                    "acierto_1x2": false,
+                    "acierto_exacto": false,
+                    "puntos": 0
+                },
+                "Espanyol_vs_FC Barcelona": {
+                    "id": 16462582,
+                    "pronostico": "0-3",
+                    "real": "0-0",
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0

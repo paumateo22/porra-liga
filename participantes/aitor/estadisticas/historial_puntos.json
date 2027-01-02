@@ -2,11 +2,11 @@
     "participante": "aitor",
     "nombre": "Aitor",
     "insignias": [],
-    "puntos_totales": 76,
-    "puntos_partidos": 76,
+    "puntos_totales": 75,
+    "puntos_partidos": 75,
     "bonus_rendimiento": 0,
     "puntos_ganador_perdedor": 0,
-    "aciertos_1x2": 68,
+    "aciertos_1x2": 67,
     "aciertos_exactos": 8,
     "partidos_pronosticados": 140,
     "jornadas_jugadas": 15,
@@ -989,8 +989,8 @@
             }
         },
         "J12": {
-            "puntos": 3,
-            "aciertos_1x2": 3,
+            "puntos": 2,
+            "aciertos_1x2": 2,
             "aciertos_exactos": 1,
             "bonus": 0,
             "ganador": false,
@@ -1011,14 +1011,6 @@
                     "acierto_1x2": false,
                     "acierto_exacto": false,
                     "puntos": 0
-                },
-                "Real Sociedad_vs_Rayo": {
-                    "id": 16421107,
-                    "pronostico": "3-0",
-                    "real": "1-0",
-                    "acierto_1x2": true,
-                    "acierto_exacto": false,
-                    "puntos": 1
                 },
                 "Celta_vs_Levante UD": {
                     "id": 16421104,
